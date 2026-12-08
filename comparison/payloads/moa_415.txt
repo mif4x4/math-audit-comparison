@@ -1,0 +1,19 @@
+# Object moa:415
+
+unit_type: claim
+cluster_id: manuscript:Fixed-Points-of-Nonexpansive-Maps-in-Reflexive-Banach-Spaces-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A commuting family of nonexpansive mappings on a nonempty closed bounded convex subset of a real reflexive Banach space has a common fixed point.
+
+## Target (publication)
+target_id: 10.2140/pjm.1976.66.153
+
+A mapping T : C → X defined on a subset C of a Banach space X , with norm ∥⋅∥ , is said to be nonexpansive if ∥ Tx − Ty ∥ ≦ ∥ x − y ∥ for all x,y ∈ C . If C is assumed to be convex and weakly compact and if T : C → C then one of the main open questions is whether T has a fixed point in C , i.e., whether there exists x ∈ C so that Tx = x . If X is reflexive and uniformly convex or, more generally, if X is reflexive and has normal structure then the answer is affirmative. Our purpose is to give an example of a classical reflexive space which does not have normal structure and for which the answer is nevertheless affirmative.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

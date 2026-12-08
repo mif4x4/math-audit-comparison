@@ -1,0 +1,16 @@
+# Negative object neg:D460_00:10.22331/q-2023-05-11-999:6309
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6309
+
+## Claim text (candidate pool)
+
+We prove concentration bounds for the following classes of quantum states: (i) output states of shallow quantum circuits, answering an open question from \cite{DMRF22}; (ii) injective matrix product states; (iii) output states of dense Hamiltonian evolution, i.e. states of the form e ι H ( p ) ⋯ e ι H ( 1 ) | ψ 0 ⟩ for any n -qubit product state | ψ 0 ⟩ , where each H ( i ) can be any local commut
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

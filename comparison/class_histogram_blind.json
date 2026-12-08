@@ -1,0 +1,17 @@
+{
+ "n_blind": 389,
+ "sum_by_class": 389,
+ "sum_matches": true,
+ "classes": {
+  "NO_REFERENCE": 169,
+  "RESOLVED": 137,
+  "UNRESOLVED": 37,
+  "NOT_A_WORK": 26,
+  "EXCLUDED_1B": 20
+ },
+ "by_source": {
+  "erdos-census-audit": 389
+ },
+ "n_total": 2064,
+ "note": "blind statistics are computed ONLY over blind_eligible=true"
+}

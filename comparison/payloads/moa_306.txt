@@ -1,0 +1,19 @@
+# Object moa:306
+
+unit_type: claim
+cluster_id: manuscript:Global-Uniqueness-for-the-Smooth-Isotropic-Elasticity-Inverse-Problem-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Global uniqueness holds for the smooth isotropic elasticity inverse problem in three dimensions.
+
+## Target (publication)
+target_id: 10.1080/00036810310001632772
+
+For the isotropic stationary Lamé system with variable coefficients equipped with the Dirichlet or surface stress boundary condition, we obtain a Carleman estimate such that (i) the right hand side is estimated in a weighted L 2-space and (ii) the estimate includes nonhomogeneous surface displacement or surface stress. Using this estimate we establish the conditional stability in Sobolev's norm of the displacement by means of measurements in an arbitrary subdomain or measurements of surface displacement and stress on an arbitrary subboundary. Finally by the Carleman estimate, we prove the uniqueness and conditional stability for an inverse problem of determining a source term by a single interior measurement.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

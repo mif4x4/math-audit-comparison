@@ -1,0 +1,19 @@
+# Object moa:74
+
+unit_type: claim
+cluster_id: manuscript:Smooth-Anisotropic-Uniqueness-in-the-Calderon-Problem-from-One-Boundary-Patch-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A smooth Riemannian metric on a compact connected manifold of dimension at least three is determined, up to a diffeomorphism fixing the measured patch, by its zero-frequency Dirichlet-to-Neumann energy form with both input and observation on any nonempty open boundary patch.
+
+## Target (publication)
+target_id: 10.1017/fms.2020.1
+
+We show that there is nonuniqueness for the Calderón problem with partial data for Riemannian metrics with Hölder continuous coefficients in dimension greater than or equal to three. We provide simple counterexamples in the case of cylindrical Riemannian manifolds with boundary having two ends. The coefficients of these metrics are smooth in the interior of the manifold and are only Hölder continuous of order $\unicode[STIX]{x1D70C}<1$ at the end where the measurements are made. More precisely, we construct a toroidal ring $(M,g)$ and we show that there exist in the conformal class of $g$ an infinite number of Riemannian metrics $\tilde{g}=c^{4}g$ such that their corresponding partial Dirichlet-to-Neumann maps at one end coincide. The corresponding smooth conformal factors are harmonic with respect to the metric $g$ and do not satisfy the unique continuation principle.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D584_00:10.7907/j1z1-sk19:5386
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5386
+
+## Claim text (candidate pool)
+
+The central problem of this thesis is the study of sums of disjoint partial permutation matrices ("permutation decompositions"). This problem has as its origin the result of G. Birkoff that an ordern (0,1)-matrix having k l's in every row and column can be written as a sum of k permutation matrices (partial permutation matrices of "size" and order n). The thesis divides into two main parts. In the
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

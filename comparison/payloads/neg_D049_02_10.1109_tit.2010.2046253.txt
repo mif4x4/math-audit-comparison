@@ -1,0 +1,16 @@
+# Negative object neg:D049_02:10.1109/tit.2010.2046253:4276
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4276
+
+## Claim text (candidate pool)
+
+Upper and lower bounds are obtained for the joint entropy of a collection of random variables in terms of an arbitrary collection of subset joint entropies. These inequalities generalize Shannon's chain rule for entropy as well as inequalities of Han, Fujishige, and Shearer. A duality between the upper and lower bounds for joint entropy is developed. All of these results are shown to be special ca
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

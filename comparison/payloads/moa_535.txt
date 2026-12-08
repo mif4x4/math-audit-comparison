@@ -1,0 +1,19 @@
+# Object moa:535
+
+unit_type: claim
+cluster_id: manuscript:The-Abelian-Zilber-Pink-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is the proof of the abelian Zilber–Pink conjecture over number fields in arbitrary dimension, asserting finiteness of maximal atypical subvarieties of an irreducible subvariety X inside its special closure S.
+
+## Target (publication)
+target_id: 10.24033/asens.2296
+
+We show that the strategy of point counting in o-minimal structures can be applied to various problems on unlikely intersections that go beyond the conjectures of Manin-Mumford and André-Oort. We verify the so-called Zilber-Pink Conjecture in a product of modular curves on assuming a lower bound for Galois orbits and a sufficiently strong modular Ax-Schanuel Conjecture. In the context of abelian varieties we obtain the Zilber-Pink Conjecture for curves unconditionally when everything is defined over a number field. For higher dimensional subvarieties of abelian varieties we obtain some weaker results and some conditional results.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

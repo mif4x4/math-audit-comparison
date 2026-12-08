@@ -1,0 +1,19 @@
+# Object moa:695
+
+unit_type: claim
+cluster_id: manuscript:The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The moments of the algebraic rank distribution of quadratic twists are finite and bounded.
+
+## Target (publication)
+target_id: 10.4171/jems/224
+
+We study the second moment of the central values of quadratic twists of a modular L -function. Unconditionally, we obtain a lower bound which matches the conjectured asymptotic formula, while on GRH we prove the asymptotic formula itself.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

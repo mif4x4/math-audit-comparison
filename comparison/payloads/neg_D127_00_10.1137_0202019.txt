@@ -1,0 +1,16 @@
+# Negative object neg:D127_00:10.1137/0202019:7594
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7595
+
+## Claim text (candidate pool)
+
+The present paper shows how to construct a maximum matching in a bipartite graph with n vertices and m edges in a number of computation steps proportional to $(m + n)\sqrt n $.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

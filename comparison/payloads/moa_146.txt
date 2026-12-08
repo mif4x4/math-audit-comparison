@@ -1,0 +1,19 @@
+# Object moa:146
+
+unit_type: claim
+cluster_id: manuscript:Uniform-indices-for-semi-log-canonical-log-Calabi-Yau-pairs-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any semi-log-canonical log Calabi–Yau pair \((X,\Delta)\), there exists a positive integer \(m\) (depending only on \(\dim X\) and the set of coefficients of \(\Delta\)) such that \(K_X+\Delta\) is \(\mathbb{Q}\)-linearly trivial.
+
+## Target (publication)
+target_id: 10.2140/ant.2025.19.383
+
+We study the index of log Calabi–Yau pairs ( X , B ) of coregularity 0. We show that 2 λ ( K X + B ) ∼ 0 , where λ is the Weil index of ( X , B ) . This is in contrast to the case of klt Calabi–Yau varieties, where the index can grow doubly exponentially with the dimension. Our sharp bound on the index extends to the context of generalized log Calabi–Yau pairs, semi-log canonical pairs, and isolated log canonical singularities of coregularity 0. As a consequence, we show that the index of a variety appearing in the Gross–Siebert program or in the Kontsevich–Soibelman program is at most 2 . Finally, we discuss applications to Calabi–Yau varieties endowed with a finite group action, including holomorphic symplectic varieties endowed with a purely nonsymplectic automorphism.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

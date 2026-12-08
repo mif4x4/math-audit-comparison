@@ -1,0 +1,16 @@
+# Negative object neg:D364_01:connectedSpace_iff_connectedComponent:6702
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6702
+
+## Claim text (candidate pool)
+
+connectedSpace_iff_connectedComponent | theorem | theorem connectedSpace_iff_connectedComponent : ConnectedSpace α ↔ ∃ x : α, connectedComponent x = univ
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

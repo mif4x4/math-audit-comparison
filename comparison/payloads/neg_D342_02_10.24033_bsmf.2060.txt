@@ -1,0 +1,16 @@
+# Negative object neg:D342_02:10.24033/bsmf.2060:4918
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4918
+
+## Claim text (candidate pool)
+
+Lemmes de zéros dans les groupes algébriques commutatifs
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,19 @@
+# Object moa:171
+
+unit_type: claim
+cluster_id: manuscript:Catalans-constant-is-irrational-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Catalan's constant \(G\) is irrational.
+
+## Target (publication)
+target_id: 10.1007/s12188-019-00203-w
+
+We prove that at least one of the six numbers $$\beta (2i)$$ for $$i=1,\ldots ,6$$ is irrational. Here $$\beta (s)=\sum _{k=0}^{\infty }(-1)^k(2k+1)^{-s}$$ denotes Dirichlet’s beta function, so that $$\beta (2)$$ is Catalan’s constant.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

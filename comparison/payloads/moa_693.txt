@@ -1,0 +1,19 @@
+# Object moa:693
+
+unit_type: claim
+cluster_id: manuscript:The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The moments of the algebraic rank distribution of quadratic twists are finite and bounded.
+
+## Target (publication)
+target_id: 10.4153/cjm-2011-037-7
+
+Fix an elliptic curve E/Qand assume the Riemann Hypothesis for the L-function L(ED, s) for every quadratic twist ED of E by D ϵ Z. We combine Weil's explicit formula with techniques of Heath-Brown to derive an asymptotic upper bound for the weighted moments of the analytic rank of ED. We derive from this an upper bound for the density of low-lying zeros of L(ED, s) that is compatible with the randommatrixmodels of Katz and Sarnak. We also show that for any unbounded increasing function f on R, the analytic rank and (assuming in addition the Birch and Swinnerton-Dyer conjecture) the number of integral points of ED are less than f (D) for almost all D.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

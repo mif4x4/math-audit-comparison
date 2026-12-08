@@ -1,0 +1,16 @@
+# Negative object neg:D323_01:Metric.closure_thickening_subset_cthickening:6399
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6399
+
+## Claim text (candidate pool)
+
+Metric.closure_thickening_subset_cthickening | theorem | theorem closure_thickening_subset_cthickening (δ : ℝ) (E : Set α) : closure (thickening δ E) ⊆ cthickening δ E
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

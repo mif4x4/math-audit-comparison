@@ -1,0 +1,19 @@
+# Object moa:199
+
+unit_type: claim
+cluster_id: manuscript:Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The classical capacity of a generalized amplitude-damping channel is established.
+
+## Target (publication)
+target_id: 10.1109/18.651037
+
+It is shown that the capacity of a classical-quantum channel with arbitrary (possibly mixed) states equals the maximum of the entropy bound with respect to all a priori distributions. This completes the recent result of Hausladen, Jozsa, Schumacher, Westmoreland, and Wootters (1996), who proved the equality for the pure state channel.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:989
+
+unit_type: claim
+cluster_id: manuscript:Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves Theorem 1.1 by constructing a smooth closed connected five‑dimensional Riemannian manifold and a fixed ε₀>0 for which a sequence of Laplace–Beltrami eigenfunctions has nodal Hausdorff measure H⁴₉(Z(uᵢ)) growing faster than λᵢ¹/²⁺ε₀.
+
+## Target (publication)
+target_id: 10.1155/s1073792801000216
+
+Examples are constructed of noncompact Riemannian manifolds M, having nonnegative Ricci curvature, in each dimension n ≥ 5. These manifolds M support spaces of harmonic functions with subquadratic growth, whose dimension is greater than n + 1, which is the dimension of the corresponding space of harmonic functions on Rn.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

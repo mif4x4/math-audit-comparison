@@ -1,0 +1,19 @@
+# Object moa:1108
+
+unit_type: claim
+cluster_id: manuscript:A-dimension-free-logarithmic-Sobolev-inequality-for-subgaussian-log-concave-measures-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+It states that there is an absolute constant C, independent of n, such that Ent_mu(f^2) <= C a^2 ∫ |Df|^2 dmu whenever sup_{|theta|=1} E exp(<X,theta>^2/a^2) <= 2.
+
+## Target (mathlib)
+target_id: MeasureTheory.norm_integral_le_of_norm_le_const
+
+MeasureTheory.norm_integral_le_of_norm_le_const | theorem | theorem norm_integral_le_of_norm_le_const [IsFiniteMeasure μ] {f : α → G} {C : ℝ} (h : ∀ᵐ x ∂μ, ‖f x‖ ≤ C) : ‖∫ x, f x ∂μ‖ ≤ C * (μ univ).toReal
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

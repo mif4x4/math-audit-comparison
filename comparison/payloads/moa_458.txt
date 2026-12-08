@@ -1,0 +1,19 @@
+# Object moa:458
+
+unit_type: claim
+cluster_id: manuscript:An-isomorphism-of-the-free-group-factors-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+All interpolated free group factors L(F_r) for 1<r≤∞ are mutually isomorphic and have fundamental group R_{>0}.
+
+## Target (publication)
+target_id: 10.2140/pjm.1994.163.123
+
+The interpolated free group factors L ( F r ) for 1 < r ≤∞ (also defined by F. Rădulescu) are given another (but equivalent) definition as well as proofs of their properties with respect to compression by projections and free products. In order to prove the addition formula for free products, algebraic techniques are developed which allow us to show R ∗ R ≅ L ( F 2 ) where R is the hyperfinite II 1 -factor.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

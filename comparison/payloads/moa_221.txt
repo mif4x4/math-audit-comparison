@@ -1,0 +1,19 @@
+# Object moa:221
+
+unit_type: claim
+cluster_id: manuscript:A-surface-counterexample-to-Shafarevich-holomorphic-convexity-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a smooth connected projective complex surface whose universal cover is not holomorphically convex.
+
+## Target (publication)
+target_id: 10.1016/s0012-9593(98)80105-5
+
+In this paper we use some recent developments in Nonabelian Hodge theory to study the existence of holomorphic functions on the universal coverings of algebraic surfaces. In particular we prove that if the fundamental group of an algebraic surface is reductive then its universal covering is holomorphically convex. This is a partial verification of the Shafarevich conjecture claiming that the universal covering of a smooth projective variety is holomorphically convex.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

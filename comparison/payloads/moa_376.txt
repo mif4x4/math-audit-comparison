@@ -1,0 +1,19 @@
+# Object moa:376
+
+unit_type: claim
+cluster_id: manuscript:Generic-C1-Future-Inextendibility-Near-Rotating-Subextremal-Kerr-Spacetimes-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The maximal globally hyperbolic developments of these data admit no future C^1 extension.
+
+## Target (publication)
+target_id: 10.4007/annals.2003.158.875
+
+This paper considers a trapped characteristic initial value problem for the spherically symmetric Einstein-Maxwell-scalar field equations. For an open set of initial data whose closure contains in particular Reissner-Nordström data, the future boundary of the maximal domain of development is found to be a light-like surface along which the curvature blows up, and yet the metric can be continuously extended beyond it. This result is related to the strong cosmic censorship conjecture of Roger Penrose.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

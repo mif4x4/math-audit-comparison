@@ -1,0 +1,19 @@
+# Object moa:709
+
+unit_type: claim
+cluster_id: manuscript:Weak-mixing-of-triangular-billiards-with-an-irrational-angle-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The unit-speed billiard flow in every nondegenerate Euclidean triangle with at least one angle irrational relative to π is weakly mixing for normalized Liouville measure.
+
+## Target (publication)
+target_id: 10.1103/physreve.55.6384
+
+We consider the motion of a point particle in right triangular billiards. By considering the global dynamics (when acute angles are not rationally connected to \ensuremath{\pi}), or the discrete reduced dynamics (when acute angles are rational multiples of \ensuremath{\pi}), we find numerical evidence for the conjecture that the motion is ergodic and weakly mixing. These dynamical features are intimately related to nontrivial scaling properties of the spectrum of the evolution operator.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

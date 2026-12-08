@@ -1,0 +1,16 @@
+# Negative object neg:D216_02:10.1007/s00039-020-00522-8:5200
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.52
+
+## Claim text (candidate pool)
+
+Abstract Let $$(M^n,g)$$ ( M n , g ) be simply connected, complete, with non-positive sectional curvatures, and $$\Sigma $$ Σ a 2-dimensional closed integral current (or flat chain mod 2) with compact support in M . Let S be an area minimising integral 3-current (resp. flat chain mod 2) such that $$\partial S = \Sigma $$ ∂ S = Σ . We use a weak mean curvature flow, obtained via elliptic regularisa
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

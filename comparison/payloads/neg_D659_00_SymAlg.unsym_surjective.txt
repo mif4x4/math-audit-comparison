@@ -1,0 +1,16 @@
+# Negative object neg:D659_00:SymAlg.unsym_surjective:7604
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7605
+
+## Claim text (candidate pool)
+
+SymAlg.unsym_surjective | theorem | theorem unsym_surjective : Surjective (unsym : αˢʸᵐ → α)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

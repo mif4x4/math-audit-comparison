@@ -1,0 +1,19 @@
+# Object moa:706
+
+unit_type: claim
+cluster_id: manuscript:Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Quasipolynomial upper bounds are established for densities of sets free of arithmetic progressions.
+
+## Target (publication)
+target_id: 10.1017/s0305004124000264
+
+Abstract Let $r_5(N)$ be the largest cardinality of a set in $\{1,\ldots,N\}$ which does not contain 5 elements in arithmetic progression. Then there exists a constant $c\in (0,1)$ such that \[r_5(N)\ll \frac{N}{\exp\!((\!\log\log N)^{c})}.\] Our work is a consequence of recent improved bounds on the $U^4$ -inverse theorem of J. Leng and the fact that 3-step nilsequences may be approximated by locally cubic functions on shifted Bohr sets. This, combined with the density increment strategy of Heath–Brown and Szemerédi, codified by Green and Tao, gives the desired result.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

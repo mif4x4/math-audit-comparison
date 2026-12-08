@@ -1,0 +1,19 @@
+# Object moa:335
+
+unit_type: claim
+cluster_id: manuscript:Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The finite-volume limit of Fortuin–Kasteleyn maps exists for dimensions above four.
+
+## Target (publication)
+target_id: 10.1007/s00440-025-01424-2
+
+Abstract We consider infinite random planar maps decorated by the critical Fortuin-Kasteleyn model with parameter $$q>4$$ q > 4 . The paper demonstrates that when appropriately rescaled, these maps converge in law to the infinite continuum random tree as pointed metric-measure spaces, that is, with respect to the local Gromov-Hausdorff-Prokhorov topology. Furthermore, we also show that these maps do not admit any Fortuin-Kasteleyn loops with a macroscopic graph distance diameter. Our proof is based on Scott Sheffield’s hamburger-cheeseburger bijection.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

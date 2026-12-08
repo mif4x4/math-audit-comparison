@@ -1,0 +1,19 @@
+# Object moa:337
+
+unit_type: claim
+cluster_id: manuscript:Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Fortuin–Kasteleyn maps converge to a Brownian continuum random tree in the Gromov–Hausdorff–Prokhorov topology.
+
+## Target (publication)
+target_id: 10.1007/s11511-013-0096-8
+
+We prove that uniform random quadrangulations of the sphere with n faces, endowed with the usual graph distance and renormalized by n−1/4, converge as n → ∞ in distribution for the Gromov–Hausdorff topology to a limiting metric space. We validate a conjecture by Le Gall, by showing that the limit is (up to a scale constant) the so-called Brownian map, which was introduced by Marckert–Mokkadem and Le Gall as the most natural candidate for the scaling limit of many models of random plane maps. The proof relies strongly on the concept of geodesic stars in the map, which are configurations made of several geodesics that only share a common endpoint and do not meet elsewhere.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

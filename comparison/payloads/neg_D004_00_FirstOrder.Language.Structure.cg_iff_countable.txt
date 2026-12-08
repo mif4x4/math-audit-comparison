@@ -1,0 +1,16 @@
+# Negative object neg:D004_00:FirstOrder.Language.Structure.cg_iff_countable:6064
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6064
+
+## Claim text (candidate pool)
+
+FirstOrder.Language.Structure.cg_iff_countable | theorem | theorem cg_iff_countable [Countable (Σl, L.Functions l)] : CG L M ↔ Countable M
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

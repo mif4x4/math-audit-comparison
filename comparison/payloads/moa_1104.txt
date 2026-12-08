@@ -1,0 +1,19 @@
+# Object moa:1104
+
+unit_type: claim
+cluster_id: manuscript:Anticanonical-nonvanishing-from-smooth-semipositivity-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Every smooth connected projective complex variety whose anticanonical bundle admits a smooth Hermitian metric of semipositive Chern curvature has a nonzero section of some positive anticanonical power.
+
+## Target (publication)
+target_id: 10.1215/21562261-3089091
+
+We apply Ueda theory to a study of singular Hermitian metrics of a (strictly) nef line bundle L. Especially we study minimal singular metrics of L, metrics of L with the mildest singularities among singular Hermitian metrics of L whose local weights are plurisubharmonic. In some situations, we determine a minimal singular metric of L. As an application, we give new examples of (strictly) nef line bundles which admit no smooth Hermitian metric with semipositive curvature.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

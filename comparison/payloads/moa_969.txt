@@ -1,0 +1,19 @@
+# Object moa:969
+
+unit_type: claim
+cluster_id: manuscript:Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+\(p_c < p_u\) for nonamenable quasi‑transitive graphs.
+
+## Target (publication)
+target_id: 10.1214/22-ecp508
+
+Schramm’s Locality Conjecture asserts that the value of the critical parameter pc of a graph satisfying pc<1 depends only on its local structure. In this paper, we prove this conjecture in the particular case of transitive graphs with polynomial growth. Our proof relies on two recent works about such graphs, namely supercritical sharpness of percolation by the same authors and a finitary structure theorem by Tessera and Tointon.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D670_00:SimpleGraph.Colorable.chromaticNumber_le:7621
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7621
+
+## Claim text (candidate pool)
+
+SimpleGraph.Colorable.chromaticNumber_le | theorem | theorem Colorable.chromaticNumber_le {n : ℕ} (hc : G.Colorable n) : G.chromaticNumber ≤ n
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

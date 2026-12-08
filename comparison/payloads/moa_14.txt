@@ -1,0 +1,19 @@
+# Object moa:14
+
+unit_type: claim
+cluster_id: manuscript:Uniform-effective-log-Iitaka-fibrations-for-fourfolds-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1 (Uniform canonical index). There is a positive integer N₄ such that N₄Kₓ ∼ 0 for every normal projective klt complex fourfold X with Kₓ ∼ℚ 0.
+
+## Target (publication)
+target_id: 10.1090/jag/759
+
+We show that there exists a positive real number δ > 0 \delta >0 such that for any normal quasi-projective Q \mathbb {Q} -Gorenstein 3 3 -fold X X , if X X has worse than canonical singularities, that is, the minimal log discrepancy of X X is less than 1 1 , then the minimal log discrepancy of X X is not greater than 1 − δ 1-\delta . As applications, we show that the set of all noncanonical klt Calabi–Yau 3 3 -folds are bounded modulo flops, and the global indices of all klt Calabi–Yau 3 3 -folds are bounded from above.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

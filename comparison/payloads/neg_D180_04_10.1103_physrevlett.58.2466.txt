@@ -1,0 +1,16 @@
+# Negative object neg:D180_04:10.1103/physrevlett.58.2466:4499
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4499
+
+## Claim text (candidate pool)
+
+A 2D Ising model in which the bonds K fluctuate randomly about ${\mathrm{K}}_{\mathrm{c}}$, the critical value of the pure system, is considered. The ensemble average of the square of the two-point function, ${\mathrm{s}}_{0}$${\mathrm{s}}_{\mathrm{R}}$${\mathrm{〉}}^{2}$${\mathrm{〉}}_{\mathrm{Av}}$, is shown to decay as (lnR${)}^{1/4}$${\mathrm{R}}^{\mathrm{\ensuremath{-}}1/2}$ aat the critical po
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

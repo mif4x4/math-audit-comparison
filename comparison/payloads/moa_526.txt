@@ -1,0 +1,19 @@
+# Object moa:526
+
+unit_type: claim
+cluster_id: manuscript:Thompsons-group-F-is-nonamenable-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Thompson's group \(F\) is nonamenable.
+
+## Target (publication)
+target_id: 10.4171/jca/110
+
+By the density of a finite graph we mean its average vertex degree. For the Cayley graph of a group G with m generators, it is known that G is amenable if and only if the supremum of densities of its finite subgraphs has value 2m .For R. Thompson’s group F , the problem of its amenability is a long-standing open question. There were several attempts to solve it in both directions. For the Cayley graph of F in the standard set of group generators \{x_{0}, x_{1}\} , there exists a construction due to Jim Belk and Ken Brown. It was presented in 2004. This is a family of finite subgraphs whose densities approach 3.5. Many unsuccessful attempts to improve this estimate led to the conjecture that this construction was optimal. This would imply non-menability of F .Recently, we have found an improvement showing that this conjecture is false. Namely, there exist finite subgraphs in the Cayley gr [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

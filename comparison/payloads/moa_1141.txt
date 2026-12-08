@@ -1,0 +1,19 @@
+# Object moa:1141
+
+unit_type: claim
+cluster_id: manuscript:Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+No infinite walk through distinct Gaussian primes can have bounded steps.
+
+## Target (publication)
+target_id: 10.1093/ietfec/e88-a.5.1267
+
+Can one walk to infinity on Gaussian primes taking steps of bounded length? We adopted computational techniques to probe into this open problem. We propose an efficient method to search for the farthest point reachable from the origin, which can be parallelized easily, and have confirmed the existence of a moat of width k = √36, whereas the best previous result was k = √26 due to Gethner et al. The amount of computation needed for k = √36 is about 5000 times larger than that for k = √26. A refinement of Vardi's estimate for the farthest distance reachable from the origin is proposed. The proposed estimate incorporates discreteness into Vardi's that is based on percolation theory.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

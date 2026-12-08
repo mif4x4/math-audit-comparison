@@ -1,0 +1,19 @@
+# Object moa:457
+
+unit_type: claim
+cluster_id: manuscript:A-power-saving-for-intersective-polynomial-differences-with-an-exponent-depending-only-on-the-degree-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every degree \(k\ge2\) there exists \(c_k\in(0,1)\) such that every set \(A\subseteq[N]\) whose differences avoid all nonzero values of an intersective polynomial \(h\) of degree \(k\) satisfies \(|A|\le C_h N^{1-c_k}\) for large \(N\).
+
+## Target (publication)
+target_id: 10.1017/fms.2016.2
+
+We show that if $A\subset \{1,\ldots ,N\}$ does not contain any nontrivial solutions to the equation $x+y+z=3w$ , then $$\begin{eqnarray}|A|\leqslant \frac{N}{\exp (c(\log N)^{1/7})},\end{eqnarray}$$ where $c>0$ is some absolute constant. In view of Behrend’s construction, this bound is of the right shape: the exponent $1/7$ cannot be replaced by any constant larger than $1/2$ . We also establish a related result, which says that sumsets $A+A+A$ contain long arithmetic progressions if $A\subset \{1,\ldots ,N\}$ , or high-dimensional affine subspaces if $A\subset \mathbb{F}_{q}^{n}$ , even if $A$ has density of the shape above.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,18 @@
+# Negative object neg:D659_00:LinearEquiv.surjective:8263
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.8263
+
+## Claim text (candidate pool)
+
+LinearEquiv.surjective | theorem | protected theorem surjective : Function.Surjective e
+
+## Target
+
+target_id: LinearEquiv.surjective
+
+LinearEquiv.surjective | theorem | protected theorem surjective : Function.Surjective e
+
+---
+License: Apache-2.0. Quoted for review and criticism.

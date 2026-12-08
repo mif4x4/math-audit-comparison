@@ -1,0 +1,19 @@
+# Object moa:730
+
+unit_type: claim
+cluster_id: manuscript:Removable-Boundaries-and-Rigidity-of-Circle-Domains-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Every circle domain with conformally removable boundary is conformally rigid.
+
+## Target (publication)
+target_id: 10.1090/tran/8923
+
+We present sufficient conditions so that a conformal map between planar domains whose boundary components are Jordan curves or points has a continuous or homeomorphic extension to the closures of the domains. Our conditions involve the notions of cofat domains and C N E D CNED sets, i.e., countably negligible for extremal distances, recently introduced by the author. We use this result towards establishing conformal rigidity of a class of circle domains. A circle domain is conformally rigid if every conformal map onto another circle domain is the restriction of a Möbius transformation. We show that circle domains whose point boundary components are C N E D CNED are conformally rigid. This result is the strongest among all earlier works and provides substantial evidence towards the rigidity conjecture of He–Schramm [Invent. Math. 115 (1994), no. 2, 297–310], relating the problems of confo [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:586
+
+unit_type: claim
+cluster_id: manuscript:Talagrands-discrete-convexity-conjecture-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For a universal integer \( k = 2^{75} \), if a family \(\mathcal D\) has Bernoulli product measure at least \(1 - 1/k\), then the sets not contained in any union of \(k\) members are \(p\)-small (admit a cover of cost at most \(1/2\) at density \(p\)).
+
+## Target (publication)
+target_id: 10.48550/arxiv.2412.03540
+
+We prove a sharp version of Talagrand's selector process conjecture. Roughly speaking, given any collection of nonnegative weight vectors whose support form a family that is not $p$-small, a random set of density $O(sp)$ captures all but a $2^{-s}$ fraction of weight of some vector with high probability. This gives a common strengthening of Talagrand's selector process conjecture and the Kahn--Kalai conjecture. We give two applications of this result. First, towards a conjecture of Talagrand on the equivalence of expectation thresholds and fractional expectation thresholds, we show that a $p$-small fractional cover supported on sets of size at most $t$ can be rounded to a $cp/\log(2t)$-small integral cover. As a corollary, we show that the fractional and integral expectation thresholds are separated by at most a $\log \log$ factor. Second, we prove a Sudakov minoration principle for gene [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

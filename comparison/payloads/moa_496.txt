@@ -1,0 +1,19 @@
+# Object moa:496
+
+unit_type: claim
+cluster_id: manuscript:The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves the joint convergence of spherical Fortuin--Kasteleyn planar maps at $q=4$ to a critical Liouville quantum sphere decorated by an independent nested $\CLE_4$, with explicit control over area, metric, and loop ensembles.
+
+## Target (publication)
+target_id: 10.1112/jlms.12689
+
+In a groundbreaking work, Duplantier, Miller and Sheffield showed that subcritical Liouville quantum gravity (LQG) coupled with Schramm–Loewner evolutions (SLE) can be obtained by gluing together a pair of Brownian motions. In this paper, we study the counterpart of their result in the critical case via a limiting argument. In particular, we prove that as one sends κ ′ ↓ 4 $\kappa ^{\prime } \downarrow 4$ in the subcritical setting, the space-filling SLE κ ′ $_{\kappa ^{\prime }}$ in a disk degenerates to the CLE 4 $_4$ (where CLE is conformal loop ensembles) exploration introduced by Werner and Wu, along with a collection of independent and identically distributed coin tosses indexed by the branch points of the exploration. Furthermore, in the same limit, we observe that although the pair of initial Brownian motions collapses to a single one, one can still extract two different independ [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

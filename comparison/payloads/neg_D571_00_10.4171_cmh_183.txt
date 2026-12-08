@@ -1,0 +1,18 @@
+# Negative object neg:D571_00:10.4171/cmh/183:8159
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.8159
+
+## Claim text (candidate pool)
+
+We elucidate the structure of various exceptional subsets appearing in parts I and II in order to prove new results on the Zilber–Pink conjecture for abelian varieties. In particular, we obtain boundedness of height on the intersection of interest for all non-degenerate varieties (in a precise sense). The main idea to prove that our exceptional subsets are closed comes from a result of Bombieri, M
+
+## Target
+
+target_id: 10.4171/cmh/183
+
+We elucidate the structure of various exceptional subsets appearing in parts I and II in order to prove new results on the Zilber–Pink conjecture for abelian varieties. In particular, we obtain boundedness of height on the intersection of interest for all non-degenerate varieties (in a precise sense). The main idea to prove that our exceptional subsets are closed comes from a result of Bombieri, Masser and Zannier on tori and we follow the same approach through so-called anomalous subvarieties but we have to allow extra generality in the definition. We also use in a crucial way a theorem of Ax on analytic subgroups of algebraic groups.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

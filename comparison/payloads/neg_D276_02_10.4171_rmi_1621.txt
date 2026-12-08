@@ -1,0 +1,18 @@
+# Negative object neg:D276_02:10.4171/rmi/1621:7594
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7594
+
+## Claim text (candidate pool)
+
+Kakeya sets are compact subsets of \mathbb{R}^{n} that contain a unit line segment pointing in every direction. The Kakeya conjecture states that such sets must have Hausdorff dimension n . The property of stickiness was first discovered by Katz–Łaba–Tao in their 1999 breakthrough paper on the Kakeya problem. Then Wang–Zahl formalized the definition of a sticky Kakeya set, and proposed a special c
+
+## Target
+
+target_id: 10.4171/rmi/1621
+
+Kakeya sets are compact subsets of \mathbb{R}^{n} that contain a unit line segment pointing in every direction. The Kakeya conjecture states that such sets must have Hausdorff dimension n . The property of stickiness was first discovered by Katz–Łaba–Tao in their 1999 breakthrough paper on the Kakeya problem. Then Wang–Zahl formalized the definition of a sticky Kakeya set, and proposed a special case of the Kakeya conjecture for such sets. Specifically, this conjecture states that sticky Kakeya sets in \mathbb{R}^{n} have Hausdorff dimension n , and Wang–Zahl went on to prove the conjecture for n=3 .A planebrush is a geometric object which is a higher dimensional analogue of Wolff’s hairbrush. Using the planebrush argument, Katz–Zahl showed that Kakeya sets in \mathbb{R}^{4} have Hausdorff dimension at least 3.059. If we restrict our attention to sticky Kakeya sets, we can improve upon t
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,19 @@
+# Object moa:261
+
+unit_type: claim
+cluster_id: manuscript:Approximation-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any self-adjoint operator, there exists a strong limit of self-adjoint operators with norm at most three times its own, where each approximant admits a paving with error bounded by \(\varepsilon\) times the approximant's norm using at most \(C\varepsilon^{-6}\) projections.
+
+## Target (publication)
+target_id: 10.1093/imrn/rnz111
+
+Anderson’s paving conjecture, now known to be true [14], asserts that every zero-diagonal matrix admits a nontrivial paving with dimension independent bounds. We study this problem for a collection of matrices and show that given $k$ zero-diagonal $n\times n$ Hermitian matrices $A_1,\ldots ,A_k$ and $\epsilon>0$ there are diagonal projections $P_1,\ldots ,P_r$ with $\sum _{j\le r} P_j=I$ such that $||P_{j}A_iP_{j}||\le \epsilon ||A_i||$ for $i\le k, j\le r$, that is, a simultaneous paving of the matrices, with $r\le 18k/\epsilon ^2$. As a consequence, we get the optimal asymptotic estimates for paving a single zero-diagonal (not necessarily Hermitian) matrix: every square zero-diagonal complex matrix can be $\epsilon -$paved using $O(\epsilon ^{-2})$ blocks, improving the previously known bound of $O(\epsilon ^{-8})$. We use our result to strengthen a result of Johnson–Ozawa–Schechtman o [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

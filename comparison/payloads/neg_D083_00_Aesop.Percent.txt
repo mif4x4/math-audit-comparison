@@ -1,0 +1,16 @@
+# Negative object neg:D083_00:Aesop.Percent:7518
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7518
+
+## Claim text (candidate pool)
+
+Aesop.Percent | structure | structure Percent where toFloat : Float deriving Inhabited
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

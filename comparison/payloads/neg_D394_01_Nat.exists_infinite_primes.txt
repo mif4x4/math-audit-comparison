@@ -1,0 +1,16 @@
+# Negative object neg:D394_01:Nat.exists_infinite_primes:7905
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7905
+
+## Claim text (candidate pool)
+
+Nat.exists_infinite_primes | theorem | theorem exists_infinite_primes (n : ℕ) : ∃ p, n ≤ p ∧ Prime p
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

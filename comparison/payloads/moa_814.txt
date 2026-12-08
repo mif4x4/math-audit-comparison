@@ -1,0 +1,19 @@
+# Object moa:814
+
+unit_type: claim
+cluster_id: manuscript:Log-abundance-for-compact-Kahler-spaces-under-logarithmic-Iitaka-subadditivity-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The pseudo-effective log adjoint admits a birational decomposition into a semiample positive part and its analytic negative divisor.
+
+## Target (publication)
+target_id: 10.1007/s10240-019-00105-w
+
+Let X be a smooth connected projective manifold, together with an snc orbifold divisor Δ , such that the pair ( X , Δ ) is log-canonical. If K X + Δ is pseudo-effective, we show, among other things, that any quotient of its orbifold cotangent bundle has a pseudo-effective determinant. This improves considerably our previous result (Campana and Păun in Ann. Inst. Fourier. 65:835, 2015), where generic positivity instead of pseudo-effectivity was obtained. One of the new ingredients in the proof is a version of the Bogomolov-McQuillan algebraicity criterion for holomorphic foliations whose minimal slope with respect to a movable class (instead of an ample complete intersection class) is positive.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

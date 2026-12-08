@@ -1,0 +1,19 @@
+# Object moa:82
+
+unit_type: claim
+cluster_id: manuscript:Blochs-Conjecture-for-Surfaces-with-pg-equals-q-equals-0-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Corollary 1.2 (Bloch’s conjecture for surfaces with p_g = 0). Let S be a smooth connected projective surface over C with p_g(S) = 0. Then the Albanese homomorphism alb_S : CH0(S)_0 −→ Alb(S)(C) is an isomorphism of abelian groups, where CH0(S) has integral coefficients.
+
+## Target (publication)
+target_id: 10.1017/cbo9781107325968.009
+
+In this paper we introduce a birational invariant of a smooth projective surface S over a field k, the transcendental part t_2(S) of the motive h(S), and prove a formula for the endomorphism ring of t_2(S) which is a higher dimensional analogue of a classical result of Weil concerning divisorial correspondences. We also prove \nthat t_2(S) =0 iff the Albanese kernel T(S_{k(S)} of the surface S over the field k(S) vanishes. Over the complex field C this is equivalent to Bloch’s conjecture ; p_g(S)=0 implies T(S)=0.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

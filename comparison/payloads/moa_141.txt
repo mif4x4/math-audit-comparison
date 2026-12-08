@@ -1,0 +1,19 @@
+# Object moa:141
+
+unit_type: claim
+cluster_id: manuscript:Uniform-indices-for-semi-log-canonical-log-Calabi-Yau-pairs-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any semi-log-canonical log Calabi–Yau pair \((X,\Delta)\), there exists a positive integer \(m\) (depending only on \(\dim X\) and the set of coefficients of \(\Delta\)) such that \(m(K_X+\Delta)\) is a Cartier divisor.
+
+## Target (publication)
+target_id: 10.4310/jdg/1090347529
+
+A higher dimensional analogue of Kodaira's canonical bundle formula is obtained. As applications, we prove that the log-canonical ring of a klt pair with κ ≤ 3 is finitely generated, and that there exists an effectively computable natural number M such that |MKX| induces the Iitaka fibering for every algebraic threefold X with Kodaira dimension κ = 1.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

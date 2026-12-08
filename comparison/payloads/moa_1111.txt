@@ -1,0 +1,19 @@
+# Object moa:1111
+
+unit_type: claim
+cluster_id: manuscript:Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every fixed x in [1/sqrt(2),1], there is a finite positive constant sigma(x), independent of the domain and its inside lattice approximation, such that the normalized weighted integer Lipschitz height h_delta/sigma(x) converges to the zero-Dirichlet Gaussian free field Phi_D as a random distribution.
+
+## Target (publication)
+target_id: 10.1214/23-aop1658
+
+The Discrete Gaussian model is the lattice Gaussian free field conditioned to be integer-valued. In two dimensions and at sufficiently high temperature, we show that its macroscopic scaling limit on the torus is a multiple of the Gaussian free field. Our proof starts from a single renormalisation group step after which the integer-valued field becomes a smooth field, which we then analyse using the renormalisation group method. This paper also provides the foundation for the construction of the scaling limit of the infinite-volume gradient Gibbs state of the Discrete Gaussian model in the companion paper. Moreover, we develop all estimates for general finite-range interaction with sharp dependence on the range. We expect these estimates to prepare for a future analysis of the spread-out version of the Discrete Gaussian model at its critical temperature.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

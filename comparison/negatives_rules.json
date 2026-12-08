@@ -1,0 +1,34 @@
+{
+ "seed": 20261207,
+ "n_target": 300,
+ "strata": "by source (target_type) x range of embed_cos",
+ "score_axis": "embed_cos",
+ "score_axis_caveat": "embed_cos is a budget filter on candidates (0.35), NOT the decision T_para. For below-threshold pairs the rerank score was not retained; we publish the axis that exists and call it what it is.",
+ "bins": [
+  [
+   0.35,
+   0.45
+  ],
+  [
+   0.45,
+   0.55
+  ],
+  [
+   0.55,
+   0.65
+  ],
+  [
+   0.65,
+   0.75
+  ],
+  [
+   0.75,
+   1.01
+  ]
+ ],
+ "per_stratum": 30,
+ "n_selected": 300,
+ "n_candidate_pool": 70040,
+ "n_strata_covered": 10,
+ "fixed_before_sampling": true
+}

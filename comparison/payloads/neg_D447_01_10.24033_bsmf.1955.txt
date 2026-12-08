@@ -1,0 +1,16 @@
+# Negative object neg:D447_01:10.24033/bsmf.1955:5203
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5203
+
+## Claim text (candidate pool)
+
+Sections des fibrés vectoriels sur une courbe
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

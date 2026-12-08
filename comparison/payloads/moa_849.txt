@@ -1,0 +1,19 @@
+# Object moa:849
+
+unit_type: claim
+cluster_id: manuscript:One-sided-negative-sectional-curvature-and-the-holomorphic-Liouville-property-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The sectional curvatures of g are unbounded below
+
+## Target (publication)
+target_id: 10.1007/bf02566208
+
+We give an upper bound for the Betti numbers of a compact Riemannian manifold in terms of its diameter and the lower bound of the sectional curvatures. This estimate in particular shows that most manifolds admit no metrics of non-negative sectional curvature.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D648_01:AnalyticAt.exists_eventuallyEq_pow_smul_nonzero_iff:6342
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6342
+
+## Claim text (candidate pool)
+
+AnalyticAt.exists_eventuallyEq_pow_smul_nonzero_iff | theorem | theorem exists_eventuallyEq_pow_smul_nonzero_iff (hf : AnalyticAt 𝕜 f z₀) : (∃ (n : ℕ), ∃ (g : 𝕜 → E), AnalyticAt 𝕜 g z₀ ∧ g z₀ ≠ 0 ∧ ∀ᶠ z in 𝓝 z₀, f z = (z - z₀) ^ n • g z) ↔ (¬∀ᶠ z in 𝓝 z₀, f z = 0)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

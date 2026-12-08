@@ -1,0 +1,19 @@
+# Object moa:487
+
+unit_type: claim
+cluster_id: manuscript:Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper derives critical exponents for planar random-cluster models.
+
+## Target (publication)
+target_id: 10.1017/fmp.2022.16
+
+Abstract This paper studies the critical and near-critical regimes of the planar random-cluster model on $\mathbb Z^2$ with cluster-weight $q\in [1,4]$ using novel coupling techniques. More precisely, we derive the scaling relations between the critical exponents $\beta $ , $\gamma $ , $\delta $ , $\eta $ , $\nu $ , $\zeta $ as well as $\alpha $ (when $\alpha \ge 0$ ). As a key input, we show the stability of crossing probabilities in the near-critical regime using new interpretations of the notion of the influence of an edge in terms of the rate of mixing. As a byproduct, we derive a generalisation of Kesten’s classical scaling relation for Bernoulli percolation involving the ‘mixing rate’ critical exponent $\iota $ replacing the four-arm event exponent $\xi _4$ .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

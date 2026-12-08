@@ -1,0 +1,19 @@
+# Object moa:801
+
+unit_type: claim
+cluster_id: manuscript:The-Quasi-Riemann-Hypothesis-September-30-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The supremum of real parts of nontrivial zeros of \(\zeta\) is at most \(7/8\).
+
+## Target (publication)
+target_id: 10.1090/mcom/3665
+
+Given a number field K K of degree n K n_K and with absolute discriminant d K d_K , we obtain an explicit bound for the number N K ( T ) N_K(T) of non-trivial zeros (counted with multiplicity), with height at most T T , of the Dedekind zeta function ζ K ( s ) \zeta _K(s) of K K . More precisely, we show that for T ≥ 1 T \geq 1 , | N K ( T ) − T π log ⁡ ( d K ( T 2 π e ) n K )
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

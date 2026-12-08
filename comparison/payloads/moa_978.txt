@@ -1,0 +1,21 @@
+# Object moa:978
+
+unit_type: claim
+cluster_id: manuscript:The-Exponential-Time-Hypothesis-is-False-October-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper gives a deterministic algorithm that exactly counts satisfying assignments of any fixed-width k-CNF formula in subexponential time and polynomial space, with running time (n+m)^{O_k(1)}2^{O_k(n log log n/√log n)} bit operations. For m=O(n) this is 2^{O_{k,D}(n/√log n)}, and the abstract states it as 2^{n/(log n)^{1/2+o(1)}} up to polynomial factors. This refutes ETH, SETH, Gap-ETH, NSETH, and #ETH because testing whether the count is positive decides satisfiability in deterministic subexponential time.
+
+Need check "abstract states it as 2^{n/(log n)^{1
+
+## Target (publication)
+target_id: 10.1145/2635812
+
+We show conditional lower bounds for well-studied #P-hard problems: The number of satisfying assignments of a 2-CNF formula with n variables cannot be computed in time exp( o ( n )), and the same is true for computing the number of all independent sets in an n -vertex graph. The permanent of an n × n matrix with entries 0 and 1 cannot be computed in time exp( o ( n )). The Tutte polynomial of an n -vertex multigraph cannot be computed in time exp( o ( n )) at most evaluation points ( x , y ) in the case of multigraphs, and it cannot be computed in time exp( o ( n /poly log n )) in the case of simple graphs. Our lower bounds are relative to (variants of) the Exponential Time Hypothesis (ETH), which says that the satisfiability of n -variable 3-CNF formulas cannot be decided in time exp( o ( n )). We relax this hypothesis by introducing its counting version #ETH; namely, that the satisfyin [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

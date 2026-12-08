@@ -1,0 +1,19 @@
+# Object moa:570
+
+unit_type: claim
+cluster_id: manuscript:The-curve-scaling-limit-of-half-plane-double-dimers-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is Theorem 1.1, which proves that the half-plane double-dimer loop collection converges in law to nested CLE₄ as the lattice mesh tends to zero, with full curve-matching of all macroscopic loops.
+
+## Target (publication)
+target_id: 10.1093/imrn/rnac173
+
+We prove a super-exponential decay of probabilities that there exist $n$ crossings of a given quad for a simple $\textrm {CLE}_\kappa (\Omega )$, $\frac {8}{3}<\kappa \le 4$, as $n$ goes to infinity. Besides, being of independent interest, this also provides the missing ingredient in [2] for proving the convergence of probabilities of cylindrical events for the double-dimer loop ensembles to those for the nested $\textrm {CLE}_4(\Omega )$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

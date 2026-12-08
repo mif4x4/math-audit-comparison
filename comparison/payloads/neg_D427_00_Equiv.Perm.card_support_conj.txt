@@ -1,0 +1,16 @@
+# Negative object neg:D427_00:Equiv.Perm.card_support_conj:5269
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5269
+
+## Claim text (candidate pool)
+
+Equiv.Perm.card_support_conj | theorem | theorem card_support_conj : (σ * τ * σ⁻¹).support.card = τ.support.card
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

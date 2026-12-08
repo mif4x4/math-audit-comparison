@@ -1,0 +1,19 @@
+# Object moa:707
+
+unit_type: claim
+cluster_id: manuscript:Weak-mixing-of-triangular-billiards-with-an-irrational-angle-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The unit-speed billiard flow in every nondegenerate Euclidean triangle with at least one angle irrational relative to π is weakly mixing for normalized Liouville measure.
+
+## Target (publication)
+target_id: 10.4007/annals.2026.203.3.1
+
+We prove that there exists a $G_\delta$ dense set of (non-rational) polygons such the billiard flow is weakly mixing with respect to the Liouville measure (on the unit tangent bundle to the billiard). This follows, via a Baire category argument, from showing that for any translation surface the product of the flows in almost every pair of directions is ergodic with respect to Lebesgue measure. This in turn is proven by showing that for every translation surface the flows in almost every pair of directions do not share non-trivial common eigenvalues.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D407_00:10.1112/s0010437x22007679:5827
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5827
+
+## Claim text (candidate pool)
+
+We show that if $\mathcal {A}\subset \{1,\ldots,N\}$ has no solutions to $a-b=n^2$ with $a,b\in \mathcal {A}$ and $n\geq 1$ , then \[ \lvert \mathcal{A}\rvert \ll \frac{N}{(\log N)^{c\log\log \log N}} \] for some absolute constant $c>0$ . This improves upon a result of Pintz, Steiger, and Szemerédi.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

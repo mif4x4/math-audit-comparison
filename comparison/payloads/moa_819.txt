@@ -1,0 +1,19 @@
+# Object moa:819
+
+unit_type: claim
+cluster_id: manuscript:Nonuniqueness-for-Bounded-Measurable-Scalar-Conductivities-in-Three-Dimensions-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exist two distinct uniformly positive bounded measurable scalar conductivities on the ball B(0,3) that are equal to one near the boundary, differ on a set of positive measure, and have identical full weak Dirichlet-to-Neumann operators.
+
+## Target (publication)
+target_id: 10.4007/annals.2006.163.265
+
+We show that the Dirichlet to Neumann map for the equation $ \nabla\cdot\sigma\nabla u = 0$ in a two-dimensional domain uniquely determines the bounded measurable conductivity $ \sigma$. This gives a positive answer to a question of A. P. Calderón from 1980. Earlier the result has been shown only for conductivities that are sufficiently smooth. In higher dimensions the problem remains open.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

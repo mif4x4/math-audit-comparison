@@ -1,0 +1,19 @@
+# Object moa:227
+
+unit_type: claim
+cluster_id: manuscript:Ground-state-condensation-in-the-dilute-hard-sphere-gas-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+In the thermodynamic limit and at sufficiently low density, any normalized complex bosonic ground vector of a dilute hard-sphere gas exhibits a strictly positive constant-orbital occupation (Bose–Einstein condensation).
+
+## Target (publication)
+target_id: 10.1007/s00023-026-01676-1
+
+We consider a dilute Bose gas in the thermodynamic limit and prove a lower bound on the free energy for low temperatures which is in agreement with the conjecture of Lee–Huang–Yang on the excitation spectrum of the system. Combining techniques of Fournais and Solovej (Invent Math 232(2):863–994, 2023) and Haberberger et al. (The free energy of dilute Bose gases at low temperatures, 2023), we give a simpler and shorter proof resolving the case of strong interactions, including the hard-core potential.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D358_02:Turing.TM2OutputsInTime:5705
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5705
+
+## Claim text (candidate pool)
+
+Turing.TM2OutputsInTime | def | def TM2OutputsInTime (tm : FinTM2) (l : List (tm.Γ tm.k₀)) (l' : Option (List (tm.Γ tm.k₁))) (m : ℕ) := EvalsToInTime tm.step (initList tm l) ((Option.map (haltList tm)) l') m
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

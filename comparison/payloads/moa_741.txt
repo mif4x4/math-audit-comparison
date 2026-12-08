@@ -1,0 +1,19 @@
+# Object moa:741
+
+unit_type: claim
+cluster_id: manuscript:The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The General Mahler conjecture holds for all convex bodies in every dimension n≥1.
+
+## Target (publication)
+target_id: 10.1353/ajm.2022.0027
+
+Following ideas of Iriyeh and Shibata we give a short proof of the three-dimensional Mahler conjecture {\mf for symmetric convex bodies}. Our contributions include, in particular, simple self-contained proofs of their two key statements. The first of these is an equipartition (ham sandwich type) theorem which refines a celebrated result of Hadwiger and, as usual, can be proved using ideas from equivariant topology. The second is an inequality relating the product volume to areas of certain sections and their duals. We observe that these ideas give a large family of convex sets in every dimension for which the Mahler conjecture holds true. Finally we give an alternative proof of the characterization of convex bodies that achieve the equality case and establish a {\mf new} stability result.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

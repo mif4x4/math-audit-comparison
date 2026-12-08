@@ -1,0 +1,19 @@
+# Object moa:88
+
+unit_type: claim
+cluster_id: manuscript:Log-abundance-in-numerical-dimension-one-for-threefolds-in-positive-characteristic-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1. Let k be an algebraically closed field of characteristic p > 3. Let (X,B) be a projective log canonical threefold pair over k, where X is normal, B is an effective Q-divisor, and KX + B is Q-Cartier. If KX + B is nef and has numerical dimension one, then KX + B is semiample.
+
+## Target (publication)
+target_id: 10.24033/asens.2269
+
+We prove that if $(X,A+B)$ is a pair defined over an algebraically closed field of positive characteristic such that $(X,B)$ is strongly $F$-regular, $A$ is ample and $K_X+A+B$ is strictly nef, then $K_X+A+B$ is ample. Similarly, we prove that for a log pair $(X,A+B)$ with $A$ being ample and $B$ effective, $K_X+A+B$ is big if it is nef and of maximal nef dimension. As an application, we establish a rationality theorem for the nef threshold and various results towards the minimal model program in dimension three in positive characteristic.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D742_03:10.1017/etds.2022.43:3805
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.3805
+
+## Claim text (candidate pool)
+
+Abstract Furstenberg–Zimmer structure theory refers to the extension of the dichotomy between the compact and weakly mixing parts of a measure-preserving dynamical system and the algebraic and geometric descriptions of such parts to a conditional setting, where such dichotomy is established relative to a factor and conditional analogs of those algebraic and geometric descriptions are sought. Altho
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

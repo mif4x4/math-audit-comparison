@@ -1,0 +1,19 @@
+# Object moa:403
+
+unit_type: claim
+cluster_id: manuscript:Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If a set contains a unit segment in every direction then its Hausdorff dimension is 4
+
+## Target (publication)
+target_id: 10.2307/2661389
+
+A Besicovitch set is a set which contains a unit line segment in any direction. It is known that the Minkowski and Hausdorff dimensions of such a set must be greater than or equal to 5/2 in R3. In this paper we show that the Minkowski dimension must in fact be greater than 5/2 + ε for some absolute constant $\varepsilon > 0$. One observation arising from the argument is that Besicovitch sets of near-minimal dimension have to satisfy certain strong properties, which we call "stickiness," "planiness," and "graininess."
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

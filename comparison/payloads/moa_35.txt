@@ -1,0 +1,19 @@
+# Object moa:35
+
+unit_type: claim
+cluster_id: manuscript:Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every integer n≥ 2 and κ∈R , a complete separable metric space is an n‑dimensional Alexandrov space of curvature at least κ if and only if, with reference measure Hⁿ, it is a full‑support RCD((n− 1)κ,n ) space whose distributional sectional curvature is at least κ in Gigli’s original global test classes.
+
+## Target (publication)
+target_id: 10.4310/cag.2023.v31.n6.a6
+
+In this paper we prove that in the class of metric measure spaces with Alexandrov curvature bounded from below the Riemannian curvature-dimension condition $RCD(K,N)$ with $K\in \mathbb{R}$ and $N\in [1,\infty)$ is preserved under doubling and gluing constructions.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

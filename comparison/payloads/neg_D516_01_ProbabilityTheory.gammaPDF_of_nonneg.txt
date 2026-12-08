@@ -1,0 +1,16 @@
+# Negative object neg:D516_01:ProbabilityTheory.gammaPDF_of_nonneg:4362
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4362
+
+## Claim text (candidate pool)
+
+ProbabilityTheory.gammaPDF_of_nonneg | lemma | lemma gammaPDF_of_nonneg {a r x : ℝ} (hx : 0 ≤ x) : gammaPDF a r x = ENNReal.ofReal (r ^ a / (Gamma a) * x ^ (a-1) * exp (-(r * x))) := by simp only [gammaPDF_eq, if_pos hx]
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,16 @@
+# Negative object neg:D710_02:SzemerediRegularity.initialBound:4955
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4955
+
+## Claim text (candidate pool)
+
+SzemerediRegularity.initialBound | def | noncomputable def initialBound : ℕ := max 7 <| max l <| ⌊log (100 / ε ^ 5) / log 4⌋₊ + 1
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

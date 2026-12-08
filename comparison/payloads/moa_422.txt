@@ -1,0 +1,19 @@
+# Object moa:422
+
+unit_type: claim
+cluster_id: manuscript:Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Nearest-neighbor Bernoulli bond percolation on Z^3 has almost surely no infinite open cluster at its critical parameter.
+
+## Target (publication)
+target_id: 10.1214/aop/1022855750
+
+A few years ago, Grimmett, Kesten and Zhang proved that for supercritical bond percolation on $\mathbf{Z}^3$, simple random walk on the infinite cluster is a.s. transient. We generalize this result to a class of wedges in $\mathbf{Z}^3$ including, for any $\varepsilon \epsilon (0, 1)$, the wedge $\mathscr{W}_{\varepsilon} = {(x, y, z) \epsilon \mathbf{Z}^3: x \geq 0, |z| \leq x^{\varepsilon}}$ which can be thought of as representing a $(2 + \varepsilon)$-dimensional lattice. Our proof builds on recent work of Benjamini, Pemantle and Peres, and involves the construction of finite-energy flows using nearest-neighbor walks on Z with low predictability profile. Along the way, we obtain some new results on attainable decay rates for predictability profiles of nearest-neighbor walks.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

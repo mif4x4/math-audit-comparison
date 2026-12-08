@@ -1,0 +1,19 @@
+# Object moa:567
+
+unit_type: claim
+cluster_id: manuscript:Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper shows that the interior of subextremal Kerr black holes develops weak null singularities under small perturbations
+
+## Target (publication)
+target_id: 10.4007/annals.2025.202.2.1
+
+We initiate a series of works where we study the interior of dynamical rotating vacuum black holes without symmetry. In the present paper, we take up the problem starting from appropriate Cauchy data for the Einstein vacuum equations defined on a hypersurface already within the black hole interior, representing the expected geometry just inside the event horizon. We prove that, for all such data, the maximal Cauchy evolution can be extended across a non-trivial piece of Cauchy horizon as a Lorentzian manifold with continuous metric. In subsequent work, we will retrieve our assumptions on data assuming only that the black hole event horizon geometry suitably asymptotes to a rotating Kerr solution. In particular, if the exterior region of the Kerr family is proven to be dynamically stable---as is widely expected---then it will follow that the $C^0$-inextendibility formulation of Penrose's [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

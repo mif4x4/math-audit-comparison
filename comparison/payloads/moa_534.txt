@@ -1,0 +1,19 @@
+# Object moa:534
+
+unit_type: claim
+cluster_id: manuscript:The-Abelian-Zilber-Pink-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is the proof of the abelian Zilber–Pink conjecture over number fields in arbitrary dimension, asserting finiteness of maximal atypical subvarieties of an irreducible subvariety X inside its special closure S.
+
+## Target (publication)
+target_id: 10.4171/cmh/183
+
+We elucidate the structure of various exceptional subsets appearing in parts I and II in order to prove new results on the Zilber–Pink conjecture for abelian varieties. In particular, we obtain boundedness of height on the intersection of interest for all non-degenerate varieties (in a precise sense). The main idea to prove that our exceptional subsets are closed comes from a result of Bombieri, Masser and Zannier on tori and we follow the same approach through so-called anomalous subvarieties but we have to allow extra generality in the definition. We also use in a crucial way a theorem of Ax on analytic subgroups of algebraic groups.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

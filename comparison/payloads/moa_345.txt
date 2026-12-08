@@ -1,0 +1,19 @@
+# Object moa:345
+
+unit_type: claim
+cluster_id: manuscript:A-Three-Dimensional-Counterexample-to-Integer-Degree-Harmonic-Dimension-Comparison-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any 4/9 < v < 1 and 1 < c < 9v/4, the constructed metrics admit at least c(k+1)² linearly independent real harmonic functions of pointwise growth ≤ k for all sufficiently large integers k.
+
+## Target (publication)
+target_id: 10.4310/jdg/1214442883
+
+Soit M une variete de Riemann a n dimensions a courbure de Ricci non negative. On suppose que le volume des boules geodesiques de rayon r centrees en un point x∈M satisfait V(B x (r))=O(r h ). Alors la dimension de l'espace des fonctions harmoniques a croissance lineaire sur M doit etre ≤k
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

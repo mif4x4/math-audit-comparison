@@ -1,0 +1,16 @@
+# Negative object neg:D481_04:SzemerediRegularity.eps_le_card_star_div:6116
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6116
+
+## Claim text (candidate pool)
+
+SzemerediRegularity.eps_le_card_star_div | theorem | private theorem eps_le_card_star_div [Nonempty α] (hPα : P.parts.card * 16 ^ P.parts.card ≤ card α) (hPε : ↑100 ≤ ↑4 ^ P.parts.card * ε ^ 5) (hε₁ : ε ≤ 1) (hU : U ∈ P.parts) (hV : V ∈ P.parts) (hUV : U ≠ V) (hunif : ¬G.IsUniform ε U V) : ↑4 / ↑5 * ε ≤ (star hP G ε hU V).card / ↑4 ^ P.parts.card
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

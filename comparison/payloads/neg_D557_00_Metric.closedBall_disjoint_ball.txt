@@ -1,0 +1,16 @@
+# Negative object neg:D557_00:Metric.closedBall_disjoint_ball:6560
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.656
+
+## Claim text (candidate pool)
+
+Metric.closedBall_disjoint_ball | theorem | theorem closedBall_disjoint_ball (h : δ + ε ≤ dist x y) : Disjoint (closedBall x δ) (ball y ε)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

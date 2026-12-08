@@ -1,0 +1,16 @@
+# Negative object neg:D658_01:completedZeta_eq_tsum_of_one_lt_re:5770
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.577
+
+## Claim text (candidate pool)
+
+completedZeta_eq_tsum_of_one_lt_re | theorem | theorem completedZeta_eq_tsum_of_one_lt_re {s : ℂ} (hs : 1 < re s) : completedRiemannZeta s = (π : ℂ) ^ (-s / 2) * Gamma (s / 2) * ∑' n : ℕ, 1 / (n : ℂ) ^ s
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

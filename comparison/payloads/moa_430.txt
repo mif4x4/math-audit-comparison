@@ -1,0 +1,19 @@
+# Object moa:430
+
+unit_type: claim
+cluster_id: manuscript:Hellinger-contraction-with-arbitrary-Boolean-output-bias-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+As an information-theoretic consequence it obtains the Courtade–Kumar bound I(f(X);Y) ≤ 1−h
+
+## Target (publication)
+target_id: 10.1109/isit.2016.7541349
+
+Suppose X is a uniformly distributed n-dimensional binary vector and Y is obtained by passing X through a binary symmetric channel with crossover probability α. A recent conjecture by Courtade and Kumar postulates that I(f(X); Y ) ≤ 1 - h(α) for any Boolean function f. So far, the best known upper bound was essentially I(f(X); Y ) ≤ (1 - 2α)2. In this paper, we derive a new upper bound that holds for all balanced functions, and improves upon the best known previous bound for α > 1 over 3.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

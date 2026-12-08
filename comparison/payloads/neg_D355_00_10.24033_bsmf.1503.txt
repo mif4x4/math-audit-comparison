@@ -1,0 +1,16 @@
+# Negative object neg:D355_00:10.24033/bsmf.1503:4479
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4479
+
+## Claim text (candidate pool)
+
+Questions de rationalité des diviseurs en géométrie algébrique
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

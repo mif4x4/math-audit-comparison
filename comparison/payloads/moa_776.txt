@@ -1,0 +1,19 @@
+# Object moa:776
+
+unit_type: claim
+cluster_id: manuscript:Sharp-one-dimensional-Lieb-Thirring-inequalities-for-matrix-potentials-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The constant \(C_\gamma\) in the one‑dimensional Lieb–Thirring inequality is optimal among scalars and does not depend on the matrix dimension.
+
+## Target (publication)
+target_id: 10.1007/bf02392782
+
+We show how a matrix version of the Buslaev-Faddeev-Zakharov trace formulae for a one-dimensional Schrödinger operator leads to Lieb-Thirring inequalities with sharp constants $L^{cl}_{γ,d}$ with $γ\ge 3/2$ and arbitrary $d\ge 1$. (revised, to appear in Acta Math)
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

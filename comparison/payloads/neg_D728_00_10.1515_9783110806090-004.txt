@@ -1,0 +1,18 @@
+# Negative object neg:D728_00:10.1515/9783110806090-004:7201
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7202
+
+## Claim text (candidate pool)
+
+Let X be a compact Kaehler manifold. We expect that any direct sum decomposition of the tangent bundle T(X) comes from a splitting of the universal covering space of X as a product of manifolds, in such a way that the given decomposition of T(X) lifts to the canonical decomposition of the tangent bundle of a product. We prove this assertion when X is a Kaehler-Einstein manifold or a Kaehler surfac
+
+## Target
+
+target_id: 10.1515/9783110806090-004
+
+Let X be a compact Kaehler manifold. We expect that any direct sum decomposition of the tangent bundle T(X) comes from a splitting of the universal covering space of X as a product of manifolds, in such a way that the given decomposition of T(X) lifts to the canonical decomposition of the tangent bundle of a product. We prove this assertion when X is a Kaehler-Einstein manifold or a Kaehler surface. Simple examples show that the Kaehler hypothesis is necessary.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

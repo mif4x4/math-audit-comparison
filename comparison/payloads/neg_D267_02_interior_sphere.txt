@@ -1,0 +1,16 @@
+# Negative object neg:D267_02:interior_sphere:5184
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5184
+
+## Claim text (candidate pool)
+
+interior_sphere | theorem | theorem interior_sphere (x : E) {r : ℝ} (hr : r ≠ 0) : interior (sphere x r) = ∅
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

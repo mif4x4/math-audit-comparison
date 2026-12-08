@@ -1,0 +1,19 @@
+# Object moa:839
+
+unit_type: claim
+cluster_id: manuscript:The-geometric-case-of-the-Erdos-similarity-conjecture-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every \(q\in(0,1)\) and \(\eta\in(0,1)\), there exists a compact set \(E_{q,\eta}\subseteq[0,1]\) with measure greater than \(1-\eta\) that contains no nontrivial affine copy of \(G_q=\{q^n:n\ge1\}\).
+
+## Target (mathlib)
+target_id: MeasureTheory.IsFundamentalDomain.exists_ne_one_smul_eq
+
+MeasureTheory.IsFundamentalDomain.exists_ne_one_smul_eq | theorem | @[to_additive "If the additive action of a countable group `G` admits an invariant measure `μ` with a fundamental domain `s`, then every null-measurable set `t` of measure strictly greater than `μ s` contains two points `x y` such that `g +ᵥ x = y` for some `g ≠ 0`."] theorem exists_ne_one_smul_eq (hs : IsFundamentalDomain G s μ) (htm : NullMeasurableSet t μ) (ht : μ s < μ t) : ∃ x ∈ t, ∃ y ∈ t, ∃ g, g ≠ (1 : G) ∧ g • x = y
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

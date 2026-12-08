@@ -1,0 +1,18 @@
+# Negative object neg:D276_02:10.1090/jams/907:7588
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7588
+
+## Claim text (candidate pool)
+
+We prove that every Besicovitch set in R 3 \mathbb {R}^3 must have Hausdorff dimension at least 5 / 2 + ϵ 0 5/2+\epsilon _0 for some small constant ϵ 0 > 0 \epsilon _0>0 . This follows from a more general result about the volume of unions of tubes that satisfies the Wolff axioms. Our proof grapples with a new “almost counterexample” to the Kakeya conjecture, which we call the SL 2 \operatorname {S
+
+## Target
+
+target_id: 10.1090/jams/907
+
+We prove that every Besicovitch set in R 3 \mathbb {R}^3 must have Hausdorff dimension at least 5 / 2 + ϵ 0 5/2+\epsilon _0 for some small constant ϵ 0 > 0 \epsilon _0>0 . This follows from a more general result about the volume of unions of tubes that satisfies the Wolff axioms. Our proof grapples with a new “almost counterexample” to the Kakeya conjecture, which we call the SL 2 \operatorname {SL}_2 example; this object resembles a Besicovitch set that has Minkowski dimension 3 but Hausdorff dimension 5 / 2 5/2 . We believe this example may be an interesting object for future study.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

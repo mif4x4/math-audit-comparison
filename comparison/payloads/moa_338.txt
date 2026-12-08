@@ -1,0 +1,19 @@
+# Object moa:338
+
+unit_type: claim
+cluster_id: manuscript:Brownian-continuum-random-tree-limits-of-finite-Fortuin-Kasteleyn-maps-above-four-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Fortuin–Kasteleyn maps converge to a Brownian continuum random tree in the Gromov–Hausdorff–Prokhorov topology.
+
+## Target (publication)
+target_id: 10.1214/12-aop792
+
+We consider a random planar map $M_{n}$ which is uniformly distributed over the class of all rooted $q$-angulations with $n$ faces. We let $\mathbf{m}_{n}$ be the vertex set of $M_{n}$, which is equipped with the graph distance $d_{\mathrm{gr}}$. Both when $q\geq4$ is an even integer and when $q=3$, there exists a positive constant $c_{q}$ such that the rescaled metric spaces $(\mathbf{m}_{n},c_{q}n^{-1/4}d_{\mathrm{gr}})$ converge in distribution in the Gromov–Hausdorff sense, toward a universal limit called the Brownian map. The particular case of triangulations solves a question of Schramm.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:127
+
+unit_type: claim
+cluster_id: manuscript:A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A uniform lower bound of at least \(1/25\) exists on the gap above the Laughlin state for sufficiently large systems.
+
+## Target (publication)
+target_id: 10.1007/s00220-018-3181-1
+
+We prove sharp density upper bounds on optimal length-scales for the ground states of classical 2D Coulomb systems and generalizations thereof. Our method is new, based on an auxiliary Thomas–Fermi-like variational model. Moreover, we deduce density upper bounds for the related low-temperature Gibbs states. Our motivation comes from fractional quantum Hall physics, more precisely, the perturbation of the Laughlin state by external potentials or impurities. These give rise to a class of many-body wave-functions that have the form of a product of the Laughlin state and an analytic function of many variables. This class is related via Laughlin’s plasma analogy to Gibbs states of the generalized classical Coulomb systems we consider. Our main result shows that the perturbation of the Laughlin state cannot increase the particle density anywhere, with implications for the response of FQHE syst [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D209_00:10.1112/s0024610701002861:4028
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4028
+
+## Claim text (candidate pool)
+
+A uniform version of the Schanuel conjecture is discussed that has some model-theoretical motivation. This conjecture is assumed, and it is proved that any ‘non-obviously-contradictory’ system of equations in the form of exponential sums with real exponents has a solution.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

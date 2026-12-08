@@ -1,0 +1,16 @@
+# Negative object neg:D479_01:Function.LeftInverse.eq_rightInverse:4395
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4395
+
+## Claim text (candidate pool)
+
+Function.LeftInverse.eq_rightInverse | theorem | theorem LeftInverse.eq_rightInverse {f : α → β} {g₁ g₂ : β → α} (h₁ : LeftInverse g₁ f) (h₂ : RightInverse g₂ f) : g₁ = g₂
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

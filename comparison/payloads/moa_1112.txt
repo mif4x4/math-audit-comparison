@@ -1,0 +1,19 @@
+# Object moa:1112
+
+unit_type: claim
+cluster_id: manuscript:A-latest-anchor-induction-with-spectrally-compact-masks-for-worst-case-trace-reconstruction-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For retention probability p, an upper bound exp(O(p^{-1}(log n)^3(1+log log(2n))^6)) on number of traces.
+
+## Target (publication)
+target_id: 10.1214/20-aihp1089
+
+We improve the lower bound on worst case trace reconstruction from Ω(n5/4logn) to Ω(n3/2log7n). As a consequence, we improve the lower bound on average case trace reconstruction from Ω(log9/4n loglogn) to Ω(log5/2n(loglogn)7).
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

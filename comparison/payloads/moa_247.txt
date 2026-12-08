@@ -1,0 +1,19 @@
+# Object moa:247
+
+unit_type: claim
+cluster_id: manuscript:A-sharp-entropy-bound-and-the-simplex-inequality-for-isotropic-constants-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The simplex inequality holds for isotropic constants.
+
+## Target (publication)
+target_id: 10.1112/s0025579315000133
+
+The isotropic constant is an affine-invariant measure of the spread of a convex body . For a -dimensional convex body , can be defined by , where is the covariance matrix of the uniform distribution on . It is an open problem to find a tight asymptotic upper bound of the isotropic constant as a function of the dimension. It has been conjectured that there is a universal constant upper bound. The conjecture is known to be true for several families of bodies, in particular, highly symmetric bodies such as bodies having an unconditional basis. It is also known that maximizers cannot be smooth. In this work we study bodies that are neither smooth nor highly symmetric by showing progress towards reducing to a highly symmetric case among non-smooth bodies. More precisely, we study the set of maximizers among simplicial polytopes and we show that if a simplicial polytope is a maximizer of the i [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

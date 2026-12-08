@@ -1,0 +1,19 @@
+# Object moa:582
+
+unit_type: claim
+cluster_id: manuscript:The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every fixed \(p\in(0,1)\setminus\{1/2\}\), \(\lim_{n\to\infty}\Prob(\det A_n^{(p)}=0)^{1/n}=p^2+(1-p)^2\).
+
+## Target (publication)
+target_id: 10.4007/annals.2020.191.2.6
+
+For each $n$, let $M_n$ be an $n\times n$ random matrix with independent $\pm 1$ entries. We show that $\mathbb{P}\{M_n \mathrm{is\ singular}\} = (1/2 + o_n(1))^n$, which settles an old problem. Some generalizations are considered.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

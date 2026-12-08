@@ -1,0 +1,19 @@
+# Object moa:768
+
+unit_type: claim
+cluster_id: manuscript:Prescribed-large-volume-charges-on-threefolds-with-trivial-canonical-bundle-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For a smooth projective complex threefold with trivial canonical bundle, there exists a threshold volume such that the constructed stability conditions are defined on an open set of real twists (or ample directions) above this threshold.
+
+## Target (publication)
+target_id: 10.1007/s00222-019-00888-z
+
+We study the Clifford type inequality for a particular type of curves $$C_{2,2,5}$$ , which are contained in smooth quintic threefolds. This allows us to prove some stronger Bogomolov–Gieseker type inequalities for Chern characters of stable sheaves and tilt-stable objects on smooth quintic threefolds. Employing the previous framework by Bayer, Bertram, Macrì, Stellari and Toda, we construct an open subset of stability conditions on every smooth quintic threefold in $$\mathbf {P}^4_{\mathbb {C}}$$ .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:61
+
+unit_type: claim
+cluster_id: manuscript:Uniform-Pluricanonical-Iitaka-Fibrations-October-3-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Let d≥ 0, and let Φ⊂ [0, 1]∩Q satisfy the descending chain condition. There is an integer a(d, Φ)> 0 such that every projective log canonical pair (X,B ) of dimension d, with boundary coefficients in Φ and K X +B∼ Q 0, satisfies a(d,Φ)(KX +B)∼0.
+
+## Target (publication)
+target_id: 10.1112/s0010437x13007495
+
+We prove the finiteness of log pluricanonical representations for projective log canonical pairs with semi-ample log canonical divisor. As a corollary, we obtain that the log canonical divisor of a projective semi log canonical pair is semi-ample if and only if the log canonical divisor of its normalization is semi-ample. We also treat many other applications.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

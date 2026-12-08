@@ -1,0 +1,19 @@
+# Object moa:1046
+
+unit_type: claim
+cluster_id: manuscript:A-Counterexample-to-the-Infinite-Matroid-Packing-Covering-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exist two self-dual partitional matroids on a countably infinite ground set that admit no packing/covering partition.
+
+## Target (publication)
+target_id: 10.6028/jres.069b.004
+
+A matroid M is a finit e se t M of e le me nts with a famil y of subsets, calle d inde pe nde nt, s uc h th a t (I) every su bset of an ind e pe nd e nt se t is indepe nde nt, and ( 2) for e ve ry s ubset A of M , all maximal inde pe nd e nt s ub sets of A have th e sa me ca rdinality , calle d th e rank r\A) o f A. It is proved that a matroid ca n be partitione d into as few as k sets, eac h ind e pe nd e nt , if and o nly if e ve ry s ub se t A has cardinality at mos t k .r(A ).
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

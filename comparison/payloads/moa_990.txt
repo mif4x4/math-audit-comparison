@@ -1,0 +1,19 @@
+# Object moa:990
+
+unit_type: claim
+cluster_id: manuscript:Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The near-boundary Birkhoff conjecture holds for smooth positively curved planar convex billiards.
+
+## Target (publication)
+target_id: 10.4007/annals.2022.196.1.2
+
+In this paper we prove the Birkhoff-Poritsky conjecture for centrally-symmetric $C^2$-smooth convex planar billiards. We assume that the domain $\mathcal{A}$ between the invariant curve of $4$-periodic orbits and the boundary of the phase cylinder is foliated by $C^0$-invariant curves. Under this assumption we prove that the billiard curve is an ellipse. For the original Birkhoff-Poritsky formulation we show that if a neighborhood of the boundary of billiard domain has a $C^1$-smooth foliation by convex caustics of rotation numbers in the interval $(0; 1/4]$, then the boundary curve is an ellipse. In the language of first integrals one can assert that if the billiard inside a centrally-symmetric $C^2$-smooth convex curve $\gamma$ admits a $C^1$-smooth first integral with non-vanishing gradient on $\mathcal{A}$, then the curve $\gamma$ is an ellipse. The main ingredients of the proof are [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

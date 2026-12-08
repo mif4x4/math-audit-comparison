@@ -1,0 +1,19 @@
+# Object moa:522
+
+unit_type: claim
+cluster_id: manuscript:Termination-of-generalized-canonical-flips-on-compact-Kahler-fourfolds-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves that every sequence of generalized-canonical flips on compact Kähler fourfolds with rational boundary and fixed rational analytically nef b-divisor terminates, provided the small morphisms are projective.
+
+## Target (publication)
+target_id: 10.1007/s00209-025-03766-y
+
+Abstract Let (X, B) be a pseudo-effective log canonical 4-fold over an algebraically closed field of characteristic zero. We prove that any sequence of $$(K_X+B)$$ ( K X + B ) -flips terminates. In particular, any minimal model program for (X, B) terminates.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

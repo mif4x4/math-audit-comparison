@@ -1,0 +1,16 @@
+# Negative object neg:D218_02:ZeroAtInftyContinuousMap.uniformContinuous:4489
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4489
+
+## Claim text (candidate pool)
+
+ZeroAtInftyContinuousMap.uniformContinuous | theorem | theorem uniformContinuous (f : F) : UniformContinuous (f : β → γ)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

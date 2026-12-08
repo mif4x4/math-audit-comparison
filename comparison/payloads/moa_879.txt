@@ -1,0 +1,19 @@
+# Object moa:879
+
+unit_type: claim
+cluster_id: manuscript:Quaternionic-Division-Points-on-Curves-in-the-Siegel-Threefold-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For a reduced irreducible closed Hodge-generic algebraic curve C in A_2, the set of points whose full geometric rational endomorphism algebra is an indefinite quaternion division algebra over Q is finite.
+
+## Target (publication)
+target_id: 10.1016/j.crma.2009.09.025
+
+We prove that the Abelian K -surfaces whose endomorphism algebra is a rational quaternion algebra are parametrized, up to isogeny, by the K -rational points of the quotient of certain Shimura curves by the group of their Atkin–Lehner involutions.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:508
+
+unit_type: claim
+cluster_id: manuscript:QAOA-attains-the-SK-ground-state-energy-in-the-thermodynamic-first-limit-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves that QAOA attains the Sherrington-Kirkpatrick (SK) ground-state energy in the thermodynamic-first limit.
+
+## Target (publication)
+target_id: 10.1103/2w94-rymn
+
+The quantum approximate optimization algorithm (QAOA) achieves monotonically improving performance with circuit depth p, yet the study of the high-depth regime has been obstructed by the exponential in p cost of existing exact evaluation techniques. In this Letter, we prove that, in the infinite-size limit, the depth-p QAOA state for the Sherrington-Kirkpatrick (SK) model converges to the state of a spin coupled to p bosonic modes. We simulate the spi-boson system using matrix product states and provide numerical evidence that QAOA obtains a (1-ε) approximation to the optimal energy of the SK model with circuit depth O(n/ε^{1.13}) in the average case. The modest computational cost of our approach allows us to optimize QAOA parameters and observe that QAOA achieves ϵ≲2.2% at p=160 in the infinite-size limit, extending far beyond p≤20 accessible to prior exact methods. Our mapping provides [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

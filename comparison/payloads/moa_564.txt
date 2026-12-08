@@ -1,0 +1,19 @@
+# Object moa:564
+
+unit_type: claim
+cluster_id: manuscript:Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper establishes generic \(C^2\) future inextendibility for subextremal Kerr spacetimes
+
+## Target (publication)
+target_id: 10.4007/annals.2019.190.1.1
+
+This is the first and main paper of a two-part series, in which we prove the $C^{2}$-formulation of the strong cosmic censorship conjecture for the Einstein--Maxwell-(real)-scalar-field system in spherical symmetry for two-ended asymptotically flat data. For this model, it is known through the works of Dafermos and Dafermos--Rodnianski that the maximal globally hyperbolic future development of any admissible two-ended asymptotically flat Cauchy initial data set possesses a non-empty Cauchy horizon, across which the spacetime is $C^{0}$-future-extendible. (In particular, the $C^{0}$-formulation of the strong cosmic censorship conjecture is false.) Nevertheless, the main conclusion of the present series of papers is that for a generic (in the sense of being open and dense relative to appropriate topologies) class of such data, the spacetime is future-inextendible with a Lorentzian metric o [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

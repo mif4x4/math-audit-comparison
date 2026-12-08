@@ -1,0 +1,19 @@
+# Object moa:36
+
+unit_type: claim
+cluster_id: manuscript:Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+We prove Campana’s orbifold Iitaka subadditivity conjecture for rational simple normal crossing boundaries on compact manifolds in Fujiki class C, including coefficient one.
+
+## Target (publication)
+target_id: 10.4310/mrl.2015.v22.n6.a8
+
+We prove a boundedness result for klt pairs (X, B) such that K X + B ≡ 0 and B is big.As a consequence we obtain a positive answer to the Effective Iitaka Fibration Conjecture for klt pairs with big boundary.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

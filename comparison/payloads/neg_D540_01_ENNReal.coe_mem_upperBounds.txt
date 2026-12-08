@@ -1,0 +1,16 @@
+# Negative object neg:D540_01:ENNReal.coe_mem_upperBounds:7069
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7069
+
+## Claim text (candidate pool)
+
+ENNReal.coe_mem_upperBounds | theorem | theorem coe_mem_upperBounds {s : Set ℝ≥0} : ↑r ∈ upperBounds (ofNNReal '' s) ↔ r ∈ upperBounds s
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

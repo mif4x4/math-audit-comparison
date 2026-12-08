@@ -1,0 +1,16 @@
+# Negative object neg:D528_02:TopologicalSpace.isTopologicalBasis_of_cover:6542
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6542
+
+## Claim text (candidate pool)
+
+TopologicalSpace.isTopologicalBasis_of_cover | theorem | theorem isTopologicalBasis_of_cover {ι} {U : ι → Set α} (Uo : ∀ i, IsOpen (U i)) (Uc : ⋃ i, U i = univ) {b : ∀ i, Set (Set (U i))} (hb : ∀ i, IsTopologicalBasis (b i)) : IsTopologicalBasis (⋃ i : ι, image ((↑) : U i → α) '' b i)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

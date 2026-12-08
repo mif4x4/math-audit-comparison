@@ -1,0 +1,18 @@
+# Negative object neg:D101_01:10.4007/annals.2012.176.3.4:7196
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7196
+
+## Claim text (candidate pool)
+
+In this paper we settle affirmatively Shafarevich’s uniformization conjecture for varieties with linear fundamental groups. We prove the strongest to date uniformization result — the universal covering space of a complex projective manifold with a linear fundamental group is holomorphically convex. The proof is based on both known and newly developed techniques in non-abelian Hodge theory.
+
+## Target
+
+target_id: 10.4007/annals.2012.176.3.4
+
+In this paper we settle affirmatively Shafarevich’s uniformization conjecture for varieties with linear fundamental groups. We prove the strongest to date uniformization result — the universal covering space of a complex projective manifold with a linear fundamental group is holomorphically convex. The proof is based on both known and newly developed techniques in non-abelian Hodge theory.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

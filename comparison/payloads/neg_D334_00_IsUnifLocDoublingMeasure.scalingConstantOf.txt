@@ -1,0 +1,16 @@
+# Negative object neg:D334_00:IsUnifLocDoublingMeasure.scalingConstantOf:3925
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.3925
+
+## Claim text (candidate pool)
+
+IsUnifLocDoublingMeasure.scalingConstantOf | def | def scalingConstantOf (K : ℝ) : ℝ≥0 := max (Classical.choose <| exists_eventually_forall_measure_closedBall_le_mul μ K) 1
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

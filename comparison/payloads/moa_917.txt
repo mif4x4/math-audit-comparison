@@ -1,0 +1,19 @@
+# Object moa:917
+
+unit_type: claim
+cluster_id: manuscript:The-Boltzmann-Grad-limit-for-stable-radial-potentials-on-regular-kinetic-intervals-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+"The main result is a regular-lifespan Boltzmann–Grad limit for stable finite-range radial potentials in three dimensions, with activity ε^{-2}. For every fixed s≥1, the scaled factorial densities of the exact Newtonian grand-canonical process converge to f(t)^{⊗s} in L^1 on any finite interval where the classical Boltzmann solution has the stated C^1/Gaussian regularity. A corollary gives convergence of empirical observables at deterministic times." 3 sentences. Good.
+
+## Target (publication)
+target_id: 10.1214/23-aop1656
+
+We study the deterministic evolution of a gas of hard spheres, initially distributed according to the equilibrium measure, and prove that, in the low-density limit, the fluctuation field converges to a Gaussian process governed by the fluctuating Boltzmann equation. This result holds for arbitrarily long times.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

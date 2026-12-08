@@ -1,0 +1,19 @@
+# Object moa:527
+
+unit_type: claim
+cluster_id: manuscript:Nontrivial-Markov-Type-Forces-Superreflexivity-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Every real Banach space with Markov type p > 1 is superreflexive.
+
+## Target (publication)
+target_id: 10.4153/cjm-1972-089-7
+
+A super-reflexive Banach space is defined to be a Banach space B which has the property that no non-reflexive Banach space is finitely representable in B. Super-reflexivity is invariant under isomorphisms; a Banach space B is super-reflexive if and only if B* is super-reflexive. This concept has many equivalent formulations, some of which have been studied previously.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

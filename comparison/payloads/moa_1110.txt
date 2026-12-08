@@ -1,0 +1,19 @@
+# Object moa:1110
+
+unit_type: claim
+cluster_id: manuscript:Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every fixed x in [1/sqrt(2),1], there is a finite positive constant sigma(x), independent of the domain and its inside lattice approximation, such that the normalized weighted integer Lipschitz height h_delta/sigma(x) converges to the zero-Dirichlet Gaussian free field Phi_D as a random distribution.
+
+## Target (publication)
+target_id: 10.1214/23-aop1659
+
+The Discrete Gaussian model is the lattice Gaussian free field conditioned to be integer-valued. In two dimensions and at sufficiently high temperature, we show that the scaling limit of the infinite-volume gradient Gibbs state with zero mean is a multiple of the Gaussian free field. This article is the second in a series on the Discrete Gaussian model, extending the methods of the first paper by the analysis of general external fields (rather than macroscopic test functions on the torus). As a byproduct, we also obtain a scaling limit for mesoscopic test functions on the torus.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

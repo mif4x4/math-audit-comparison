@@ -1,0 +1,19 @@
+# Object moa:1063
+
+unit_type: claim
+cluster_id: manuscript:A-directional-zero-one-law-under-strict-ellipticity-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every fixed nonzero real direction ℓ, the annealed probability P0(Aℓ) of escape to +∞ in that direction is either 0 or 1.
+
+## Target (publication)
+target_id: 10.1214/09-bjps028
+
+Consider a random walk {Xn : n≥0} in an elliptic i.i.d. environment in dimensions d≥2 and call P0 its averaged law starting from 0. Given a direction $l\in\mathbb{S}^{d-1}$, Al={limn→∞ Xn⋅l=∞} is called the event that the random walk is transient in the direction l. Recently Simenhaus proved that the following are equivalent: the random walk is transient in the neighborhood of a given direction; P0-a.s. there exists a deterministic asymptotic direction; the random walk is transient in any direction contained in the open half space defined by this asymptotic direction. Here we prove that the following are equivalent: P0(Al∪A−l)=1 in the neighborhood of a given direction; there exists an asymptotic direction ν such that P0(Aν∪A−ν)=1 and P0-a.s we have $\lim_{n\to\infty}X_{n}/|X_{n}|=𝟙_{A_{\nu}}\nu-𝟙_{A_{-\nu}}\nu$; P0(Al∪A−l)=1 if and only if l⋅ν≠0. Furthermore, we give a review of some op [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

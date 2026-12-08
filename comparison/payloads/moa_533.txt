@@ -1,0 +1,19 @@
+# Object moa:533
+
+unit_type: claim
+cluster_id: manuscript:The-Abelian-Zilber-Pink-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is the proof of the abelian Zilber–Pink conjecture over number fields in arbitrary dimension, asserting finiteness of maximal atypical subvarieties of an irreducible subvariety X inside its special closure S.
+
+## Target (publication)
+target_id: 10.24033/asens.2496
+
+In this article, we prove that the Zilber-Pink conjecture for abelian varieties over an arbitrary field of characteristic $0$ is implied by the same statement for abelian varieties over the algebraic numbers. More precisely, the conjecture holds for subvarieties of dimension at most $m$ in the abelian variety $A$ if it holds for subvarieties of dimension at most $m$ in the largest abelian subvariety of $A$ that is isomorphic to an abelian variety defined over $\bar{ \mathbb{Q}}$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:1050
+
+unit_type: claim
+cluster_id: manuscript:Abundance-in-numerical-dimension-one-for-terminal-threefolds-in-positive-characteristic-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If X is a normal projective Q-factorial terminal threefold over an algebraically closed field of characteristic p>3 and K_X is nef with numerical dimension one, then κ(X,K_X)=1 and K_X is semiample.
+
+## Target (publication)
+target_id: 10.2307/121025
+
+A necessary and sufficient condition is given for semi-ampleness of a numerically effective (nef) and big line bundle in positive characteristic. One application is to the geometry of the universal stable curve over M_g, specifically, the semi-ampleness of the relative dualizing sheaf, in positive characteristic. An example is given which shows this and the semi-ampleness criterion fail in characteristic zero. A second application is to Mori's program for minimal models of 3-folds in positive characteristic, namely, to the existence of birational extremal contractions.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

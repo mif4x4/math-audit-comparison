@@ -1,0 +1,21 @@
+# Object moa:436
+
+unit_type: claim
+cluster_id: manuscript:A-rational-obstruction-to-strong-chromatic-splitting-at-height-three-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+etc.
+
+Need maybe mention p>=5. Main result: theorem and corollary. Could say "The main theorem shows that for every prime p≥5, the canonical rational map τ_{L_K(3)S}: L_0L_K(3)S → L_0L_K(2)L_K(3)S is nonzero on π_{-3}. Consequently there is no equivalence of E(2)-local spectra L_2L_K(3)S ≃ W_3, so the height-three strong chromatic splitting formula is false in this range." That's 2 sentences. Good.
+
+## Target (publication)
+target_id: 10.2140/gt.2017.21.3213
+
+We show that the strongest form of Hopkins' chromatic splitting conjecture, as stated by Hovey, cannot hold at chromatic level n=2 at the prime p=2. More precisely, for V(0) the mod 2 Moore spectrum, we prove that the kth homotopy group of L_1L_{K(2)}V(0) is not zero when k is congruent to -3 modulo 8. We explain how this contradicts the decomposition of L_1L_{K(2)}S predicted by the chromatic splitting conjecture.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

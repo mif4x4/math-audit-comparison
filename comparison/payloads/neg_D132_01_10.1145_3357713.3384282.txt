@@ -1,0 +1,16 @@
+# Negative object neg:D132_01:10.1145/3357713.3384282:6662
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6662
+
+## Claim text (candidate pool)
+
+We show that the edit distance between two strings of length n can be computed via a randomized algorithm within a factor of f(є) in n 1+є time as long as the edit distance is at least n 1−δ for some δ(є) > 0.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

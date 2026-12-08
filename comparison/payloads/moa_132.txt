@@ -1,0 +1,19 @@
+# Object moa:132
+
+unit_type: claim
+cluster_id: manuscript:A-closed-Ricci-flow-with-bounded-scalar-curvature-and-finite-time-curvature-blowup-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a closed Ricci flow on a high-dimensional manifold with bounded scalar curvature that develops finite-time curvature blowup.
+
+## Target (publication)
+target_id: 10.1090/memo/1470
+
+For any manifold N p N^p admitting an Einstein metric with positive Einstein constant, we study the behavior of the Ricci flow on high-dimensional products M = N p × S q + 1 M = N^p \times S^{q+1} with doubly warped product metrics. In particular, we provide a rigorous construction of local, type II, conical singularity formation on such spaces. It is shown that for any k > 1 k > 1 there exists a solution with curvature blow-up rate ‖ R m ‖ ∞ ( t ) ≳ ( T − t ) − k \| Rm \|_{\infty } (t) \gtrsim (T-t)^{-k} with singularity modeled on a Ricci-flat cone at parabolic scales.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:756
+
+unit_type: claim
+cluster_id: manuscript:The-Kirchberg-Rordam-character-criterion-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every nonzero unital separable complex C*-algebra without characters, its infinite minimal tensor power is Z-stable.
+
+## Target (publication)
+target_id: 10.2140/apde.2020.13.2205
+
+We prove that Z-stable, simple, separable, nuclear, non-unital C*-algebras have nuclear dimension at most 1. This completes the equivalence between finite nuclear dimension and Z-stability for simple, separable, nuclear, non-elementary C*-algebras.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:683
+
+unit_type: claim
+cluster_id: manuscript:Rational-homology-and-Quillens-conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The poset A_p(G) of nonidentity elementary abelian p‑subgroups is homotopy equivalent to its full subposet on the set of all rank‑1 subgroups when O_p(G)=1.
+
+## Target (publication)
+target_id: 10.1017/fms.2021.41
+
+For any given subgroup H of a finite group G, the Quillen poset ${\mathcal {A}}_p(G)$ of nontrivial elementary abelian p-subgroups is obtained from ${\mathcal {A}}_p(H)$ by attaching elements via their centralisers in H. We exploit this idea to study Quillen’s conjecture, which asserts that if ${\mathcal {A}}_p(G)$ is contractible then G has a nontrivial normal p-subgroup. We prove that the original conjecture is equivalent to the ${{\mathbb {Z}}}$ -acyclic version of the conjecture (obtained by replacing ‘contractible’ by ‘ ${{\mathbb {Z}}}$ -acyclic’). We also work with the ${\mathbb {Q}}$ -acyclic (strong) version of the conjecture, reducing its study to extensions of direct products of simple groups of p-rank at least $2$ . This allows us to extend results of Aschbacher and Smith and to establish the strong conjecture for groups of p-rank at most $4$ .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D667_02:10.1090/s0002-9947-1981-0597871-8:7765
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7765
+
+## Claim text (candidate pool)
+
+This paper is a study of variations in the rank of the Mordell-Weil group of an elliptic curve $E$ defined over a number field $F$ as one passes to quadratic extensions $K$ of $F$. Let $S(K)$ be the Selmer group for multiplication by $2$ on $E(K)$. In analogy with genus theory, we describe $S(K)$ in terms of various objects defined over $F$ and the local norm indices ${i_\upsilon } = {\dim _{{{\ma
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

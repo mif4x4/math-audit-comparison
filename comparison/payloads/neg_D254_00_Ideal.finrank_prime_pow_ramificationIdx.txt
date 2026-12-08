@@ -1,0 +1,16 @@
+# Negative object neg:D254_00:Ideal.finrank_prime_pow_ramificationIdx:5338
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5338
+
+## Claim text (candidate pool)
+
+Ideal.finrank_prime_pow_ramificationIdx | theorem | theorem finrank_prime_pow_ramificationIdx [IsDedekindDomain S] (hP0 : P ≠ ⊥) [p.IsMaximal] [P.IsPrime] (he : e ≠ 0) : finrank (R ⧸ p) (S ⧸ P ^ e) = e * @finrank (R ⧸ p) (S ⧸ P) _ _ (@Algebra.toModule _ _ _ _ <| @Quotient.algebraQuotientOfRamificationIdxNeZero _ _ _ _ _ _ _ ⟨he⟩)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

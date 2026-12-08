@@ -1,0 +1,16 @@
+# Negative object neg:D386_02:10.5802/aif.717:4843
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4843
+
+## Claim text (candidate pool)
+
+Let X be a compact ordered space and let μ , ν be two probabilities on X such that μ ( f ) ≤ ν ( f ) for every increasing continuous function f : X → R . Then we show that there exists a probability θ on X × X such that (i) θ ( R ) = 1 , where R is the graph of the order in X , (ii) the projections of θ onto X are μ and ν . This theorem is generalized to the completely regular ordered spaces of Na
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,19 @@
+# Object moa:851
+
+unit_type: claim
+cluster_id: manuscript:One-sided-negative-sectional-curvature-and-the-holomorphic-Liouville-property-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The sectional curvatures of g are unbounded below
+
+## Target (publication)
+target_id: 10.1007/s00208-026-03472-y
+
+We consider rigidity properties of compact symmetric spaces X with metric $$g_0$$ g 0 of rank one. Suppose g is another Riemannian metric on X with sectional curvature $$\kappa $$ κ bounded by $$0 \le \kappa \le 1.$$ 0 ≤ κ ≤ 1 . If g equals $$g_0$$ g 0 outside a convex proper subset of X , then g is isometric with $$g_0.$$ g 0 . We also exhibit examples of surfaces showing that the nonnegativity of the curvature is needed. Our main result complements earlier results on other symmetric spaces by Gromov and Schroeder–Ziller.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

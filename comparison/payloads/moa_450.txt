@@ -1,0 +1,19 @@
+# Object moa:450
+
+unit_type: claim
+cluster_id: manuscript:An-Endpoint-Gradient-Bound-for-the-Centered-Disk-Maximal-Operator-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+||∇Mf||_1 ≤ C||∇f||_1 for every real f∈W^{1,1}(R^2)
+
+## Target (publication)
+target_id: 10.1016/j.jfa.2023.110097
+
+We prove the continuity of the map f↦(Mf)′ from W1,1(R) to L1(R), where M is the centered Hardy-Littlewood maximal operator. This solves a question posed by Carneiro, Madrid and Pierce.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

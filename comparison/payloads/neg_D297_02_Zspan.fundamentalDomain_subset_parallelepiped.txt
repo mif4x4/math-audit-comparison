@@ -1,0 +1,16 @@
+# Negative object neg:D297_02:Zspan.fundamentalDomain_subset_parallelepiped:5350
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.535
+
+## Claim text (candidate pool)
+
+Zspan.fundamentalDomain_subset_parallelepiped | theorem | theorem fundamentalDomain_subset_parallelepiped [Fintype ι] : fundamentalDomain b ⊆ parallelepiped b
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

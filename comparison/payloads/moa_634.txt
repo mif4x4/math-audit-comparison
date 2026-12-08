@@ -1,0 +1,19 @@
+# Object moa:634
+
+unit_type: claim
+cluster_id: manuscript:No-bigeodesics-in-planar-first-passage-percolation-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Planar first-passage percolation with continuous i.i.d. edge weights has no bigeodesics almost surely under a minimum-of-four second-moment assumption on the weight law.
+
+## Target (publication)
+target_id: 10.1214/aop/1022855423
+
+An H-geodesic is a doubly infinite path which locally minimizes the passage time in the i.i.d. first passage percolation model on a half-plane H. Under the assumption that the bond passage times are continuously distributed with a finite mean, we prove that, with probability 1, H-geodesics do not exist. As a corollary we show that, with probability 1, any geodesic in the analogous model on the whole plane $\mathbf{Z}^2$ has to intersect all straight lines with rational slopes.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

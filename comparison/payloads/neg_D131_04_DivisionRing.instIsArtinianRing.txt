@@ -1,0 +1,16 @@
+# Negative object neg:D131_04:DivisionRing.instIsArtinianRing:6632
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6632
+
+## Claim text (candidate pool)
+
+DivisionRing.instIsArtinianRing | instance | instance DivisionRing.instIsArtinianRing {K : Type*} [DivisionRing K] : IsArtinianRing K := ⟨Finite.wellFounded_of_trans_of_irrefl _⟩
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

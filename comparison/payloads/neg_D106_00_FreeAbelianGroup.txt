@@ -1,0 +1,16 @@
+# Negative object neg:D106_00:FreeAbelianGroup:6520
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.652
+
+## Claim text (candidate pool)
+
+FreeAbelianGroup | def | def FreeAbelianGroup : Type u := Additive <| Abelianization <| FreeGroup α
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

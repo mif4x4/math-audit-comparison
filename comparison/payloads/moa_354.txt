@@ -1,0 +1,19 @@
+# Object moa:354
+
+unit_type: claim
+cluster_id: manuscript:A-translational-tile-with-no-fully-periodic-tiling-in-dimension-three-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a finite translational tile in dimension three that admits no fully periodic tiling in Z³
+
+## Target (publication)
+target_id: 10.1007/s00454-022-00426-4
+
+Abstract We construct an example of a group $$G = \mathbb {Z}^2 \times G_0$$ G=Z2×G0 for a finite abelian group $$G_0$$ G0 , a subsetEof $$G_0$$ G0 , and two finite subsets $$F_1,F_2$$ F1,F2 of G, such that it is undecidable in ZFC whether $$\mathbb {Z}^2\times E$$ Z2×E can be tiled by translations of $$F_1,F_2$$ F1,F2 . In particular, this implies that this tiling problem isaperiodic, in the sense that (in the standard universe of ZFC) there exist translational tilings ofEby the tiles $$F_1,F_2$$ F1,F2 , but no periodic tilings. Previously, such aperiodic or undecidable translational tilings were only constructed for sets of eleven or more tiles (mostly in $$\mathbb {Z}^2$$ Z2 ). A similar construction also applies for $$G=\mathbb {Z}^d$$ G=Zd for sufficiently large d. If one allows the group $$G_0$$ G0 to be non-abelian, a variant of the construction produces an undecidable translation [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:647
+
+unit_type: claim
+cluster_id: manuscript:The-second-Kahn-Kalai-conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The threshold is within a universal logarithmic factor of the graph expectation threshold.
+
+## Target (publication)
+target_id: 10.1002/rsa.21077
+
+We address a special case of a conjecture of M. Talagrand relating two notions of “threshold” for an increasing family of subsets of a finite set V. The full conjecture implies equivalence of the “Fractional Expectation‐Threshold Conjecture,” due to Talagrand and recently proved by the authors and B. Narayanan, and the (stronger) “Expectation‐Threshold Conjecture” of the second author and G. Kalai. The conjecture under discussion here says there is a fixed L such that if, for a given , admits with and (a.k.a. is weakly p‐small), then admits such a taking values in ( is ‐small). Talagrand showed this when is supported on singletons and suggested, as a more challenging test case, proving it when is supported on pairs. The present work provides such a proof.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D311_02:10.2140/pjm.1985.116.69:7290
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.729
+
+## Claim text (candidate pool)
+
+We prove that every Banach space with a 1-unconditional basis has the fixed point property for nonexpansive mappings. In fact the argument works if the unconditional constant is < ( − 3) ∕ 2 .
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

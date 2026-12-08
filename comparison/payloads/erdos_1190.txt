@@ -1,0 +1,21 @@
+# Object erdos:1190
+
+unit_type: record
+cluster_id: erdos:1190
+source: erdos-census-audit @ a505efb475348be3be74f78e821096104f6b29ee
+public_url: https://www.erdosproblems.com/1190
+
+## Census record
+
+problem: 1190
+The bibliographic column of this record is not reproduced here;
+it belongs to the source (see NOTICE on licensing). Open the
+public_url above to read the record as it stands in the census
+(snapshot frozen 2026-06-30).
+
+## Segments listed in the record ( 1)
+
+- segment: Boon Suan Ho and GPT-5.4 Pro (2026) | kind: WORK
+
+---
+License: identifier only (Apache-2.0). Source text and audit verdict not copied.

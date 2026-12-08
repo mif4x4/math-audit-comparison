@@ -1,0 +1,16 @@
+# Negative object neg:D643_00:NumberField.hermiteTheorem.rank_le_rankOfDiscrBdd:6579
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6579
+
+## Claim text (candidate pool)
+
+NumberField.hermiteTheorem.rank_le_rankOfDiscrBdd | theorem | theorem rank_le_rankOfDiscrBdd : finrank ℚ K ≤ rankOfDiscrBdd N
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

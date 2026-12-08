@@ -1,0 +1,18 @@
+# Negative object neg:D021_00:10.37236/1175:7195
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7195
+
+## Claim text (candidate pool)
+
+Motivated by an old problem known as Ryser's Conjecture, we prove that for $r=4$ and $r=5$, there exists $\epsilon>0$ such that every $r$-partite $r$-uniform hypergraph $\cal H$ has a cover of size at most $(r-\epsilon)\nu(\cal H)$, where $\nu(\cal H)$ denotes the size of a largest matching in $\cal H$.
+
+## Target
+
+target_id: 10.37236/1175
+
+Motivated by an old problem known as Ryser's Conjecture, we prove that for $r=4$ and $r=5$, there exists $\epsilon>0$ such that every $r$-partite $r$-uniform hypergraph $\cal H$ has a cover of size at most $(r-\epsilon)\nu(\cal H)$, where $\nu(\cal H)$ denotes the size of a largest matching in $\cal H$.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

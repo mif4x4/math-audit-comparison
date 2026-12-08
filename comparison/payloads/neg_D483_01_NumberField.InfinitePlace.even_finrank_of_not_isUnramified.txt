@@ -1,0 +1,16 @@
+# Negative object neg:D483_01:NumberField.InfinitePlace.even_finrank_of_not_isUnramified:5547
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5547
+
+## Claim text (candidate pool)
+
+NumberField.InfinitePlace.even_finrank_of_not_isUnramified | lemma | lemma even_finrank_of_not_isUnramified [IsGalois k K] (hw : ¬ IsUnramified k w) : Even (finrank k K) := by by_cases FiniteDimensional k K · exact IsGalois.card_aut_eq_finrank k K ▸ even_card_aut_of_not_isUnramified hw · exact finrank_of_not_finite ‹_› ▸ even_zero
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

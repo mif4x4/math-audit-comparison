@@ -1,0 +1,16 @@
+# Negative object neg:D491_01:10.4230/lipics.icalp.2018.40:5641
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5641
+
+## Claim text (candidate pool)
+
+In this paper, we relate a beautiful theory by Lovász with a popular heuristic algorithm for the graph isomorphism problem, namely the color refinement algorithm and its k-dimensional generalization known as the Weisfeiler-Leman algorithm. We prove that two graphs G and H are indistinguishable by the color refinement algorithm if and only if, for all trees T, the number Hom(T,G) of homomorphisms f
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

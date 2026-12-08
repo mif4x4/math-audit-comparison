@@ -1,0 +1,19 @@
+# Object moa:315
+
+unit_type: claim
+cluster_id: manuscript:Finite-algebraic-envelopes-and-the-Boone-Higman-conjecture-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A finitely generated group has decidable word problem if and only if it embeds in a finitely presented simple group.
+
+## Target (publication)
+target_id: 10.1215/00127094-2025-0055
+
+The 1973 Boone–Higman conjecture predicts that every finitely generated group with solvable word problem embeds in a finitely presented simple group. In this paper, we show that hyperbolic groups satisfy this conjecture, that is, each hyperbolic group embeds in some finitely presented simple group. This shows that the conjecture holds in the “generic” case for finitely presented groups. Our key tool is a new family of groups, which we call rational similarity groups (RSGs), that is interesting in its own right. We prove that every hyperbolic group embeds in a full, contracting RSG, and every full, contracting RSG embeds in a finitely presented simple group, thus establishing the result. Another consequence of our work is that all contracting self-similar groups satisfy the Boone–Higman conjecture.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:268
+
+unit_type: claim
+cluster_id: manuscript:An-explicit-exact-Hausdorff-gauge-for-SLE-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The gauge \(h(r)=r^d(\log\log(1/r))^{(2-d)/2}\) gives finite positive measure to every nontrivial compact segment of chordal \(\mathrm{SLE}_\kappa\) for \(0<\kappa<8\).
+
+## Target (publication)
+target_id: 10.1214/10-aop560
+
+The Schramm–Loewner evolution (SLEκ) is a candidate for the scaling limit of random curves arising in two-dimensional critical phenomena. When κ < 8, an instance of SLEκ is a random planar curve with almost sure Hausdorff dimension d = 1 + κ/8 < 2. This curve is conventionally parametrized by its half plane capacity, rather than by any measure of its d-dimensional volume. For κ<8, we use a Doob–Meyer decomposition to construct the unique (under mild assumptions) Markovian parametrization of SLEκ that transforms like a d-dimensional volume measure under conformal maps. We prove that this parametrization is nontrivial (i.e., the curve is not entirely traversed in zero time) for $\kappa< 4(7-\sqrt{33})=5.021\ldots$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

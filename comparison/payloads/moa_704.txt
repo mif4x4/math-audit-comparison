@@ -1,0 +1,19 @@
+# Object moa:704
+
+unit_type: claim
+cluster_id: manuscript:Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Quasipolynomial upper bounds are established for densities of sets free of arithmetic progressions.
+
+## Target (publication)
+target_id: 10.7169/facm/2158
+
+We show that if $h\in\mathbb{Z}[x]$ is a polynomial of degree $k$ such that the congruence $h(x)\equiv 0\pmod{q}$ has a solution for every positive integer $q$, then any subset of $\{1,2,\ldots,N\}$ with no two distinct elements with difference of the form $h(n)$, with $n$ positive integer, has density at most $(\log N)^{-c\log\log\log N}$, for some constant $c$ that depends only on $k$. This improves on the best bound in the literature, due to Rice, and generalizes a recent result of Bloom and Maynard.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

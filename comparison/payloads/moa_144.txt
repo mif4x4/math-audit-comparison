@@ -1,0 +1,19 @@
+# Object moa:144
+
+unit_type: claim
+cluster_id: manuscript:Uniform-indices-for-semi-log-canonical-log-Calabi-Yau-pairs-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any semi-log-canonical log Calabi–Yau pair \((X,\Delta)\), there exists a positive integer \(m\) (depending only on \(\dim X\) and the set of coefficients of \(\Delta\)) such that \(K_X+\Delta\) is \(\mathbb{Q}\)-linearly trivial.
+
+## Target (publication)
+target_id: 10.1093/imrn/rnaf114
+
+Abstract We show that for any smooth Calabi–Yau variety, its index can be realized as the index of a Kawamata log terminal (klt) Calabi–Yau pair of lower dimension with standard coefficients. Our approach is based on an inductive argument on the dimension using the Beauville–Bogomolov decomposition. A key step in the argument is to prove that for $n\ge 3$, any positive integer $m$ satisfying $\varphi (m)\le 2n$ can be realized as the index of a klt Calabi–Yau pair of dimension $n-1$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

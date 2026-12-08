@@ -1,0 +1,16 @@
+# Negative object neg:D659_00:Opposite.op_surjective:7623
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7623
+
+## Claim text (candidate pool)
+
+Opposite.op_surjective | theorem | theorem op_surjective : Function.Surjective (op : α → αᵒᵖ)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

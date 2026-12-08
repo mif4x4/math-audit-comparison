@@ -1,0 +1,19 @@
+# Object moa:1051
+
+unit_type: claim
+cluster_id: manuscript:Abundance-in-numerical-dimension-one-for-terminal-threefolds-in-positive-characteristic-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If X is a normal projective Q-factorial terminal threefold over an algebraically closed field of characteristic p>3 and K_X is nef with numerical dimension one, then κ(X,K_X)=1 and K_X is semiample.
+
+## Target (publication)
+target_id: 10.1017/nmj.2024.3
+
+Abstract In this paper, we prove the nonvanishing and some special cases of the abundance for log canonical threefold pairs over an algebraically closed field k of characteristic $p> 3$ . More precisely, we prove that if $(X,B)$ be a projective log canonical threefold pair over k and $K_{X}+B$ is pseudo-effective, then $\kappa (K_{X}+B)\geq 0$ , and if $K_{X}+B$ is nef and $\kappa (K_{X}+B)\geq 1$ , then $K_{X}+B$ is semi-ample. As applications, we show that the log canonical rings of projective log canonical threefold pairs over k are finitely generated and the abundance holds when the nef dimension $n(K_{X}+B)\leq 2$ or when the Albanese map $a_{X}:X\to \mathrm {Alb}(X)$ is nontrivial. Moreover, we prove that the abundance for klt threefold pairs over k implies the abundance for log canonical threefold pairs over k.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

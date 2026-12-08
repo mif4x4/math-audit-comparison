@@ -1,0 +1,19 @@
+# Object moa:27
+
+unit_type: claim
+cluster_id: manuscript:Elementary-Positivity-of-Chromatic-Quasisymmetric-Functions-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The chromatic quasisymmetric function of every natural unit interval graph is elementary-positive over N[q]
+
+## Target (publication)
+target_id: 10.37236/4761
+
+The chromatic quasisymmetric function of a graph was introduced by Shareshian and Wachs as a refinement of Stanley's chromatic symmetric function. An explicit combinatorial formula, conjectured by Shareshian and Wachs, expressing the chromatic quasisymmetric function of the incomparability graph of a natural unit interval order in terms of power sum symmetric functions, is proven. The proof uses a formula of Roichman for the irreducible characters of the symmetric group.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

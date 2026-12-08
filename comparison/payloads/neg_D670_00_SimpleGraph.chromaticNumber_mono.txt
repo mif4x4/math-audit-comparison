@@ -1,0 +1,16 @@
+# Negative object neg:D670_00:SimpleGraph.chromaticNumber_mono:7367
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7367
+
+## Claim text (candidate pool)
+
+SimpleGraph.chromaticNumber_mono | theorem | theorem chromaticNumber_mono (G' : SimpleGraph V) (h : G ≤ G') : G.chromaticNumber ≤ G'.chromaticNumber
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

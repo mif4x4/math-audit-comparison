@@ -1,0 +1,16 @@
+# Negative object neg:D219_01:SimpleGraph.chromaticNumber_bddBelow:5324
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5324
+
+## Claim text (candidate pool)
+
+SimpleGraph.chromaticNumber_bddBelow | theorem | theorem chromaticNumber_bddBelow : BddBelow { n : ℕ | G.Colorable n }
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

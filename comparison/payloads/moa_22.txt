@@ -1,0 +1,19 @@
+# Object moa:22
+
+unit_type: claim
+cluster_id: manuscript:Relative-denominators-and-effective-systems-for-log-Calabi-Yau-fibrations-September-27-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1(Uniform relative denominators).Fix a finite set Φ⊂[ 0, 1]∩Q and an integer1 ≤d≤ 4. There are positive integers p0 |p , with p0 clearing Φ, and a rational DCC set B ⊂[0, 1], depending only on d and Φ, with the following property. Suppose (X, B) is a projective lc pair of dimension d with coefficients inΦ, and f:X− →Z, dimZ>0,K X +B∼ Q f ∗D, where f is a contraction and D is a rational Cartier divisor. There exist ψ∈C(X) ∗ and DZ ∼Q D such that KX +B+ 1 p0 Div(ψ)=f ∗DZ,D Z=K Z+B Z+M Z. Here BZ is effective with coefficients in B, the pair (Z, BZ +M Z) is generalized lc, and M is b-nef with pM b-Cartier. If(X,B)is klt, the generalized pair is generalized klt.
+
+## Target (publication)
+target_id: 10.2977/prims/50
+
+In this paper, we prove the cone theorem and the contraction theorem for pairs (X, B) , where X is a normal variety and B is an effective \mathbb R -divisor on X such that K_X+B is \mathbb R -Cartier.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

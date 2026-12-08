@@ -1,0 +1,16 @@
+# Negative object neg:D243_00:Nat.not_prime_iff_exists_dvd_lt:6791
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6791
+
+## Claim text (candidate pool)
+
+Nat.not_prime_iff_exists_dvd_lt | theorem | theorem not_prime_iff_exists_dvd_lt {n : ℕ} (h : 2 ≤ n) : (¬Prime n) ↔ ∃ m, m ∣ n ∧ 2 ≤ m ∧ m < n
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

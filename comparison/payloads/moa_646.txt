@@ -1,0 +1,19 @@
+# Object moa:646
+
+unit_type: claim
+cluster_id: manuscript:The-second-Kahn-Kalai-conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The threshold is within a universal logarithmic factor of the graph expectation threshold.
+
+## Target (publication)
+target_id: 10.1017/s0963548307008474
+
+We consider relations between thresholds for monotone set properties and simple lower bounds for such thresholds. A motivating example (Conjecture 2): Given an n - vertex graph H , write p E for the least p such that, for each subgraph H ' of H , the expected number of copies of H ' in G = G ( n , p ) is at least 1, and p c for that p for which the probability that G contains (a copy of) H is 1/2. Then (conjecture) p c = O ( p E log n ). Possible connections with discrete isoperimetry are also discussed.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

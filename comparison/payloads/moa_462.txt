@@ -1,0 +1,19 @@
+# Object moa:462
+
+unit_type: claim
+cluster_id: manuscript:A-stable-coordinate-that-is-not-a-coordinate-in-four-variables-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists an explicit degree-five polynomial over C in four variables that is not a coordinate.
+
+## Target (mathlib)
+target_id: WeierstrassCurve.Projective.polynomial
+
+WeierstrassCurve.Projective.polynomial | def | noncomputable def polynomial : MvPolynomial (Fin 3) R := X 1 ^ 2 * X 2 + C W.a₁ * X 0 * X 1 * X 2 + C W.a₃ * X 1 * X 2 ^ 2 - (X 0 ^ 3 + C W.a₂ * X 0 ^ 2 * X 2 + C W.a₄ * X 0 * X 2 ^ 2 + C W.a₆ * X 2 ^ 3)
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

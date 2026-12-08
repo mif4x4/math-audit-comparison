@@ -1,0 +1,19 @@
+# Object moa:164
+
+unit_type: claim
+cluster_id: manuscript:Tracial-projection-methods-and-uniform-property-Gamma-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper establishes a construction of uniform property Γ for nuclear C*-algebras.
+
+## Target (publication)
+target_id: 10.4153/s0008414x2400107x
+
+Abstract We prove that a C ∗ $^*$ Superscript asterisk -algebra A has uniform property Γ $\Gamma $ normal upper Gamma if the set of extremal tracial states, ∂ e T ( A ) $\partial _e T(A)$ partial differential Subscript e Baseline upper T left parenthesis upper A right parenthesis , is a non-empty compact space of finite covering dimension and for each τ ∈ ∂ e T ( A ) $\tau \in \partial _e T(A)$ tau element of partial differential Subscript e Baseline upper T left parenthesis upper A right parenthesis , the von Neumann algebra π τ ( A ) " $\pi _\tau (A)"$ pi Subscript tau Baseline left parenthesis upper A right parenthesis quotation mark arising from the GNS representation has property Γ $\Gamma $ normal upper Gamma .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

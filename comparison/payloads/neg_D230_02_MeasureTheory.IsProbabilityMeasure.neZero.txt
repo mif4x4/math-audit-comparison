@@ -1,0 +1,16 @@
+# Negative object neg:D230_02:MeasureTheory.IsProbabilityMeasure.neZero:4097
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4097
+
+## Claim text (candidate pool)
+
+MeasureTheory.IsProbabilityMeasure.neZero | instance | instance (priority := 100) IsProbabilityMeasure.neZero (μ : Measure α) [IsProbabilityMeasure μ] : NeZero μ := ⟨IsProbabilityMeasure.ne_zero μ⟩
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

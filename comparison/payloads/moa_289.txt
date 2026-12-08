@@ -1,0 +1,19 @@
+# Object moa:289
+
+unit_type: claim
+cluster_id: manuscript:Baumslag-Solitar-free-one-relator-groups-are-hyperbolic-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A one-relator group without Baumslag–Solitar subgroups is word-hyperbolic.
+
+## Target (publication)
+target_id: 10.1215/00127094-2024-0040
+
+We prove that one-relator groups with negative immersions are hyperbolic and virtually special; this resolves a recent conjecture of Louder and Wilton. As a consequence, one-relator groups with negative immersions are residually finite, linear, and have isomorphism problem decidable among one-relator groups. Using the fact that parafree one-relator groups have negative immersions, we answer a question of Baumslag’s from 1986. The main new tool we develop is a refinement of the classic Magnus–Moldavanskiĭ hierarchy for one-relator groups. We introduce the notions of Z-stable HNN-extensions and Z-stable hierarchies. We then show that a one-relator group is hyperbolic and has a quasiconvex one-relator hierarchy if and only if it does not contain a Baumslag–Solitar subgroup and has a Z-stable one-relator hierarchy.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

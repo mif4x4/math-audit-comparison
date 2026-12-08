@@ -1,0 +1,16 @@
+# Negative object neg:D293_01:RingHom.finite_stableUnderBaseChange:5918
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5918
+
+## Claim text (candidate pool)
+
+RingHom.finite_stableUnderBaseChange | theorem | theorem finite_stableUnderBaseChange : StableUnderBaseChange @Finite
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

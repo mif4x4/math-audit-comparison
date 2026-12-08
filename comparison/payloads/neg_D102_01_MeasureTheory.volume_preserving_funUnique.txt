@@ -1,0 +1,16 @@
+# Negative object neg:D102_01:MeasureTheory.volume_preserving_funUnique:5749
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5749
+
+## Claim text (candidate pool)
+
+MeasureTheory.volume_preserving_funUnique | theorem | theorem volume_preserving_funUnique (α : Type u) (β : Type v) [Unique α] [MeasureSpace β] : MeasurePreserving (MeasurableEquiv.funUnique α β) volume volume
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

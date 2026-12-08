@@ -1,0 +1,19 @@
+# Object moa:1122
+
+unit_type: claim
+cluster_id: manuscript:Cylinder-amplitudes-and-logarithmic-bridge-length-windows-on-the-honeycomb-lattice-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is a logarithmic bridge-length window for critical self-avoiding walks on the honeycomb lattice.
+
+## Target (publication)
+target_id: 10.1214/24-aop1730
+
+We prove quantitative sub-ballisticity for the self-avoiding walk on the hexagonal lattice. Namely, we show that, with high probability, a self-avoiding walk of length n does not exit a ball of radius O(n/logn). Previously, only a nonquantitative o(n) bound was known from the work of Duminil-Copin and Hammond (Comm. Math. Phys. 324 (2013) 401–423). As an important ingredient of the proof, we show that at criticality the partition function of bridges of height T decays polynomially fast to 0 as T tends to infinity, which we believe to be of independent interest.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

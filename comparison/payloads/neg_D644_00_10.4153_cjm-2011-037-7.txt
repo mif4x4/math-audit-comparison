@@ -1,0 +1,16 @@
+# Negative object neg:D644_00:10.4153/cjm-2011-037-7:8011
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.8011
+
+## Claim text (candidate pool)
+
+Fix an elliptic curve E/Qand assume the Riemann Hypothesis for the L-function L(ED, s) for every quadratic twist ED of E by D ϵ Z. We combine Weil's explicit formula with techniques of Heath-Brown to derive an asymptotic upper bound for the weighted moments of the analytic rank of ED. We derive from this an upper bound for the density of low-lying zeros of L(ED, s) that is compatible with the rand
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,19 @@
+# Object moa:343
+
+unit_type: claim
+cluster_id: manuscript:Entropy-equality-and-local-symmetry-in-negative-curvature-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For compact strictly negatively curved Riemannian manifolds, equality of topological and metric entropies of the geodesic flow implies that the manifold is locally symmetric.
+
+## Target (publication)
+target_id: 10.1515/advgeom.2006.029
+
+Let (X, dX ) be a geodesically complete Hadamard space endowed with a Borel-measure μ. Assume that there exists a group Γ of isometries of X which acts totally discontinuously and cocompactly on X and preserves μ. We show that the topological entropy of the geodesic flow on the space of (parametrized) geodesics of the compact quotient Γ\X is equal to the volume entropy of μ (if X satisfies a certain local uniformity condition). This extends a result of Manning for riemannian manifolds of nonpositive curvature to the singular case. The result in particular holds for Bruhat–Tits buildings, for which we also compute the entropy explicitly.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

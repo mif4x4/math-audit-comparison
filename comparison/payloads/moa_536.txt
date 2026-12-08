@@ -1,0 +1,19 @@
+# Object moa:536
+
+unit_type: claim
+cluster_id: manuscript:Positively-curved-Einstein-four-manifolds-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Any closed, connected, positively curved Einstein four-manifold is isometric to S⁴, CP², or RP⁴ (up to scaling).
+
+## Target (publication)
+target_id: 10.1090/s0002-9939-2014-11929-0
+
+It is shown that, up to scaling and isometry, the only complete 4-manifold with an Einstein metric of positive sectional curvature which is also Hermitian with respect to some complex structure is the complex projective plane C P 2 \mathbb {CP}_2 , equipped with its Fubini-Study metric.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

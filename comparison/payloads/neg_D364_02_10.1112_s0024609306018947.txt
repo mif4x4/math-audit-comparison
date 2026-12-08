@@ -1,0 +1,16 @@
+# Negative object neg:D364_02:10.1112/s0024609306018947:5476
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5476
+
+## Claim text (candidate pool)
+
+We derive a sharp, localized version of elliptic type gradient estimates for positive solutions (bounded or not) to the heat equation. These estimates are related to the Cheng–Yau estimate for the Laplace equation and Hamilton's estimate for bounded solutions to the heat equation on compact manifolds. As applications, we generalize Yau's celebrated Liouville theorem for positive harmonic functions
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

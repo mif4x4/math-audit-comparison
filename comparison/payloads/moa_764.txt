@@ -1,0 +1,19 @@
+# Object moa:764
+
+unit_type: claim
+cluster_id: manuscript:Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The fermionic Laughlin V_1 Hamiltonian at filling 1/3 on expanding round spheres has a unique ground state under sufficiently weak bounded real scalar one-body potentials projected to the lowest Landau level.
+
+## Target (publication)
+target_id: 10.1063/5.0084677
+
+We study a fractional quantum Hall system with maximal filling ν = 1/3 in the thin torus limit. The corresponding Hamiltonian is a truncated version of Haldane’s pseudopotential, which upon a Jordan–Wigner transformation is equivalent to a one-dimensional quantum spin chain with periodic boundary conditions. Our main result is a lower bound on the spectral gap of this Hamiltonian, which is uniform in the system size and total particle number. The gap is also uniform with respect to small values of the coupling constant in the model. The proof adapts the strategy of individually estimating the gap in invariant subspaces used for the bosonic ν = 1/2 model to the present fermionic case.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

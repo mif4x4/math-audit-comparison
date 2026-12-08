@@ -1,0 +1,16 @@
+# Negative object neg:D098_01:10.4007/annals.2018.187.1.5:5770
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5771
+
+## Claim text (candidate pool)
+
+Let $u$ be a harmonic function in the unit ball $B(0,1) \subset \mathbb{R}^n$, $n \ge 3$, such that $u(0)=0$. Nadirashvili conjectured that there exists a positive constant $c$, depending on the dimension $n$ only, such that $$ H^{n-1}(\{u=0\} \cap B) \ge c. $$ We prove Nadirashvili's conjecture as well as its counterpart on $C^\infty$-smooth Riemannian manifolds. The latter yields the lower bound
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,16 @@
+# Negative object neg:D288_02:10.1214/23-aop1659:5320
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.532
+
+## Claim text (candidate pool)
+
+The Discrete Gaussian model is the lattice Gaussian free field conditioned to be integer-valued. In two dimensions and at sufficiently high temperature, we show that the scaling limit of the infinite-volume gradient Gibbs state with zero mean is a multiple of the Gaussian free field. This article is the second in a series on the Discrete Gaussian model, extending the methods of the first paper by 
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

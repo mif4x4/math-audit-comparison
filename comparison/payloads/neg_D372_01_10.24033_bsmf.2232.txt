@@ -1,0 +1,16 @@
+# Negative object neg:D372_01:10.24033/bsmf.2232:7334
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7334
+
+## Claim text (candidate pool)
+
+Remarques sur le revêtement universel des variétés kählériennes compactes
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

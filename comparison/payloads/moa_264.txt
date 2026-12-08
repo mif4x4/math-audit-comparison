@@ -1,0 +1,19 @@
+# Object moa:264
+
+unit_type: claim
+cluster_id: manuscript:A-counterexample-to-the-Monge-ansatz-for-the-three-marginal-Coulomb-cost-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any integer dimension d ≥ 2 and any real exponent s > 0, there exists a smooth, compactly supported probability density ρ on ℝᵈ such that the multi-marginal optimal transport problem with Riesz cost cₛ admits a finite coupling minimizing the energy Eₛ(μ).
+
+## Target (publication)
+target_id: 10.1137/080740647
+
+A simple procedure to map two probability measures in $\mathbb{R}^d$ is the so-called Knothe–Rosenblatt rearrangement, which consists of rearranging monotonically the marginal distributions of the last coordinate, and then the conditional distributions, iteratively. We show that this mapping is the limit of solutions to a class of Monge–Kantorovich mass transportation problems with quadratic costs, with the weights of the coordinates asymptotically dominating one another. This enables us to design a continuation method for numerically solving the optimal transport problem.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

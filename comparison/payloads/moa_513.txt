@@ -1,0 +1,19 @@
+# Object moa:513
+
+unit_type: claim
+cluster_id: manuscript:The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1: There are no strictly positive \(C^2(\R^n\setminus\{0\})\cap C(\R^n)\) solutions to the Hénon–Lane–Emden system when \((n+A)/(p+1)+(n+B)/(q+1)>n-2\) for all dimensions \(n\ge3\) and real weights \(A,B>-2\).
+
+## Target (publication)
+target_id: 10.3934/dcds.2014.34.2513
+
+We consider Liouville-type theorems for the following Hénon-Lane-Emden system\begin{eqnarray*} \left\{ \begin{array}{lcl} -\Delta u&=& |x|^{a}v^p \ \ in\ \ \mathbb{R}^n,\\ -\Delta v&=& |x|^{b}u^q \ \ in\ \ \mathbb{R}^n,\end{array}\right. \end{eqnarray*}when $p,q \ge 1,$ $pq\neq1$, $a,b\ge0$. The main conjecture states that there is no non-trivial non-negative solution whenever $(p,q)$ is under the critical Sobolev hyperbola, i.e.$ \frac{n+a}{p+1}+\frac{n+b}{q+1}>{n-2}$. We show that this is indeed the case in dimension $n=3$ provided the solution is also assumed to be bounded, extending a result established recently by Phan-Souplet in the scalar case. Assuming stability of the solutions, we could then prove Liouville-type theorems in higher dimensions. For the scalar cases, albeit of second order ($a=b$ and $p=q$) or of fourth order ($a\ge 0=b$ and $p>1=q$), we show that for all dimensio [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

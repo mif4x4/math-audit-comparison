@@ -1,0 +1,19 @@
+# Object moa:781
+
+unit_type: claim
+cluster_id: manuscript:The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The l^1-Bass conjecture holds for every discrete group.
+
+## Target (publication)
+target_id: 10.4171/jncg/50
+
+By deploying dense subalgebras of ℓ^1(G) we generalize the Bass conjecture in terms of Connes’ cyclic homology theory. In particular, we propose a stronger version of the ℓ^1 -Bass Conjecture. We prove that hyperbolic groups relative to finitely many subgroups, each of which posses the polynomial conjugacy bound property and nilpotent periodicity property, satisfy the ℓ^1 -Stronger–Bass Conjecture. Moreover, we determine the conjugacy bound for relatively hyperbolic groups and compute the cyclic cohomology of the ℓ^1 -algebra of any discrete group.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

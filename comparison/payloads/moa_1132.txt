@@ -1,0 +1,19 @@
+# Object moa:1132
+
+unit_type: claim
+cluster_id: manuscript:Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For arbitrary nonnegative integer margins of equal total, there are unbiased-bit algorithms for sampling contingency tables uniformly or almost uniformly.
+
+## Target (publication)
+target_id: 10.1002/rsa.20301
+
+We present a randomized approximation algorithm for counting contingency tables, m × n non-negative integer matrices with given row sums R = (r1,…,rm) and column sums C = (c1,…,cn). We define smooth margins (R,C) in terms of the typical table and prove that for such margins the algorithm has quasi-polynomial NO(ln N) complexity, where N = r1 + … + rm = c1 + … + cn. Various classes of margins are smooth, e.g., when m = O(n), n = O(m) and the ratios between the largest and the smallest row sums as well as between the largest and the smallest column sums are strictly smaller than the golden ratio (1 + )/2 ≈︁ 1.618. The algorithm builds on Monte Carlo integration and sampling algorithms for log-concave densities, the matrix scaling algorithm, the permanent approximation algorithm, and an integral representation for the number of contingency tables. © 2010 Wiley Periodicals, Inc. Random Struc [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

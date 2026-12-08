@@ -1,0 +1,19 @@
+# Object moa:640
+
+unit_type: claim
+cluster_id: manuscript:quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Every finitely generated group quasi-isometric to a finitely generated virtually polycyclic group is itself virtually polycyclic.
+
+## Target (publication)
+target_id: 10.2140/gt.2011.15.1927
+
+In this paper, we continue with the results of the preceeding paper and compute the group of quasi-isometries for a subclass of split solvable unimodular Lie groups. Consequently, we show that any finitely generated group quasi-isometric to a member of the subclass has to be polycyclic, and is virtually a lattice in an abelian-by-abelian solvable Lie group. We also give an example of a unimodular solvable Lie group that is not quasi-isometric to any finitely generated group, as well deduce some quasi-isometric rigidity results.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

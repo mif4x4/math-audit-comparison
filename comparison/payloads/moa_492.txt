@@ -1,0 +1,19 @@
+# Object moa:492
+
+unit_type: claim
+cluster_id: manuscript:Weak-Hessian-bounds-along-every-geodesic-in-RCD-spaces-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A weak Hessian bound on a function \(F\) in an \(\RCD(K,N)\) space implies the distributional inequality \((F\circ\sigma)''\le\ell^2G\circ\sigma\) along every minimizing geodesic \(\sigma\).
+
+## Target (publication)
+target_id: 10.3934/dcds.2013.33.3043
+
+In this note we show that in metric measure spaces satisfying the reduced curvature-dimension condition $CD^*(K,N)$ we always have geodesics in the Wasserstein space of probability measures that satisfy the critical convexity inequality of $CD^*(K,N)$ also for intermediate times and in addition the measures along these geodesics have an upper-bound on their densities. This upper-bound depends on the bounds for the densities of the end-point measures, the lower-bound $K$ for the Ricci-curvature, the upper-bound $N$ for the dimension, and on the diameter of the union of the supports of the end-point measures.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:981
+
+unit_type: claim
+cluster_id: manuscript:Planar-Graph-Metrics-Embed-into-L1-with-Constant-Distortion-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Every finite connected planar graph metric with positive edge lengths embeds into a real L1 space with constant distortion.
+
+## Target (publication)
+target_id: 10.1145/1089023.1089026
+
+The Johnson--Lindenstrauss lemma shows that any n points in Euclidean space (i.e., ℝ n with distances measured under the ℓ 2 norm) may be mapped down to O ((log n )/ϵ 2 ) dimensions such that no pairwise distance is distorted by more than a (1 + ϵ) factor. Determining whether such dimension reduction is possible in ℓ 1 has been an intriguing open question. We show strong lower bounds for general dimension reduction in ℓ 1 . We give an explicit family of n points in ℓ 1 such that any embedding with constant distortion D requires n Ω(1/ D 2 ) dimensions. This proves that there is no analog of the Johnson--Lindenstrauss lemma for ℓ 1 ; in fact, embedding with any constant distortion requires n Ω(1) dimensions. Further, embedding the points into ℓ 1 with (1+ϵ) distortion requires n ½− O (ϵ log(1/ϵ)) dimensions. Our proof establishes this lower bound for shortest path metrics of series-parall [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

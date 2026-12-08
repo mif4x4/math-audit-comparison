@@ -1,0 +1,16 @@
+# Negative object neg:D174_00:10.1155/jom/6311273:5649
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.565
+
+## Claim text (candidate pool)
+
+We prove that a Hilbert C ∗ ‐module over the C ∗ ‐algebra K ( H ) of all compact operators on a complex infinite dimensional Hilbert space H is reflexive as a Banach space if and only if its orthogonal dimension is finite. In particular, a Hilbert K ( H )‐module has the fixed‐point property (FPP) for nonexpansive mappings if and only if it is reflexive as a Banach space. This classification result
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

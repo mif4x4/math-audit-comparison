@@ -1,0 +1,23 @@
+{
+ "n_excluded_objects": 15,
+ "n_payloads_present": 0,
+ "explanation": "Payloads for the excluded objects were NOT created: they were filtered out by R-A before payloads were generated (excluded objects never entered _objects_final.json). The excluded/ directory is kept as a place and as a marker: if a payload for an excluded object is generated in the future, it goes here, not into payloads/.",
+ "excluded_objects": [
+  "lts:30400",
+  "lts:30992",
+  "lts:13502",
+  "lts:30526",
+  "lts:31727",
+  "lts:32004",
+  "lts:28590",
+  "lts:32511",
+  "lts:2600",
+  "lts:1099",
+  "lts:24460",
+  "lts:23232",
+  "lts:29973",
+  "lts:29984",
+  "lts:501"
+ ],
+ "reason": "R-A: not obtainable externally (404/410), the problem_id was removed from the catalog between the 02.12.2026 snapshot and the 07.12.2026 check"
+}

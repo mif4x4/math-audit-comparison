@@ -1,0 +1,16 @@
+# Negative object neg:D672_00:TextbasedLinter:5314
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5314
+
+## Claim text (candidate pool)
+
+TextbasedLinter | abbrev | abbrev TextbasedLinter := Array String → Array (StyleError × ℕ)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

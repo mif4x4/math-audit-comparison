@@ -1,0 +1,16 @@
+# Negative object neg:D022_02:10.4064/ap90-2-3:4346
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4346
+
+## Claim text (candidate pool)
+
+We develop a new method of proving non-speciality of a linear system with base fat points in general position. Using this method we show that the Hirschowitz–Harbourne conjecture holds for systems with base points of equal multiplicity bounded by 42.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

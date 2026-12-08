@@ -1,0 +1,19 @@
+# Object moa:159
+
+unit_type: claim
+cluster_id: manuscript:Squared-logarithmic-randomized-k-server-on-arbitrary-metrics-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Randomized \(k\)-server has a competitive ratio of \(O((\log(k+1)))^2\) on any metric space against oblivious request sequences.
+
+## Target (publication)
+target_id: 10.1145/1374376.1374411
+
+We design a randomized online algorithm for k-server on binary trees with hierarchical edge lengths, with expected competitive ratio O(log Delta), where Delta is the diameter of the metric. This is one of the first k-server algorithms with competitive ratio poly-logarithmic in the natural problem parameters, and represents substantial progress on the randomized k-server conjecture. Extending the algorithm to trees of higher degree would give a competitive ratio of O(log2 Delta log n) for the k-server problem on general metrics with n points and diameter Delta.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

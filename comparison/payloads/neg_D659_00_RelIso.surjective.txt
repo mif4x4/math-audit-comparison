@@ -1,0 +1,18 @@
+# Negative object neg:D659_00:RelIso.surjective:7934
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7934
+
+## Claim text (candidate pool)
+
+RelIso.surjective | theorem | protected theorem surjective (e : r ≃r s) : Surjective e
+
+## Target
+
+target_id: RelIso.surjective
+
+RelIso.surjective | theorem | protected theorem surjective (e : r ≃r s) : Surjective e
+
+---
+License: Apache-2.0. Quoted for review and criticism.

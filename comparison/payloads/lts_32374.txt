@@ -1,0 +1,20 @@
+# Object lts:32374
+
+unit_type: outcome
+cluster_id: OeisA181082.a_4
+source: lefttosolve-audit @ 9bbe6ff002f6d1c7af2e86cee1bee5ab4cd8a2f7
+public_url: https://github.com/lefttosolve2/open-math-agents/pull/189
+
+## Outcome record
+
+problem_id: OeisA181082.a_4
+declared_kind: warmup
+declared_polarity: proof
+declared_model: claude-fable-5-2
+pr_url: https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/189
+
+The problem statement is not reproduced here; it belongs to the
+platform. Fetch it at https://lefttosolve.com/api/problems/<id>.
+
+---
+License: identifier + verdict only (Apache-2.0). Source text not copied.

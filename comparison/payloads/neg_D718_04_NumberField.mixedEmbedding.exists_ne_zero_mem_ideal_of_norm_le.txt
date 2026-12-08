@@ -1,0 +1,16 @@
+# Negative object neg:D718_04:NumberField.mixedEmbedding.exists_ne_zero_mem_ideal_of_norm_le:5018
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5018
+
+## Claim text (candidate pool)
+
+NumberField.mixedEmbedding.exists_ne_zero_mem_ideal_of_norm_le | theorem | theorem exists_ne_zero_mem_ideal_of_norm_le {B : ℝ} (h : (minkowskiBound K I) ≤ volume (convexBodySum K B)) : ∃ a ∈ (I : FractionalIdeal (𝓞 K)⁰ K), a ≠ 0 ∧ |Algebra.norm ℚ (a:K)| ≤ (B / finrank ℚ K) ^ finrank ℚ K
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

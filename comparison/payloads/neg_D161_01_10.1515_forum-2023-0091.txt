@@ -1,0 +1,16 @@
+# Negative object neg:D161_01:10.1515/forum-2023-0091:5846
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5846
+
+## Claim text (candidate pool)
+
+Abstract We make explicit Bombieri’s refinement of Gallagher’s log-free “large sieve density estimate near σ = 1 {\sigma=1} ” for Dirichlet L-functions. We use this estimate and recent work of Green to prove that if N ≥ 2 {N\geq 2} is an integer, A ⊆ { 1 , … , N } {A\subseteq\{1,\ldots,N\}} , and for all primes p no two elements in A differ by p - 1 {p-1} , then | A | ≪ N 1 - 10 - 18 {|A|\ll N^{1-
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

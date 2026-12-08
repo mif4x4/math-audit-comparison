@@ -1,0 +1,16 @@
+# Negative object neg:D712_00:Num.mem_ofZNum':4179
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4179
+
+## Claim text (candidate pool)
+
+Num.mem_ofZNum' | theorem | theorem mem_ofZNum' : ∀ {m : Num} {n : ZNum}, m ∈ ofZNum' n ↔ n = toZNum m
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

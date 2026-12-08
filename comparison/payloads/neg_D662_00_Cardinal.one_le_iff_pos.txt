@@ -1,0 +1,16 @@
+# Negative object neg:D662_00:Cardinal.one_le_iff_pos:6230
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.623
+
+## Claim text (candidate pool)
+
+Cardinal.one_le_iff_pos | theorem | theorem one_le_iff_pos {c : Cardinal} : 1 ≤ c ↔ 0 < c
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

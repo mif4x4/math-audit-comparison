@@ -1,0 +1,19 @@
+# Object moa:300
+
+unit_type: claim
+cluster_id: manuscript:Determination-of-a-metric-and-a-unitary-connection-from-one-boundary-patch-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1: From boundary measurements on a single nonempty open patch of a compact manifold, one can uniquely determine (up to boundary-fixing diffeomorphism and gauge) both a smooth Riemannian metric and a smooth unitary connection on the trivial rank-2 bundle.
+
+## Target (publication)
+target_id: 10.4171/jst/302
+
+We consider the problem of identifying a unitary Yang–Mills connection \nabla on a Hermitian vector bundle from the Dirichlet-to-Neumann (DN) map of the connection Laplacian \nabla^*\nabla over compact Riemannian manifolds with boundary. We establish uniqueness of the connection up to a gauge equivalence in the case of trivial line bundles in the smooth category and for the higher rank case in the analytic category, by using geometric analysis methods. Moreover, by using a Runge-type approximation argument along curves to recover holonomy, we are able to uniquely determine both the bundle structure and the connection. Also, we prove that the DNmap is an elliptic pseudodifferential operator of order one on the restriction of the vector bundle to the boundary, whose full symbol determines the complete Taylor series of an arbitrary connection, metric and an associated potential at the bound [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

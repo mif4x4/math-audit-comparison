@@ -1,0 +1,18 @@
+# Negative object neg:D659_00:MeasurableEquiv.surjective:8035
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.8035
+
+## Claim text (candidate pool)
+
+MeasurableEquiv.surjective | theorem | protected theorem surjective (e : α ≃ᵐ β) : Surjective e
+
+## Target
+
+target_id: MeasurableEquiv.surjective
+
+MeasurableEquiv.surjective | theorem | protected theorem surjective (e : α ≃ᵐ β) : Surjective e
+
+---
+License: Apache-2.0. Quoted for review and criticism.

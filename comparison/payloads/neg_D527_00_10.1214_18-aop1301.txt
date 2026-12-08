@@ -1,0 +1,18 @@
+# Negative object neg:D527_00:10.1214/18-aop1301:7616
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7616
+
+## Claim text (candidate pool)
+
+In this paper, we consider the set of interfaces between $+$ and $-$ spins arising for the critical planar Ising model on a domain with $+$ boundary conditions, and show that it converges to nested CLE$_{3}$. Our proof relies on the study of the coupling between the Ising model and its random cluster (FK) representation, and of the interactions between FK and Ising interfaces. The main idea is to 
+
+## Target
+
+target_id: 10.1214/18-aop1301
+
+In this paper, we consider the set of interfaces between $+$ and $-$ spins arising for the critical planar Ising model on a domain with $+$ boundary conditions, and show that it converges to nested CLE$_{3}$. Our proof relies on the study of the coupling between the Ising model and its random cluster (FK) representation, and of the interactions between FK and Ising interfaces. The main idea is to construct an exploration process starting from the boundary of the domain, to discover the Ising loops and to establish its convergence to a conformally invariant limit. The challenge is that Ising loops do not touch the boundary; we use the fact that FK loops touch the boundary (and hence can be explored from the boundary) and that Ising loops in turn touch FK loops, to construct a recursive exploration process that visits all the macroscopic loops. A key ingredient in the proof is the converge
+
+---
+License: Apache-2.0. Quoted for review and criticism.

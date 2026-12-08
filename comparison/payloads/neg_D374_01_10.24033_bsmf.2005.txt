@@ -1,0 +1,16 @@
+# Negative object neg:D374_01:10.24033/bsmf.2005:5476
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5476
+
+## Claim text (candidate pool)
+
+An embedding theorem of complete Kähler manifolds of positive bisectional curvature onto affine algebraic varieties
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

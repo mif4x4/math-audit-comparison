@@ -1,0 +1,19 @@
+# Object moa:612
+
+unit_type: claim
+cluster_id: manuscript:Quenched-SLE-Universality-for-Weakly-Disordered-FK-Ising-Interfaces-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The interface law in a fixed environment converges to an SLE(16/3) curve.
+
+## Target (publication)
+target_id: 10.1007/s11511-009-0034-y
+
+We prove that the chordal contour lines of the discrete Gaussian free field converge to forms of SLE(4). Specifically, there is a constant λ > 0 such that when h is an interpolation of the discrete Gaussian free field on a Jordan domain—with boundary values −λ on one boundary arc and λ on the complementary arc—the zero level line of h joining the endpoints of these arcs converges to SLE(4) as the domain grows larger. If instead the boundary values are −a < 0 on the first arc and b > 0 on the complementary arc, then the convergence is to SLE(4; a/λ - 1, b/λ - 1), a variant of SLE(4).
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

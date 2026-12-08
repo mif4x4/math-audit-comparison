@@ -1,0 +1,16 @@
+# Negative object neg:D188_00:Turing.PartrecToTM2.K'.elim_main:4362
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4362
+
+## Claim text (candidate pool)
+
+Turing.PartrecToTM2.K'.elim_main | theorem | theorem K'.elim_main (a b c d) : K'.elim a b c d K'.main = a
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

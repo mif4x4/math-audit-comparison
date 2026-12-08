@@ -1,0 +1,16 @@
+# Negative object neg:D057_00:SimpleGraph.colorable_of_chromaticNumber_ne_top:6884
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6884
+
+## Claim text (candidate pool)
+
+SimpleGraph.colorable_of_chromaticNumber_ne_top | theorem | theorem colorable_of_chromaticNumber_ne_top (h : G.chromaticNumber ≠ ⊤) : G.Colorable (ENat.toNat G.chromaticNumber)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

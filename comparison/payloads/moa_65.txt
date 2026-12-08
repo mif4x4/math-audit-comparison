@@ -1,0 +1,19 @@
+# Object moa:65
+
+unit_type: claim
+cluster_id: manuscript:Uniform-log-Iitaka-fibrations-and-bounded-moduli-denominators-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For normal projective log canonical pairs over algebraically closed fields of characteristic zero, of fixed dimension d ≥ 5 and with effective boundary coefficients in a fixed finite rational set, one complete rounded pluricanonical system generates the full Iitaka field whenever the Q-Cartier log canonical divisor has nonnegative Kodaira dimension.
+
+## Target (publication)
+target_id: 10.1112/s0010437x13007495
+
+We prove the finiteness of log pluricanonical representations for projective log canonical pairs with semi-ample log canonical divisor. As a corollary, we obtain that the log canonical divisor of a projective semi log canonical pair is semi-ample if and only if the log canonical divisor of its normalization is semi-ample. We also treat many other applications.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

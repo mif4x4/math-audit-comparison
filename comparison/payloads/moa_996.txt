@@ -1,0 +1,19 @@
+# Object moa:996
+
+unit_type: claim
+cluster_id: manuscript:Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If a strictly convex C∞ domain has a continuous caustic collar, then it is an ellipse (including circles).
+
+## Target (publication)
+target_id: 10.4007/annals.2016.184.2.5
+
+The classical Birkhoff conjecture says that the only integrable convex domains are circles and ellipses. In the paper we show that this a version of this conjecture is true for small perturbations of ellipses of small eccentricity.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D639_02:10.5802/jtnb.321:5572
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5572
+
+## Claim text (candidate pool)
+
+Let C be a ℚ -curve with no complex multiplication. In this note we characterize the number fields K such that there is a curve C ' isogenous to C having all the isogenies between its Galois conjugates defined over K , and also the curves C ' isogenous to C defined over a number field K such that the abelian variety Res K / ℚ ( C ' / K ) obtained by restriction of scalars is a product of abelian v
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

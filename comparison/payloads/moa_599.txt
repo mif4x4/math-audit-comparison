@@ -1,0 +1,19 @@
+# Object moa:599
+
+unit_type: claim
+cluster_id: manuscript:Strong-diffeomorphic-approximation-in-three-dimensions-for-p-gt-2-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any bounded domains \(\Omega,\Lambda\subset\R^3\) and homeomorphism \(f:\Omega\to\Lambda\) in \(W^{1,p}(\Omega;\R^3)\) with \(2<p<\infty\), there exists a sequence of smooth diffeomorphisms \(f_j:\Omega\to\Lambda\) that strongly approximate \(f\) in the \(W^{1,p}\) norm.
+
+## Target (publication)
+target_id: 10.1093/imrn/rnr144
+
+We prove that planar homeomorphisms can be approximated by diffeomorphisms in the Sobolev space and in the Royden algebra. As an application, we show that every discrete and open planar mapping with a holomorphic Hopf differential is harmonic.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

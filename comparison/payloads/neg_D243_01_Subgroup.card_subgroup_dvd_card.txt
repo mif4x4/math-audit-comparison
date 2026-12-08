@@ -1,0 +1,16 @@
+# Negative object neg:D243_01:Subgroup.card_subgroup_dvd_card:7550
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.755
+
+## Claim text (candidate pool)
+
+Subgroup.card_subgroup_dvd_card | theorem | @[to_additive "**Lagrange's Theorem**: The order of an additive subgroup divides the order of its ambient additive group."] theorem card_subgroup_dvd_card (s : Subgroup α) : Nat.card s ∣ Nat.card α
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

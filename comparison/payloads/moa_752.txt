@@ -1,0 +1,19 @@
+# Object moa:752
+
+unit_type: claim
+cluster_id: manuscript:Primitive-roots-for-every-admissible-integer-base-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every admissible integer a, there are at least c_a x/(log x)^2 primes p in (x,2x) with ord_p(a)=p−1 for some c_a>0 and all sufficiently large x.
+
+## Target (publication)
+target_id: 10.4064/aa138-1-2
+
+Let ψ(x) be a polynomial with rational coefficients. Suppose that ψhas the positive leading coefficient and zero constant term. Let A be a set of positive integers with the positive upper density. Then there exist x,y\in A and a prime p such that x-y=ψ(p-1). Furthermore, if P be a set of primes with the positive relative upper density, then there exist x,y\in P and a prime p such that x-y=ψ(p-1).
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

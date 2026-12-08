@@ -1,0 +1,18 @@
+# Negative object neg:D332_00:10.1016/j.crma.2019.06.003:7805
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7805
+
+## Claim text (candidate pool)
+
+We show that, on every RCD space, it is possible to introduce, by a distributional-like approach, a Riemann curvature tensor. Since, after the works of Petrunin and Zhang–Zhu, we know that finite dimensional Alexandrov spaces are RCD spaces, our construction applies in particular to the Alexandrov setting. We conjecture that an RCD space is Alexandrov if and only if the sectional curvature – defin
+
+## Target
+
+target_id: 10.1016/j.crma.2019.06.003
+
+We show that, on every RCD space, it is possible to introduce, by a distributional-like approach, a Riemann curvature tensor. Since, after the works of Petrunin and Zhang–Zhu, we know that finite dimensional Alexandrov spaces are RCD spaces, our construction applies in particular to the Alexandrov setting. We conjecture that an RCD space is Alexandrov if and only if the sectional curvature – defined in terms of such abstract Riemann tensor – is bounded from below.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

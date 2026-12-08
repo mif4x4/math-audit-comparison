@@ -1,0 +1,18 @@
+# Negative object neg:D021_00:10.1016/j.jcta.2020.105366:7121
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7121
+
+## Claim text (candidate pool)
+
+A well-known conjecture, often attributed to Ryser, states that the cover number of an r-partite r-uniform hypergraph is at most r−1 times larger than its matching number. Despite considerable effort, particularly in the intersecting case, this conjecture remains wide open, motivating the pursuit of variants of the original conjecture. Recently, Bustamante and Stein and, independently, Király and 
+
+## Target
+
+target_id: 10.1016/j.jcta.2020.105366
+
+A well-known conjecture, often attributed to Ryser, states that the cover number of an r-partite r-uniform hypergraph is at most r−1 times larger than its matching number. Despite considerable effort, particularly in the intersecting case, this conjecture remains wide open, motivating the pursuit of variants of the original conjecture. Recently, Bustamante and Stein and, independently, Király and Tóthmérész considered the problem under the assumption that the hypergraph is t-intersecting, conjecturing that the cover number τ(H) of such a hypergraph H is at most r−t. In these papers, it was proven that the conjecture is true for r≤4t−1, but also that it need not be sharp; when r=5 and t=2, one has τ(H)≤2. We extend these results in two directions. First, for all t≥2 and r≤3t−1, we prove a tight upper bound on the cover number of these hypergraphs, showing that they in fact satisfy τ(H)≤⌊(
+
+---
+License: Apache-2.0. Quoted for review and criticism.

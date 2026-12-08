@@ -1,0 +1,19 @@
+# Object moa:229
+
+unit_type: claim
+cluster_id: manuscript:Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For the same metric space \(M\), its Lipschitz‑free space \(\mathcal{F}(M)\) does not have the bounded approximation property for any finite bound.
+
+## Target (publication)
+target_id: 10.14708/cm.v55i2.1104
+
+This article is a survey of Lipschitz\dywiz free Banach spaces and recent progress in the understanding of their structure. The results we present have been obtained in the last fifteen years (and quite often in the last five years). We give a self\dywiz contained presentation of the basic properties of Lipschitz\dywiz free Banach spaces and investigate some specific topics: non-linear transfer of asymptotic smoothness, approximation properties, norm\dywiz attainment. Section 5 consists mainly of unpublished results. A list of open problems with comentary is provided.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

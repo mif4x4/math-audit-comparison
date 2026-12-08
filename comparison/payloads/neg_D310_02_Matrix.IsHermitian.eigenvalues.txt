@@ -1,0 +1,16 @@
+# Negative object neg:D310_02:Matrix.IsHermitian.eigenvalues:4596
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4596
+
+## Claim text (candidate pool)
+
+Matrix.IsHermitian.eigenvalues | def | noncomputable def eigenvalues : n → ℝ := fun i => hA.eigenvalues₀ <| (Fintype.equivOfCardEq (Fintype.card_fin _)).symm i
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

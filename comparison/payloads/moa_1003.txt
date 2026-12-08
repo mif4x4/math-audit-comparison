@@ -1,0 +1,19 @@
+# Object moa:1003
+
+unit_type: claim
+cluster_id: manuscript:The-spacetime-Penrose-inequality-with-charge-and-original-data-rigidity-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+What is main result? Could answer: The paper proves the spacetime Penrose inequality with charge and original-data rigidity, including equality cases/rigidity. But if not explicit in text? Title indicates. Also final says "The converse just proved supplies equality." Maybe enough. Need 2-4 sentences per question.
+
+## Target (publication)
+target_id: 10.4310/atmp.251120040338
+
+We prove the spacetime Penrose inequality for asymptotically flat $2(n+1)$-dimensional initial data sets for the Einstein equations, which are invariant under a cohomogeneity one action of $\mathrm{SU}(n+1)$. Analogous results are obtained for asymptotically hyperbolic initial data that arise as spatial hypersurfaces in asymptotically Anti de-Sitter spacetimes. More precisely, it is shown that with the dominant energy condition, the total mass is bounded below by an explicit function of the outermost apparent horizon area. Furthermore, the inequality is saturated if and only if the initial data isometrically embed into a Schwarzschild(-AdS) spacetime. This generalizes the only previously known case of the conjectured spacetime Penrose inequality, established under the assumption of spherical symmetry. Additionally, in the time symmetric case, we observe that the inequality holds for $4(n [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:995
+
+unit_type: claim
+cluster_id: manuscript:Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If a strictly convex C∞ domain has a continuous caustic collar, then it is an ellipse (including circles).
+
+## Target (publication)
+target_id: 10.1070/im1973v007n01abeh001932
+
+A system of caustics is found for a plane convex domain with a sufficiently smooth boundary; the caustics are close to the boundary and occupy a set of positive measure. A caustic is a convex smooth curve lying in the domain and possessing the property that a tangent to it becomes another tangent to the same curve after reflection from the boundary according to the law of geometrical optics.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

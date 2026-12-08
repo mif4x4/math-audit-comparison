@@ -1,0 +1,19 @@
+# Object moa:610
+
+unit_type: claim
+cluster_id: manuscript:Quenched-SLE-Universality-for-Weakly-Disordered-FK-Ising-Interfaces-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The interface law in a fixed environment converges to an SLE(16/3) curve.
+
+## Target (publication)
+target_id: 10.1214/15-aop1074
+
+In this paper, we provide a framework of estimates for describing 2D scaling limits by Schramm’s SLE curves. In particular, we show that a weak estimate on the probability of an annulus crossing implies that a random curve arising from a statistical mechanics model will have scaling limits and those will be well described by Loewner evolutions with random driving forces. Interestingly, our proofs indicate that existence of a nondegenerate observable with a conformally-invariant scaling limit seems sufficient to deduce the required condition. Our paper serves as an important step in establishing the convergence of Ising and FK Ising interfaces to SLE curves; moreover, the setup is adapted to branching interface trees, conjecturally describing the full interface picture by a collection of branching SLEs.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

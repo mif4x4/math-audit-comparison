@@ -1,0 +1,16 @@
+# Negative object neg:D530_03:10.1090/s0077-1554-2014-00221-1:6160
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.616
+
+## Claim text (candidate pool)
+
+We give a homological characterization of $n$-manifolds whose universal covering $\widetilde {M}$ has Gromov’s macroscopic dimension $\dim _{mc}\widetilde {M<n}$. As a result, we distinguish $\dim _{mc}$ from the macroscopic dimension $\dim _{MC}$ defined by the author in an earlier paper. We prove the inequality $\dim _{mc}\widetilde {M} <\dim _{MC}\widetilde {M=n}$ for every closed $n$-manifold 
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,19 @@
+# Object moa:629
+
+unit_type: claim
+cluster_id: manuscript:No-bigeodesics-in-planar-first-passage-percolation-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Planar first-passage percolation with continuous i.i.d. edge weights has no bigeodesics almost surely under a minimum-of-four second-moment assumption on the weight law.
+
+## Target (publication)
+target_id: 10.1007/s00039-024-00672-z
+
+Abstract We consider first-passage percolation on $\mathbb{Z}^{2}$ with independent and identically distributed weights whose common distribution is absolutely continuous with a finite exponential moment. Under the assumption that the limit shape has more than 32 extreme points, we prove that geodesics with nearby starting and ending points have significant overlap, coalescing on all but small portions near their endpoints. The statement is quantified, with power-law dependence of the involved quantities on the length of the geodesics. The result leads to a quantitative resolution of the Benjamini–Kalai–Schramm midpoint problem. It is shown that the probability that the geodesic between two given points passes through a given edge is smaller than a power of the distance between the points and the edge. We further prove that the limit shape assumption is satisfied for a specific family of [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

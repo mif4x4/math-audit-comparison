@@ -1,0 +1,19 @@
+# Object moa:689
+
+unit_type: claim
+cluster_id: manuscript:The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The average analytic rank of quadratic twists of an elliptic curve over the rational numbers tends to 1/2.
+
+## Target (publication)
+target_id: 10.1215/s0012-7094-04-12235-3
+
+All the results in this paper are conditional on the Riemann hypothesis for the $L$-functions of elliptic curves. Under this assumption, we show that the average analytic rank of all elliptic curves over $\mathbb{Q}$ is at most 2, thereby improving a result of Brumer [2]. We also show that the average within any family of quadratic twists is at most $3/2$, improving a result of Goldfeld [3]. A third result concerns the density of curves with analytic rank at least $R$ and shows that the proportion of such curves decreases faster than exponentially as $R$ grows. The proofs depend on an analogue of Weil's ``explicit formula.''
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:57
+
+unit_type: claim
+cluster_id: manuscript:Uniform-Pluricanonical-Iitaka-Fibrations-October-3-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For each integer d≥ 1 there is an integer m(d)> 0 such that, over every algebraically closed field of characteristic zero, the complete system |m(d)KX| defines the Iitaka fibration of every smooth integral projective d-fold X with κ(X)≥0.
+
+## Target (publication)
+target_id: 10.1090/s1056-3911-09-00515-3
+
+For every n n -dimensional projective manifold X X of Kodaira dimension 2 2 we show that Φ | M K X | \Phi _{|M K_X|} is birational to an Iitaka fibration for a computable positive integer M = M ( b , B n − 2 ) M = M(b, B_{n-2}) , where b > 0 b > 0 is minimal with | b K F | ≠ ∅ |bK_F| \ne \emptyset for a general fibre F F of an Iitaka fibration of X X , and where B n − 2 B_{n-2} is the Betti number of a smooth model of the canonical Z / ( b ) \mathbb {Z}/(b) -cover of the <m
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

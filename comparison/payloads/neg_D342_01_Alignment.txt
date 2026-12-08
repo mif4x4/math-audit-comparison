@@ -1,0 +1,16 @@
+# Negative object neg:D342_01:Alignment:6942
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6942
+
+## Claim text (candidate pool)
+
+Alignment | inductive | inductive Alignment where | left | right | center deriving Inhabited, BEq
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

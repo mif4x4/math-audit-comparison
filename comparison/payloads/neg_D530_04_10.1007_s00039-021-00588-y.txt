@@ -1,0 +1,16 @@
+# Negative object neg:D530_04:10.1007/s00039-021-00588-y:6082
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6083
+
+## Claim text (candidate pool)
+
+We prove the macroscopic cousins of three conjectures: (1) a conjectural bound of the simplicial volume of a Riemannian manifold in the presence of a lower scalar curvature bound, (2) the conjecture that rationally essential manifolds do not admit metrics of positive scalar curvature, (3) a conjectural bound of $$\ell ^2$$ ℓ2 -Betti numbers of aspherical Riemannian manifolds in the presence of a l
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

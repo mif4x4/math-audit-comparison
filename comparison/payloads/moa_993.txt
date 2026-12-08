@@ -1,0 +1,19 @@
+# Object moa:993
+
+unit_type: claim
+cluster_id: manuscript:Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The near-boundary Birkhoff conjecture holds for smooth positively curved planar convex billiards.
+
+## Target (publication)
+target_id: 10.1007/s00222-025-01397-y
+
+Abstract The Birkhoff conjecture says that the boundary of a strictly convex integrable billiard table is necessarily an ellipse. In this article, we consider a stronger notion of integrability, namely, integrability close to the boundary, and prove a local version of this conjecture: a small perturbation of almost every ellipse that preserves integrability near the boundary, is itself an ellipse. We apply this result to study local spectral uniqueness of ellipses using the connection between the wave trace of the Laplacian and the dynamics near the boundary and establish local uniqueness for almost all of them.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

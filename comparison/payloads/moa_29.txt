@@ -1,0 +1,19 @@
+# Object moa:29
+
+unit_type: claim
+cluster_id: manuscript:Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1 (Donovan’s conjecture). Fix a prime p, an algebraically closed field K of characteristic p, and a positive integer M. As G ranges over finite groups and b over block idempotents of KG with defect groups of order at most M, only finitely many K-linear Morita equivalence classes of KGb occur.
+
+## Target (publication)
+target_id: 10.1090/ert/530
+
+Let ℓ \ell be a prime number. We show that the Morita Frobenius number of an ℓ \ell -block of a quasi-simple finite group is at most 4 4 and that the strong Frobenius number is at most 4 | D | 2 ! 4 |D|^2! , where D D denotes a defect group of the block. We deduce that a basic algebra of any block of the group algebra of a quasi-simple finite group over an algebraically closed field of characteristic ℓ \ell is defined over a field with ℓ a \ell ^a elements for some a ≤ 4 a \leq 4 . We derive consequences for Donovan’s conjecture. In particular, we show that Donovan’s conjecture holds for ℓ \ell -blocks of special linear groups.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

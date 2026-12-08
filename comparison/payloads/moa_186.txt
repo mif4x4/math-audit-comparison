@@ -1,0 +1,19 @@
+# Object moa:186
+
+unit_type: claim
+cluster_id: manuscript:Deterministic-quasipolynomial-time-mean-payoff-games-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a deterministic algorithm that computes the complete zero-threshold winning set of a finite mean-payoff game in quasipolynomial time.
+
+## Target (publication)
+target_id: 10.48550/arxiv.2603.07555
+
+We propose a new deterministic symmetric recursive algorithm for solving mean-payoff games.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

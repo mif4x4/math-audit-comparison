@@ -1,0 +1,21 @@
+# Object moa:435
+
+unit_type: claim
+cluster_id: manuscript:A-rational-obstruction-to-strong-chromatic-splitting-at-height-three-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+etc.
+
+Need maybe mention p>=5. Main result: theorem and corollary. Could say "The main theorem shows that for every prime p≥5, the canonical rational map τ_{L_K(3)S}: L_0L_K(3)S → L_0L_K(2)L_K(3)S is nonzero on π_{-3}. Consequently there is no equivalence of E(2)-local spectra L_2L_K(3)S ≃ W_3, so the height-three strong chromatic splitting formula is false in this range." That's 2 sentences. Good.
+
+## Target (publication)
+target_id: 10.1215/00127094-2018-0066
+
+We prove the nonvanishing theorem for 3-folds over an algebraically closed field k of characteristic p>5.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:732
+
+unit_type: claim
+cluster_id: manuscript:The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The maximal operator B_* exhibits joint principal-value convergence a.e. and in L^{3/2} as ε↓0 and R↑∞.
+
+## Target (publication)
+target_id: 10.1215/s0012-7094-04-12217-1
+
+In this note we improve the known L p -bounds for Bochner-Riesz operators and their maximal operators.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

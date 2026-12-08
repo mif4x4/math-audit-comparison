@@ -1,0 +1,19 @@
+# Object moa:758
+
+unit_type: claim
+cluster_id: manuscript:The-Kirchberg-Rordam-character-criterion-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every nonzero unital separable complex C*-algebra without characters, its infinite minimal tensor power is Z-stable.
+
+## Target (publication)
+target_id: 10.1016/j.jfa.2026.111578
+
+We show that a separable ⁎ C ⁎ -algebra A is Z -stable if and only if its uncorrected central sequence algebra A ′ ∩ A U is pure, if and only if Kirchberg's central sequence algebra F ( A ) is pure. More generally, we show that a ⁎ C ⁎ -algebra A is separably Z -stable if and only if the relative central sequence algebra B ′ ∩ A U is pure for every separable subalgebra B ⊆ A U .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

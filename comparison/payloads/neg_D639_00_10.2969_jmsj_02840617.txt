@@ -1,0 +1,16 @@
+# Negative object neg:D639_00:10.2969/jmsj/02840617:6506
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6506
+
+## Claim text (candidate pool)
+
+Let $Q$ be the field of the rational numbers.Let $\Omega$ be a normal algebraic extension of $Q$ such that $\Omega$ has no abelian extension.Let $G$ be the Galois group of $\Omega$ over $Q$ .Neukirch $[4, 5]$ has shown that every open normal sub- group of $G$ is a characteristic subgroup, and has proposed a problem whether every automorphism of $G$ is inner.In this paper this problem is solved aff
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

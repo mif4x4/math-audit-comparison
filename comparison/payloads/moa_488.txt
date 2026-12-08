@@ -1,0 +1,19 @@
+# Object moa:488
+
+unit_type: claim
+cluster_id: manuscript:Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper derives critical exponents for planar random-cluster models.
+
+## Target (publication)
+target_id: 10.1007/s00440-021-01060-6
+
+Abstract This paper is studying the critical regime of the planar random-cluster model on $${\mathbb {Z}}^2$$ Z 2 with cluster-weight $$q\in [1,4)$$ q ∈ [ 1 , 4 ) . More precisely, we prove crossing estimates in quads which are uniform in their boundary conditions and depend only on their extremal lengths. They imply in particular that any fractal boundary is touched by macroscopic clusters, uniformly in its roughness or the configuration on the boundary. Additionally, they imply that any sub-sequential scaling limit of the collection of interfaces between primal and dual clusters is made of loops that are non-simple. We also obtain a number of properties of so-called arm-events: three universal critical exponents (two arms in the half-plane, three arms in the half-plane and five arms in the bulk), quasi-multiplicativity and well-separation properties (even when arms are not alternating [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

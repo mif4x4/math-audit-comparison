@@ -1,0 +1,16 @@
+# Negative object neg:D319_00:CategoryTheory.Projective.projective_over:4250
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.425
+
+## Claim text (candidate pool)
+
+CategoryTheory.Projective.projective_over | instance | instance projective_over (X : C) : Projective (over X) := (EnoughProjectives.presentation X).some.projective
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

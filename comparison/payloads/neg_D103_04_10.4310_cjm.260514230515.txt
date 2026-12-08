@@ -1,0 +1,16 @@
+# Negative object neg:D103_04:10.4310/cjm.260514230515:5442
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5442
+
+## Claim text (candidate pool)
+
+We show that a complete non-compact 3-manifold with scalar curvature bounded below by a positive constant admits a singular foliation by surfaces of controlled area and diameter.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

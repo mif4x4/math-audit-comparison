@@ -1,0 +1,19 @@
+# Object moa:504
+
+unit_type: claim
+cluster_id: manuscript:Vanishing-of-higher-bounded-Hochschild-cohomology-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any complex von Neumann algebra \(M\) and every integer \(k\geq2\), the Hochschild cohomology group \(H_b^k(M,M)\) vanishes.
+
+## Target (publication)
+target_id: 10.4007/annals.2003.158.635
+
+The main result of this paper is that the $k^{\rm th}$ continuous Hochschild cohomology groups $H^k(\mathcal{M},\mathcal{M})$ and $H^k(\mathcal{M},B(H))$ of a von Neumann factor ${\mathcal{M}}\subseteq B(H)$ of type ${\rm II}_1$ with property $\Gamma$ are zero for all positive integers $k$. The method of proof involves the construction of hyperfinite subfactors with special properties and a new inequality of Grothendieck type for multilinear maps. We prove joint continuity in the $\|\cdot\|_2$-norm of separately ultraweakly continuous multilinear maps, and combine these results to reduce to the case of completely bounded cohomology which is already solved.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

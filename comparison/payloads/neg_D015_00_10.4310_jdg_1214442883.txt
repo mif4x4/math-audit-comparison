@@ -1,0 +1,18 @@
+# Negative object neg:D015_00:10.4310/jdg/1214442883:7547
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7547
+
+## Claim text (candidate pool)
+
+Soit M une variete de Riemann a n dimensions a courbure de Ricci non negative. On suppose que le volume des boules geodesiques de rayon r centrees en un point x∈M satisfait V(B x (r))=O(r h ). Alors la dimension de l'espace des fonctions harmoniques a croissance lineaire sur M doit etre ≤k
+
+## Target
+
+target_id: 10.4310/jdg/1214442883
+
+Soit M une variete de Riemann a n dimensions a courbure de Ricci non negative. On suppose que le volume des boules geodesiques de rayon r centrees en un point x∈M satisfait V(B x (r))=O(r h ). Alors la dimension de l'espace des fonctions harmoniques a croissance lineaire sur M doit etre ≤k
+
+---
+License: Apache-2.0. Quoted for review and criticism.

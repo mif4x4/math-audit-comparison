@@ -1,0 +1,19 @@
+# Object moa:529
+
+unit_type: claim
+cluster_id: manuscript:Subpolynomial-dimension-reduction-in-Lp-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any fixed 1 < p < ∞ and D > 1, every n-point subset of a real L_p space embeds into ℓ_d^p with distortion at most D and subpolynomial dimension d = no(1).
+
+## Target (publication)
+target_id: 10.1007/978-3-0348-9090-8_26
+
+We show that a n-dimensional subspace of L p embeds in ℓ for N = n log n(loglog n)2 when 1 < p < 2.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

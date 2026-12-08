@@ -1,0 +1,19 @@
+# Object moa:25
+
+unit_type: claim
+cluster_id: manuscript:Kadisons-similarity-theorem-through-uniform-derivation-estimates-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1 (Similarity). Let A be any unital complex C*-algebra, let H be any complex Hilbert space, and let π:A→B(H) be a bounded, complex-linear, unital algebra homomorphism. There exists an operator S∈B(H), invertible with bounded inverse, such that ρ(a)=Sπ(a)S⁻¹ (a∈A) is a *-homomorphism.
+
+## Target (publication)
+target_id: 10.2977/prims/1166642155
+
+We show that a C^∗ -algebra A is nuclear iff there is a number α < 3 and a constant K such that, for any bounded homomorphism u : A → B(H) , there is an isomorphism ξ : H → H satisfying ‖ξ^{−1}‖ ‖ξ‖ ≤ K ‖u‖^α and such that ξ^{−1} u(.)ξ is a ∗ -homomorphism. In other words, an inﬁnite dimensional A is nuclear iff its length (in the sense of our previous work on the Kadison similarity problem) is equal to 2.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

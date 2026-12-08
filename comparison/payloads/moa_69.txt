@@ -1,0 +1,19 @@
+# Object moa:69
+
+unit_type: claim
+cluster_id: manuscript:Uniform-log-Iitaka-fibrations-and-bounded-moduli-denominators-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For normalized canonical bundle formulae over C, the Cartier denominators of the moduli divisors on smooth projective determining models are bounded in terms of the dimension and coefficient set.
+
+## Target (publication)
+target_id: 10.5802/aif.2819
+
+In this work we study the moduli part in the canonical bundle formula of an lc-trivial fibration whose general fibre is a rational curve. If r is the Cartier index of the fibre, it was expected that 12 r would provide a bound on the denominators of the moduli part. Here we prove that such a bound cannot even be polynomial in r , we provide a bound N ( r ) and an example where the smallest integer that clears the denominators of the moduli part is N ( r ) / r . Moreover we prove that even locally the denominators depend quadratically on r .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

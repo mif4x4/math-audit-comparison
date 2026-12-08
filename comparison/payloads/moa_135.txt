@@ -1,0 +1,19 @@
+# Object moa:135
+
+unit_type: claim
+cluster_id: manuscript:ample-rank-two-bundles-on-the-quadric-surface-without-griffiths-positive-metrics-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+On the quadric surface \(S = \mathbb{P}^{1}\times\mathbb{P}^{1}\), there exists a rank-two ample vector bundle \(G\) such that for sufficiently large integers \(m\ge m_{0}\) the bundle \(E_{m}=f_{m}^{*}G\otimes P\) admits no smooth Hermitian metric with strictly Griffiths‑positive Chern curvature.
+
+## Target (publication)
+target_id: 10.5802/crmath.192
+
+We prove that a “cushioned” Hermitian–Einstein-type equation proposed by Demailly in an approach towards a conjecture of Griffiths on the existence of a Griffiths positively curved metric on a Hartshorne ample vector bundle, has an essentially unique solution when the bundle is stable. This result indicates that the proposed approach must be modified in order to attack the aforementioned conjecture of Griffiths.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

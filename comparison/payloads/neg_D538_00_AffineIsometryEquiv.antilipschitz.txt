@@ -1,0 +1,16 @@
+# Negative object neg:D538_00:AffineIsometryEquiv.antilipschitz:4170
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.417
+
+## Claim text (candidate pool)
+
+AffineIsometryEquiv.antilipschitz | theorem | protected theorem antilipschitz : AntilipschitzWith 1 e
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

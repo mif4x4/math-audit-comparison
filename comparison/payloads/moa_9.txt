@@ -1,0 +1,19 @@
+# Object moa:9
+
+unit_type: claim
+cluster_id: manuscript:A-positive-solution-to-Tingleys-problem-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1.Let X,Y be nonzero real Banach spaces and let f:S X →S Y be a surjective isometry. Then T(0)=0,T(x)=∥x∥ f( x ∥x∥ ) (x̸=0) is a surjective real-linear isometry. It is the unique linear extension of f .
+
+## Target (publication)
+target_id: 10.1017/s0004972714000185
+
+In this paper, it is proved that every isometry between the unit spheres of two real Banach spaces preserves the frames of the unit balls. As a consequence, if $\def \xmlpi #1{}\def \mathsfbi #1{\boldsymbol {\mathsf {#1}}}\let \le =\leqslant \let \leq =\leqslant \let \ge =\geqslant \let \geq =\geqslant \def \Pr {\mathit {Pr}}\def \Fr {\mathit {Fr}}\def \Rey {\mathit {Re}}X$ and $Y$ are $n$ -dimensional Banach spaces and $T_0$ is an isometry from the unit sphere of $X$ onto that of $Y$ then it maps the set of all $(n-1)$ -extreme points of the unit ball of $X$ onto that of $Y$ .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

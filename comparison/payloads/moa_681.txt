@@ -1,0 +1,19 @@
+# Object moa:681
+
+unit_type: claim
+cluster_id: manuscript:Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+"The main result is that every sequence of generalized log canonical flips on a normal irreducible globally Weil Q-factorial compact Kähler fourfold terminates under the stated projective small-diagram hypotheses. The boundary is rational, and the fixed nef b-divisor is represented by an analytically nef Q-Cartier divisor on a projective modification. No scaling rule or pseudo-effectivity assumption is required." That's 3 sentences. Good.
+
+## Target (publication)
+target_id: 10.1070/im1993v040n01abeh001862
+
+We prove that 3-fold log flips exist. We deduce the existence of log canonical and -factorial log terminal models, as well as a positive answer to the inversion problem for log canonical and log terminal adjunction.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

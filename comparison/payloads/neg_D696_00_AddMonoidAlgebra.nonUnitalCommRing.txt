@@ -1,0 +1,16 @@
+# Negative object neg:D696_00:AddMonoidAlgebra.nonUnitalCommRing:5043
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5043
+
+## Claim text (candidate pool)
+
+AddMonoidAlgebra.nonUnitalCommRing | instance | instance nonUnitalCommRing [CommRing k] [AddCommSemigroup G] : NonUnitalCommRing k[G] := { AddMonoidAlgebra.nonUnitalCommSemiring, AddMonoidAlgebra.nonUnitalRing with }
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

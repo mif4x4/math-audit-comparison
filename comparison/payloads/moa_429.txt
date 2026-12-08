@@ -1,0 +1,19 @@
+# Object moa:429
+
+unit_type: claim
+cluster_id: manuscript:Hellinger-contraction-with-arbitrary-Boolean-output-bias-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves a Hellinger contraction inequality for nonconstant Boolean functions under binary noise, valid for every dimension n, function f, and parameter rho (equivalently s).
+
+## Target (publication)
+target_id: 10.4171/jems/1762
+
+For a function f \colon \{0,1\}^{n} \to \mathbb{R} with Fourier expansion f=\sum_{S \subset \{1,\ldots,n\}}\hat f(S)\chi_{S} , the hypercontractive inequality for the noise operator allows bounding norms of T_{\rho} f = \sum_{S} \rho^{|S|}\hat f(S)\chi_{S} in terms of norms of f . If f is Boolean-valued, the level- d inequality allows bounding the norm of f^{=d}=\sum_{|S|=d}\hat f(S)\chi_{S} in terms of \mathbb{E}[f] . These two inequalities play a central role in analysis of Boolean functions and its applications. While both inequalities hold in a sharp form when the hypercube \{0,1\}^{n} is endowed with the uniform measure, it is easy to show that they do not hold for more general discrete product spaces, and finding a ‘natural’ generalization was a long-standing open problem. Keevash, Lifshitz, Long, and Minzer [J. Amer. Math. Soc. 37, 245–279 (2024)] obtained a hypercontractive inequ [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

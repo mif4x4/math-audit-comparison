@@ -1,0 +1,19 @@
+# Object moa:18
+
+unit_type: claim
+cluster_id: manuscript:Uniform-effective-log-Iitaka-fibrations-for-fourfolds-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.2 (Uniform effective log Iitaka fibrations). Let Φ ⊂ [0, 1] ∩ ℚ be finite. There is a positive integer m = m(Φ) such that the following holds. Suppose X is a normal integral projective complex fourfold, Δ ≥ 0 is a rational Weil divisor whose nonzero coefficients lie in Φ, (X, Δ) is lc, and D = Kₓ + Δ is rational Cartier and pseudo‑effective. Then the complete system |⌊mD⌋| is nonempty and its section ratios generate K(D) inside C(X).
+
+## Target (publication)
+target_id: 10.1093/imrn/rnad253
+
+Abstract We study the relationship between Iitaka fibrations and the conjecture on the existence of complements, assuming the good minimal model conjecture. In one direction, we show that the conjecture on the existence of complements implies the effective log Iitaka fibration conjecture. As a consequence, the effective log Iitaka fibration conjecture holds in dimension $3$. In the other direction, for any Calabi-Yau type variety $X$ such that $-K_{X}$ is nef, we show that $X$ has an $n$-complement for some universal constant $n$ depending only on the dimension of $X$ and two natural invariants of a general fiber of an Iitaka fibration of $-K_{X}$. We also formulate the decomposable Iitaka fibration conjecture, a variation of the effective log Iitaka fibration conjecture which is closely related to the structure of ample models of pairs with non-rational coefficients, and study its relat [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

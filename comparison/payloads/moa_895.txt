@@ -1,0 +1,19 @@
+# Object moa:895
+
+unit_type: claim
+cluster_id: manuscript:Tangent-flow-uniqueness-2026-09-24
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+"The main result is uniqueness of backward tangent flows at the first singular time for smooth closed embedded surface mean-curvature flow. For any fixed first-singular point, every negative-time tangent measure equals the multiplicity-one homothetic motion sqrt(-s)S. The proof gives full fixed-frame smooth convergence to S on compact sets and identifies all negative-time measures under the stated tangent convention." That's 3 sentences. Uses text: Proposition 9.5 and Proof of Theorem 1.1. Good.
+
+## Target (publication)
+target_id: 10.1215/00127094-2009-019
+
+We prove under suitable hypotheses that convergence of integral varifolds implies convergence of associated mod 2 flat chains and subsequential convergence of associated integer-multiplicity rectifiable currents. The convergence results imply restrictions on the kinds of singularities that can occur in mean curvature flow
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

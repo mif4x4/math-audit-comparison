@@ -1,0 +1,19 @@
+# Object moa:780
+
+unit_type: claim
+cluster_id: manuscript:Sharp-one-dimensional-Lieb-Thirring-inequalities-for-matrix-potentials-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The constant \(C_\gamma\) in the one‑dimensional Lieb–Thirring inequality is optimal among scalars and does not depend on the matrix dimension.
+
+## Target (publication)
+target_id: 10.4310/mrl.2000.v7.n2.a5
+
+A new, elementary proof of a recent result of Laptev~and Weidl~[LW] is given. It is a sharp Lieb–Thirring inequality for one dimensional Schrödinger operators with matrix valued potentials.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:75
+
+unit_type: claim
+cluster_id: manuscript:Smooth-Anisotropic-Uniqueness-in-the-Calderon-Problem-from-One-Boundary-Patch-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A smooth Riemannian metric on a compact connected manifold of dimension at least three is determined, up to a diffeomorphism fixing the measured patch, by its zero-frequency Dirichlet-to-Neumann energy form with both input and observation on any nonempty open boundary patch.
+
+## Target (publication)
+target_id: 10.1016/s0012-9593(01)01076-x
+
+We study the inverse problem of determining a Riemannian manifold from the boundary data of harmonic functions. This problem arises in electrical impedance tomography, where one tries to find an unknown conductivity inside a given body from voltage and current measurements made at the boundary of the body. We show that one can reconstruct the conformal class of a smooth, compact Riemannian surface with boundary from the set of Cauchy data, given on a non-empty open subset of the boundary, of all harmonic functions. Also, we show that one can reconstruct in dimension n⩾3 compact real-analytic manifolds with boundary from the same information. We make no assumptions on the topology of the manifold other than connectedness.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

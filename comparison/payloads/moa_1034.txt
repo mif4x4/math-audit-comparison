@@ -1,0 +1,19 @@
+# Object moa:1034
+
+unit_type: claim
+cluster_id: manuscript:A-Counterexample-to-the-Group-Ring-Determinant-Conjecture-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper disproves the unrestricted group-ring Determinant Conjecture by constructing a finitely generated discrete group G_D and a square matrix A in M_n(Z[G_D]) that is invertible over Q[G_D].
+
+## Target (publication)
+target_id: 10.4007/annals.2021.194.3.9
+
+The unit conjecture, commonly attributed to Kaplansky, predicts that if $K$ is a field and $G$ is a torsion-free group, then the only units of the group ring $K[G]$ are the trivial units, that is, the non-zero scalar multiples of group elements. We give a concrete counterexample to this conjecture; the group is virtually abelian and the field is order two.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

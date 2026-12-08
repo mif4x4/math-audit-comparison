@@ -1,0 +1,19 @@
+# Object moa:301
+
+unit_type: claim
+cluster_id: manuscript:Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For the sphere in three dimensions, the extension operator maps \(L^\infty(S^2)\) boundedly into \(L^p(\mathbb R^3)\) for every \(p>3\).
+
+## Target (publication)
+target_id: 10.1090/jams827
+
+If S S is a smooth compact surface in R 3 \mathbb {R}^3 with strictly positive second fundamental form, and E S E_S is the corresponding extension operator, then we prove that for all p > 3.25 p > 3.25 , ‖ E S f ‖ L p ( R 3 ) ≤ C ( p , S ) ‖ f ‖ L ∞ ( S ) \| E_S f\|_{L^p(\mathbb {R}^3)} \le C(p,S) \| f \|_{L^\infty (S)} . The proof uses polynomial partitioning arguments from incidence geometry.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

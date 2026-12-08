@@ -1,0 +1,18 @@
+# Negative object neg:D426_00:10.2969/jmsj/03340595:7966
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7966
+
+## Claim text (candidate pool)
+
+Let $k_{1}$ and $k_{2}$ be algebraic number fields of finite degrees.Let $\Omega_{1}$ and $\Omega_{2}$ be solvably closed Galois extensions of $k_{1}$ and $k_{2}$ , respectively.Let $G_{1}=G(\Omega_{1}/k_{1})$ and $G_{2}=G(\Omega_{2}/k_{2})$ be their Galois groups.If $G_{1}$ and $G_{2}$ are isomorphic as topol- ogical groups, it is known that $\Omega_{1}$ and $\Omega_{2}$ are isomorphic fields, mo
+
+## Target
+
+target_id: 10.2969/jmsj/03340595
+
+Let $k_{1}$ and $k_{2}$ be algebraic number fields of finite degrees.Let $\Omega_{1}$ and $\Omega_{2}$ be solvably closed Galois extensions of $k_{1}$ and $k_{2}$ , respectively.Let $G_{1}=G(\Omega_{1}/k_{1})$ and $G_{2}=G(\Omega_{2}/k_{2})$ be their Galois groups.If $G_{1}$ and $G_{2}$ are isomorphic as topol- ogical groups, it is known that $\Omega_{1}$ and $\Omega_{2}$ are isomorphic fields, more precisely: THEOREM [3].Let $\sigma:G_{1}\rightarrow G_{2}$ be an isomorphism of topological groups.Then there correspOnds a unique isomorphism $\tau;\Omega_{2}\rightarrow\Omega_{1}$ such that $\tau\cdot\sigma(g_{1})=g_{1}\tau$ for any $g_{1}\in G_{1}$ .Looking at the statement above, it is natural to ask if the isomorphism a can be replaced by a homomorphism.CONJECTURE.Let $\sigma:G_{1}\rightarrow G_{2}$ be a continuous homomorphism such that $\sigma(G_{1})$ is open in $G_{2}$ .Then there cor
+
+---
+License: Apache-2.0. Quoted for review and criticism.

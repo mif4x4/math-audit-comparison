@@ -1,0 +1,16 @@
+# Negative object neg:D144_02:MvPolynomial.degreeOf_mul_le:6529
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6529
+
+## Claim text (candidate pool)
+
+MvPolynomial.degreeOf_mul_le | theorem | theorem degreeOf_mul_le (i : σ) (f g : MvPolynomial σ R) : degreeOf i (f * g) ≤ degreeOf i f + degreeOf i g
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

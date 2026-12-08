@@ -1,0 +1,19 @@
+# Object moa:818
+
+unit_type: claim
+cluster_id: manuscript:Pointwise-convergence-of-fourfold-ergodic-averages-for-mixing-transformations-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For an invertible, measure-preserving mixing transformation T on a probability space, the fourfold averages (1/N)∑_{n=1}^N f_1(T^n x)f_2(T^{2n}x)f_3(T^{3n}x)f_4(T^{4n}x) converge for μ-almost every x to ∏∫f_j dμ.
+
+## Target (publication)
+target_id: 10.1090/s0894-0347-06-00532-7
+
+Let X = ( X 0 , B , μ , T ) X=(X^0,\mathcal {B},\mu ,T) be an ergodic probability measure-preserving system. For a natural number k k we consider the averages (*) 1 N ∑ n = 1 N ∏ j = 1 k f j ( T a j n x ) \begin{equation*} \tag {*} \frac {1}{N}\sum _{n=1}^N \prod _{j=1}^k f_j(T^{a_jn}x) \end{equation*} where f j ∈ L ∞ ( μ ) f_j \in L^{\infty }(\mu ) , and a j a_j are integers. A factor of X X is characteristic for averaging schemes of length k k (or k k -characteristic) if for any nonzero distinct integers a 1
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

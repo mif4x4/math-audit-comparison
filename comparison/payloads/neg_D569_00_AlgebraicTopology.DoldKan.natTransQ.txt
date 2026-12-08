@@ -1,0 +1,16 @@
+# Negative object neg:D569_00:AlgebraicTopology.DoldKan.natTransQ:4487
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4487
+
+## Claim text (candidate pool)
+
+AlgebraicTopology.DoldKan.natTransQ | def | @[simps] def natTransQ (q : ℕ) : alternatingFaceMapComplex C ⟶ alternatingFaceMapComplex C where app X := Q q
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

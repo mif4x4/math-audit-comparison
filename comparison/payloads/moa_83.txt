@@ -1,0 +1,19 @@
+# Object moa:83
+
+unit_type: claim
+cluster_id: manuscript:Blochs-Conjecture-for-Surfaces-with-pg-equals-q-equals-0-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Corollary 1.2 (Bloch’s conjecture for surfaces with p_g = 0). Let S be a smooth connected projective surface over C with p_g(S) = 0. Then the Albanese homomorphism alb_S : CH0(S)_0 −→ Alb(S)(C) is an isomorphism of abelian groups, where CH0(S) has integral coefficients.
+
+## Target (publication)
+target_id: 10.1090/s0002-9939-2014-12246-5
+
+The aim of this paper is to prove Bloch’s conjecture for Inoue surfaces with $p_g=0$ and $K^2=7$. These surfaces can also be described as bidouble covers of the four nodal cubic, which allows one to use the method of “enough automorphisms” due to Inose and Mizukami.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

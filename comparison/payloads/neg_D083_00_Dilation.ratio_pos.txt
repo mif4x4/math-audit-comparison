@@ -1,0 +1,16 @@
+# Negative object neg:D083_00:Dilation.ratio_pos:7566
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7566
+
+## Claim text (candidate pool)
+
+Dilation.ratio_pos | theorem | theorem ratio_pos [DilationClass F α β] (f : F) : 0 < ratio f
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

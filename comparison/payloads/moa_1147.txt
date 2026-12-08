@@ -1,0 +1,19 @@
+# Object moa:1147
+
+unit_type: claim
+cluster_id: manuscript:Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For a normal globally Weil Q-factorial compact Kähler fourfold pair (X,Δ) with Δ≥0 rational and klt, every maximal ordinary negative-ray program starting on (X,Δ) terminates.
+
+## Target (publication)
+target_id: 10.4310/mrl.2020.v27.n4.a3
+
+Given a three-dimensional projective log canonical pair over a perfect field of characteristic larger than five, there exists a minimal model program that terminates after finitely many steps.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

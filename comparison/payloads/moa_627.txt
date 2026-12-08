@@ -1,0 +1,19 @@
+# Object moa:627
+
+unit_type: claim
+cluster_id: manuscript:The-two-primary-Birch-Swinnerton-Dyer-formula-in-Selmer-corank-at-most-one-October-6-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The two-primary Birch–Swinnerton-Dyer conjecture is true for every elliptic curve over \(\mathbb Q\) whose \(2^\infty\)-Selmer group has corank 0 or 1.
+
+## Target (publication)
+target_id: 10.4007/annals.2026.203.1.1
+
+Let $E$ be a CM elliptic curve defined over $\mathbb{Q}$ and $p$ a prime. We show that $\mathrm{corank}_{\mathbb{Z}_{p}} \mathrm{Sel}_{p^\infty}(E_{/\mathbb{Q}})=0 \implies \mathrm{ord}_{s=1} L(s,E_{/\mathbb{Q}})=0$ for the $p^\infty$-Selmer group $\mathrm{Sel}_{p^\infty}(E_{/\mathbb{Q}})$ and the complex $L$-function $L(s,E_{/\mathbb{Q}})$. Along with Smith's work on the distribution of 2$^\infty$-Selmer groups, this leads to the first instance of the even parity Goldfeld conjecture: For $50\%$ of the positive square-free integers $n$, we have $\mathrm{ord}_{s=1} L(s,E^{(n)}_{/\mathbb{Q}})=0$, where $E^{(n)}: ny^2=x^3-x$ is a quadratic twist of the congruent number elliptic curve $E: y^2=x^3-x$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

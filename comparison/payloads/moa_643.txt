@@ -1,0 +1,19 @@
+# Object moa:643
+
+unit_type: claim
+cluster_id: manuscript:The-second-Kahn-Kalai-conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The threshold is within a universal logarithmic factor of the graph expectation threshold.
+
+## Target (publication)
+target_id: 10.4230/lipics.aofa.2026.24
+
+A conjecture of Talagrand (2010) states that the so-called expectation and fractional expectation thresholds are always within at most some constant factor from each other. We prove for the unweighted case that this is a.a.s. true when the support is a random hypergraph.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

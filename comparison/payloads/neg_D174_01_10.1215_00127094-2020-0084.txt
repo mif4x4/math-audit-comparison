@@ -1,0 +1,16 @@
+# Negative object neg:D174_01:10.1215/00127094-2020-0084:5241
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5241
+
+## Claim text (candidate pool)
+
+We compute the integral p-adic étale cohomology of Drinfeld symmetric spaces of any dimension. This refines the computation of the rational p-adic étale cohomology from our recent work on Stein spaces. The main tools are: the computation of the integral de Rham cohomology from that work and, as a new tool, the integral p-adic comparison theorems of Bhatt–Morrow–Scholze and Česnavičius–Koshikawa wh
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

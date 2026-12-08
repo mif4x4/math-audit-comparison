@@ -1,0 +1,21 @@
+# Object moa:384
+
+unit_type: claim
+cluster_id: manuscript:Deterministic-nonbipartite-Ramanujan-graphs-in-every-fixed-degree-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Deterministic nonbipartite Ramanujan graphs exist in every fixed degree with polynomial bit complexity.
+
+## Target (publication)
+target_id: 10.4007/annals.2015.182.1.7
+
+We prove that there exist infinite families of regular bipartite Ramanujan graphs of every degree bigger than 2. We do this by proving a variant of a conjecture of Bilu and Linial about the existence of good 2-lifts of every graph. 
+We also establish the existence of infinite families of `irregular Ramanujan' graphs, whose eigenvalues are bounded by the spectral radius of their universal cover. Such families were conjectured to exist by Linial and others. In particular, we prove the existence of infinite families of (c,d)-biregular bipartite graphs with all non-trivial eigenvalues bounded by sqrt{c-1}+sqrt{d-1}, for all c, d \geq 3. 
+Our proof exploits a new technique for demonstrating the existence of useful combinatorial objects that we call the method of interlacing polynomials'.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

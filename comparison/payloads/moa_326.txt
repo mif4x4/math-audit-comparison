@@ -1,0 +1,19 @@
+# Object moa:326
+
+unit_type: claim
+cluster_id: manuscript:A-finite-entropy-separation-of-microstates-and-nonmicrostates-free-entropy-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There is a strict gap between Voiculescu's two free entropy notions under the finiteness hypothesis.
+
+## Target (publication)
+target_id: 10.4171/dm/969
+
+Through the study of large deviations theory for matrix Brownian motion, Biane, Capitaine, and Guionnet proved the inequality \chi(X)\leq\chi^{*}(X) that relates two analogs of entropy in free probability defined by Voiculescu. We give a new proof of \chi\leq\chi^{*} that is elementary in the sense that it does not rely on stochastic differential equations and large deviations theory. Moreover, we generalize the result to conditional microstates and non-microstates free entropy.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

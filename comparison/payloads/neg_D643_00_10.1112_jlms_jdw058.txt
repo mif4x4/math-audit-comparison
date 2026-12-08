@@ -1,0 +1,18 @@
+# Negative object neg:D643_00:10.1112/jlms/jdw058:8052
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.8052
+
+## Claim text (candidate pool)
+
+Under a hypothesis that is stronger than the Riemann Hypothesis for elliptic curve L-functions, we show that both average analytic and algebraic ranks of elliptic curves in families of quadratic twists are exactly 1 2 . As a corollary we obtain that, under this last hypothesis, the Birch and Swinnerton-Dyer Conjecture holds for almost all curves, and that asymptotically one-half have algebraic ran
+
+## Target
+
+target_id: 10.1112/jlms/jdw058
+
+Under a hypothesis that is stronger than the Riemann Hypothesis for elliptic curve L-functions, we show that both average analytic and algebraic ranks of elliptic curves in families of quadratic twists are exactly 1 2 . As a corollary we obtain that, under this last hypothesis, the Birch and Swinnerton-Dyer Conjecture holds for almost all curves, and that asymptotically one-half have algebraic rank 0, and the remaining half 1. We also prove an analogous result in the family of all elliptic curves. The proof uses results of Katz–Sarnak and Young on the 1-level density of zeros of elliptic curve L-functions. In essence, we show that, under a hypothesis analogous to Montgomery's Conjecture, a density result with limited support on low-lying zeros of L-functions is sufficient to determine the average rank.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

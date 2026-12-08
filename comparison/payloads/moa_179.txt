@@ -1,0 +1,19 @@
+# Object moa:179
+
+unit_type: claim
+cluster_id: manuscript:A-Counterexample-to-Rysers-Covering-Conjecture-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For sufficiently large primes \(s\equiv 2\pmod{3}\) and odd integers \(n\), there exists an intersecting \((sn+1)\)-partite \((sn+1)\)-uniform hypergraph with covering number \(sn+1\).
+
+## Target (publication)
+target_id: 10.1016/j.jcta.2020.105366
+
+A well-known conjecture, often attributed to Ryser, states that the cover number of an r-partite r-uniform hypergraph is at most r−1 times larger than its matching number. Despite considerable effort, particularly in the intersecting case, this conjecture remains wide open, motivating the pursuit of variants of the original conjecture. Recently, Bustamante and Stein and, independently, Király and Tóthmérész considered the problem under the assumption that the hypergraph is t-intersecting, conjecturing that the cover number τ(H) of such a hypergraph H is at most r−t. In these papers, it was proven that the conjecture is true for r≤4t−1, but also that it need not be sharp; when r=5 and t=2, one has τ(H)≤2. We extend these results in two directions. First, for all t≥2 and r≤3t−1, we prove a tight upper bound on the cover number of these hypergraphs, showing that they in fact satisfy τ(H)≤⌊( [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

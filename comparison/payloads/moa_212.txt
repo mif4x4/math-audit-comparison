@@ -1,0 +1,19 @@
+# Object moa:212
+
+unit_type: claim
+cluster_id: manuscript:GOE-bulk-universality-for-fixed-degree-random-regular-graphs-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every fixed degree \(d\ge3\) and fixed energy in the interior of the Kesten-McKay spectrum, the bulk eigenvalue statistics of random regular graphs converge to those of the Gaussian Orthogonal Ensemble (GOE).
+
+## Target (publication)
+target_id: 10.1214/18-aop1294
+
+Let $d\geq3$ be fixed and $G$ be a large random $d$-regular graph on $n$ vertices. We show that if $n$ is large enough then the entry distribution of every almost eigenvector of $G$ (with entry sum 0 and normalized to have length $\sqrt{n}$) is close to some Gaussian distribution $N(0,\sigma)$ in the weak topology where $0\leq\sigma\leq1$. Our theorem holds even in the stronger sense when many entries are looked at simultaneously in small random neighborhoods of the graph. Furthermore, we also get the Gaussianity of the joint distribution of several almost eigenvectors if the corresponding eigenvalues are close. Our proof uses graph limits and information theory. Our results have consequences for factor of i.i.d. processes on the infinite regular tree. In particular, we obtain that if an invariant eigenvector process on the infinite $d$-regular tree is in the weak closure of factor of i. [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

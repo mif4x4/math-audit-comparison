@@ -1,0 +1,16 @@
+# Negative object neg:D724_02:Configuration.ProjectivePlane.lineCount_eq_pointCount:4174
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4174
+
+## Claim text (candidate pool)
+
+Configuration.ProjectivePlane.lineCount_eq_pointCount | theorem | theorem lineCount_eq_pointCount [Finite P] [Finite L] (p : P) (l : L) : lineCount L p = pointCount P l
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

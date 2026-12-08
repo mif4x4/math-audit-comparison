@@ -1,0 +1,16 @@
+# Negative object neg:D404_00:10.4007/annals.2017.185.3.10:6504
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6504
+
+## Claim text (candidate pool)
+
+An old question in Ramsey theory asks whether any finite coloring of the natural numbers admits a monochromatic pair $\{x+y,xy\}$. We answer this question affirmatively in a strong sense by exhibiting a large new class of nonlinear patterns that can be found in a single cell of any finite partition of $\mathbb{N}$. Our proof involves a correspondence principle that transfers the problem into the l
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

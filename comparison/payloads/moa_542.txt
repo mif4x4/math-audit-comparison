@@ -1,0 +1,19 @@
+# Object moa:542
+
+unit_type: claim
+cluster_id: manuscript:Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The Thorp shuffle on 2d cards mixes in Θ(d) complete shuffles
+
+## Target (publication)
+target_id: 10.1137/050636231
+
+The Thorp shuffle is defined as follows. Cut a deck of cards into two equal piles. Drop the first card from the left pile or the right pile according to the outcome of a fair coin flip, then drop from the other pile. Continue this way until both piles are empty. We show that the mixing time for the Thorp shuffle with $2^d$ cards is polynomial in d.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

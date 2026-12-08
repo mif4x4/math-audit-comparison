@@ -1,0 +1,19 @@
+# Object moa:266
+
+unit_type: claim
+cluster_id: manuscript:A-counterexample-to-the-Monge-ansatz-for-the-three-marginal-Coulomb-cost-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any integer dimension d ≥ 2 and any real exponent s > 0, there exists a smooth, compactly supported probability density ρ on ℝᵈ such that no Borel map pair (T₂,T₃) preserving the marginal μ attains the minimum of the energy Eₛ(μ).
+
+## Target (publication)
+target_id: 10.1215/00127094-2018-0018
+
+We prove lower bounds for energy in the Gaussian core model, in which point particles interact via a Gaussian potential. Under the potential function t↦e−αt2 with 0<α<4π/e, we show that no point configuration in Rn of density ρ can have energy less than (ρ+o(1))(π/α)n/2 as n→∞ with α and ρ fixed. This lower bound asymptotically matches the upper bound of ρ(π/α)n/2 obtained as the expectation in the Siegel mean value theorem, and it is attained by random lattices. The proof is based on the linear programming bound, and it uses an interpolation construction analogous to those used for the Beurling–Selberg extremal problem in analytic number theory. In the other direction, we prove that the upper bound of ρ(π/α)n/2 is no longer asymptotically sharp when α>πe. As a consequence of our results, we obtain bounds in Rn for the minimal energy under inverse power laws t↦1/tn+s with s>0, and these [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

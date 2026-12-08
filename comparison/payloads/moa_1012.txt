@@ -1,0 +1,19 @@
+# Object moa:1012
+
+unit_type: claim
+cluster_id: manuscript:A-power-improvement-in-the-Heilbronn-triangle-lower-bound-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Komlos Pintz Szemeredi improved the previous logarithmic lower bound to Delta(n) >> (log n)/n^2
+
+## Target (publication)
+target_id: 10.1112/s0010437x22007679
+
+We show that if $\mathcal {A}\subset \{1,\ldots,N\}$ has no solutions to $a-b=n^2$ with $a,b\in \mathcal {A}$ and $n\geq 1$ , then \[ \lvert \mathcal{A}\rvert \ll \frac{N}{(\log N)^{c\log\log \log N}} \] for some absolute constant $c>0$ . This improves upon a result of Pintz, Steiger, and Szemerédi.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

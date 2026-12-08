@@ -1,0 +1,19 @@
+# Object moa:999
+
+unit_type: claim
+cluster_id: manuscript:Spontaneous-magnetization-in-the-quantum-Heisenberg-ferromagnet-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The result resolves the low-temperature ordering problem in the spontaneous-magnetization formulation.
+
+## Target (publication)
+target_id: 10.1103/physrev.85.808
+
+The spontaneous magnetization of a two-dimensional Ising model is calculated exactly. The result also gives the long-range order in the lattice.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

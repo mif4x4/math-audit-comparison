@@ -1,0 +1,19 @@
+# Object moa:584
+
+unit_type: claim
+cluster_id: manuscript:Talagrands-discrete-convexity-conjecture-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves Talagrand's discrete-convexity conjecture.
+
+## Target (publication)
+target_id: 10.4007/annals.2021.194.2.2
+
+Proving a conjecture of Talagrand, a fractional version of the ``expectation-threshold" conjecture of Kalai and the second author, we show that $p_c (\mathcal{F}) = O(q_f(\mathcal{F})\mathrm{log}\ \ell(\mathcal{F}))$ for any increasing family $\mathcal{F}$ on a finite set $X$, where $p_c(\mathcal{F})$ and $q_f(\mathcal{F})$ are the threshold and ``fractional expectation-threshold" of $\mathcal{F}$, and $\ell(\mathcal{F})$ is the maximum size of a minimal member of $\mathcal{F}$. This easily implies several heretofore difficult results and conjectures in probabilistic combinatorics, including thresholds for perfect hypergraph matchings (Johansson--Kahn--Vu), bounded degree spanning trees (Montgomery), and bounded degree graphs (new). We also resolve (and vastly extend) the ``axial" version of the random multi-dimensional assignment problem (earlier considered by Martin--Mézard--Rivoire an [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

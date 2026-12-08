@@ -1,0 +1,19 @@
+# Object moa:341
+
+unit_type: claim
+cluster_id: manuscript:Entropy-equality-and-local-symmetry-in-negative-curvature-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For compact strictly negatively curved Riemannian manifolds, equality of topological and metric entropies of the geodesic flow implies that the manifold is locally symmetric.
+
+## Target (publication)
+target_id: 10.1017/s0143385700001656
+
+We study asymptotic growth of closed geodesies for various Riemannian metrics on a compact manifold which carries a metric of negative sectional curvature. Our approach makes use of both variational and dynamical description of geodesies and can be described as an asymptotic version of length-area method. We also obtain various inequalities between topological and measure-theoretic entropies of the geodesic flows for different metrics on the same manifold. Our method works especially well for any metric conformally equivalent to a metric of constant negative curvature. For a surface with negative Euler characteristics every Riemannian metric has this property due to a classical regularization theorem. This allows us to prove that every metric of non-constant curvature has strictly more close geodesies of length at most T for sufficiently large T then any metric of constant curvature of t [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

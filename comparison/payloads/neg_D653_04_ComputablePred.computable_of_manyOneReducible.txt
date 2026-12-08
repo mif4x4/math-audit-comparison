@@ -1,0 +1,16 @@
+# Negative object neg:D653_04:ComputablePred.computable_of_manyOneReducible:5776
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5776
+
+## Claim text (candidate pool)
+
+ComputablePred.computable_of_manyOneReducible | theorem | theorem computable_of_manyOneReducible {p : α → Prop} {q : β → Prop} (h₁ : p ≤₀ q) (h₂ : ComputablePred q) : ComputablePred p
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

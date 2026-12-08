@@ -1,0 +1,19 @@
+# Object moa:744
+
+unit_type: claim
+cluster_id: manuscript:Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Nonhomeomorphic closed aspherical four-manifolds exist with the same homotopy type.
+
+## Target (publication)
+target_id: 10.4007/annals.2026.204.2.6
+
+We prove that there exist closed, aspherical, smooth $4$-manifolds that are homeomorphic but not diffeomorphic. These provide counterexamples to a smooth analog of the Borel conjecture in dimension four.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

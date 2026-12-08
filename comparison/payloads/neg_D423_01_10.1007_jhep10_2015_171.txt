@@ -1,0 +1,16 @@
+# Negative object neg:D423_01:10.1007/jhep10(2015)171:4608
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4608
+
+## Claim text (candidate pool)
+
+We study the implications of scale invariance in four-dimensional quantum field theories. Imposing unitarity, we find that infinitely many matrix elements vanish in a suitable kinematical configuration. This vanishing is a nontrivial necessary condition for conformality. We provide an argument why this is expected to be a sufficient condition as well, thereby linking scale and conformal invariance
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,19 @@
+# Object moa:126
+
+unit_type: claim
+cluster_id: manuscript:A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The spherical fermionic Laughlin spectral-gap conjecture is proved for the full \(V_1\) interaction.
+
+## Target (publication)
+target_id: 10.1103/physrevb.87.245119
+
+We introduce one-dimensional lattice models with exact matrix-product ground states describing the fractional quantum Hall (FQH) states in Laughlin series (given by filling factors $\ensuremath{\nu}=1/q$) on torus geometry. Surprisingly, the exactly solvable Hamiltonian has the same mathematical structure as that of the pseudopotential for the Laughlin wave function, and naturally derives the general properties of the Laughlin wave function such as the ${Z}_{2}$ properties of the FQH states and the fermion-boson relation. The obtained exact ground states have high overlaps with the Laughlin states and well describe their properties. Using the matrix product method, density functions and correlation functions are calculated analytically. Especially, obtained entanglement spectra reflect gapless edge states as was discussed by Li and Haldane.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

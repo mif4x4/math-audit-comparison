@@ -1,0 +1,16 @@
+# Negative object neg:D070_01:10.1214/15-aop1052:4993
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4993
+
+## Claim text (candidate pool)
+
+We prove that the standard Russo–Seymour–Welsh theory is valid for Voronoi percolation. This implies that at criticality the crossing probabilities for rectangles are bounded by constants depending only on their aspect ratio. This result has many consequences, such as the polynomial decay of the one-arm event at criticality.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

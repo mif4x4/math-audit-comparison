@@ -1,0 +1,16 @@
+# Negative object neg:D180_04:LineDifferentiableWithinAt.lineDifferentiableAt:4270
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.427
+
+## Claim text (candidate pool)
+
+LineDifferentiableWithinAt.lineDifferentiableAt | theorem | theorem LineDifferentiableWithinAt.lineDifferentiableAt (h : LineDifferentiableWithinAt 𝕜 f s x v) (hs : s ∈ 𝓝 x) : LineDifferentiableAt 𝕜 f x v
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

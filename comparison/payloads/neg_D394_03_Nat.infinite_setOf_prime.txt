@@ -1,0 +1,16 @@
+# Negative object neg:D394_03:Nat.infinite_setOf_prime:7506
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7506
+
+## Claim text (candidate pool)
+
+Nat.infinite_setOf_prime | theorem | theorem infinite_setOf_prime : { p | Prime p }.Infinite
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

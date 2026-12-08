@@ -1,0 +1,19 @@
+# Object moa:939
+
+unit_type: claim
+cluster_id: manuscript:Random-Walks-on-Critical-FK-Ising-Maps-and-Liouville-Brownian-Motion-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Under the assumed Gromov–Hausdorff–Prokhorov convergence of rescaled FK–Ising maps to a unit-area sqrt3-LQG sphere, r independent stationary simple random walks accelerated by any deterministic a_n→0 (in particular n) converge jointly with their decorated spaces to r independent Liouville Brownian motions.
+
+## Target (publication)
+target_id: 10.1214/15-aop1042
+
+We construct a stochastic process, called the Liouville Brownian motion, which is the Brownian motion associated to the metric $e^{\gamma X(z)}\,dz^{2}$, $\gamma<\gamma_{c}=2$ and $X$ is a Gaussian Free Field. Such a process is conjectured to be related to the scaling limit of random walks on large planar maps eventually weighted by a model of statistical physics which are embedded in the Euclidean plane or in the sphere in a conformal manner. The construction amounts to changing the speed of a standard two-dimensional Brownian motion $B_{t}$ depending on the local behavior of the Liouville measure “$M_{\gamma}(dz)=e^{\gamma X(z)}\,dz$”. We prove that the associated Markov process is a Feller diffusion for all $\gamma<\gamma_{c}=2$ and that for all $\gamma<\gamma_{c}$, the Liouville measure $M_{\gamma}$ is invariant under $P_{\mathbf{t}}$. This Liouville Brownian motion enables us to int [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

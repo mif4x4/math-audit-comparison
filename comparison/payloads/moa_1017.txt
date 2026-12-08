@@ -1,0 +1,19 @@
+# Object moa:1017
+
+unit_type: claim
+cluster_id: manuscript:A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a word-hyperbolic group with a finite classifying space that admits no geometric action on any proper complete CAT(0) space.
+
+## Target (publication)
+target_id: 10.1515/crelle.2009.090
+
+It is proved that every elementary amenable group of type FP ∞ admits a cocompact classifying space for proper actions.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

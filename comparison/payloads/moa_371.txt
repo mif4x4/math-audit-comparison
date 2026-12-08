@@ -1,0 +1,19 @@
+# Object moa:371
+
+unit_type: claim
+cluster_id: manuscript:A-doubling-Hilbert-subset-with-no-finite-dimensional-bi-Lipschitz-embedding-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There is a fixed subset S of real l2, with its induced Hilbert distance, whose doubling constant is at most 76800 and which admits no bi-Lipschitz embedding into R^k for any positive integer k at any finite distortion.
+
+## Target (publication)
+target_id: 10.5802/aif.3672
+
+The main result of the paper: Given any ε > 0 , every locally finite subset of ℓ 2 admits a ( 1 + ε ) -bilipschitz embedding into an arbitrary infinite-dimensional Banach space. The result is based on two results which are of independent interest: (1) A direct sum of two finite-dimensional Euclidean spaces contains a sub-sum of a controlled dimension which is ε -close to a direct sum with respect to a 1 -unconditional basis in a two-dimensional space. (2) For any finite-dimensional Banach space Y and its direct sum X with itself with respect to a 1 -unconditional basis in a two-dimensional space, there exists a ( 1 + ε ) -bilipschitz embedding of Y into X which on a small ball coincides with the identity map onto the first summand and on the complement of a large ball coincides with the identity map onto the second summand.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

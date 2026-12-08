@@ -1,0 +1,19 @@
+# Object moa:774
+
+unit_type: claim
+cluster_id: manuscript:Sharp-one-dimensional-Lieb-Thirring-inequalities-for-matrix-potentials-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The sharp one‑dimensional Lieb–Thirring inequality holds for matrix potentials of every finite size and every exponent \(1/2<\gamma<3/2)\).
+
+## Target (publication)
+target_id: 10.1353/ajm.2025.a954649
+
+abstract: The finite-rank Lieb-Thirring inequality provides an estimate on a Riesz sum of the $N$ lowest eigenvalues of a Schr\"odinger operator $-\Delta-V(x)$ in terms of an $L^p(\mathbb{R}^d)$ norm of the potential $V$. We prove here the existence of an optimizing potential for each $N$, discuss its qualitative properties and the Euler--Lagrange equation (which is a system of coupled nonlinear Schr\"odinger equations) and study in detail the behavior of optimizing sequences. In particular, under the condition $\gamma>\max\{0,2-d/2\}$ on the Riesz exponent in the inequality, we prove the compactness of all the optimizing sequences up to translations. We also show that the optimal Lieb-Thirring constant cannot be stationary in $N$, which sheds a new light on a conjecture of Lieb-Thirring. In dimension $d=1$ at $\gamma=3/2$, we show that the optimizers with $N$ negative eigenvalues are ex [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

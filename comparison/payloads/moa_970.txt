@@ -1,0 +1,19 @@
+# Object moa:970
+
+unit_type: claim
+cluster_id: manuscript:Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+\(p_c < p_u\) for nonamenable quasi‑transitive graphs.
+
+## Target (publication)
+target_id: 10.1214/ecp.v1-978
+
+A comprehensive study of percolation in a more general context than the usual $Z^d$ setting is proposed, with particular focus on Cayley graphs, almost transitive graphs, and planar graphs. Results concerning uniqueness of infinite clusters and inequalities for the critical value $p_c$ are given, and a simple planar example exhibiting uniqueness and non-uniqueness for different $p>p_c$ is analyzed. Numerous varied conjectures and problems are proposed, with the hope of setting goals for future research in percolation theory.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

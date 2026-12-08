@@ -1,0 +1,19 @@
+# Object moa:576
+
+unit_type: claim
+cluster_id: manuscript:Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a polynomial-time algorithm that synthesizes a unitary approximation for any n-qubit unitary with a Boolean oracle.
+
+## Target (publication)
+target_id: 10.1137/1.9781611977912.89
+
+We present a polynomial-time quantum algorithm making a single query (in superposition) to a classical oracle, such that for every state |ψ〉 there exists a choice of oracle that makes the algorithm construct an exponentially close approximation of |ψ〉. Previous algorithms for this problem either used a linear number of queries and polynomial time, or a constant number of queries and polynomially many ancillae but no nontrivial bound on the runtime. As corollaries we do the following: • We simplify the proof that statePSPACE ⊆ stateQIP (a quantum state analogue of PSPACE ⊆ IP ) and show that a constant number of rounds of interaction suffices. • We show that QAC f 0 lower bounds for constructing explicit states would imply breakthrough circuit lower bounds for computing explicit boolean functions. • We prove that every n -qubit state can be constructed to within 0.01 error by an O (2 n / [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

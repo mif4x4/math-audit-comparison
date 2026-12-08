@@ -1,0 +1,16 @@
+# Negative object neg:D127_02:Linarith.SimplexAlgorithm.UsableInSimplexAlgorithm:5483
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5483
+
+## Claim text (candidate pool)
+
+Linarith.SimplexAlgorithm.UsableInSimplexAlgorithm | class | class UsableInSimplexAlgorithm (α : Nat → Nat → Type) where getElem {n m : Nat} (mat : α n m) (i j : Nat) : Rat setElem {n m : Nat} (mat : α n m) (i j : Nat) (v : Rat) : α n m getValues {n m : Nat} (mat : α n m) : List (Nat × Nat × Rat) ofValues {n m : Nat} (values : List (Nat × Nat × Rat)) : α n m swapRows {n m : Nat} (mat : α n m) (i j
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

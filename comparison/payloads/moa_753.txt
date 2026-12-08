@@ -1,0 +1,19 @@
+# Object moa:753
+
+unit_type: claim
+cluster_id: manuscript:Primitive-roots-for-every-admissible-integer-base-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For cyclotomic F containing μ_12 and any finite-order Hecke character η of F, L_F(s,η) has no zeros in Re s>1−10^{-6}, except the permitted pole at s=1 for the principal character.
+
+## Target (publication)
+target_id: 10.1093/imrn/rns257
+
+Let K be a number field containing the n-th roots of unity for some n≥3. We prove a uniform subconvexity result for a family of double Dirichlet series built out of central values of Hecke L-functions of n-th-order characters of K. The main new ingredient, possibly of independent interest, is a large sieve for n-th-order characters. As further applications of this tool, we derive several results concerning L(s,χ) with χ and n-th-order Hecke character: an estimate of the second moment on the critical line, a nonvanishing result at the central point, and a zero-density theorem.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:290
+
+unit_type: claim
+cluster_id: manuscript:An-exact-Hausdorff-gauge-for-SLE-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists an exact Hausdorff gauge for SLE traces that yields positive finite Hausdorff measure almost surely.
+
+## Target (mathlib)
+target_id: MeasureTheory.Measure.le_hausdorffMeasure
+
+MeasureTheory.Measure.le_hausdorffMeasure | theorem | theorem le_hausdorffMeasure (d : ℝ) (μ : Measure X) (ε : ℝ≥0∞) (h₀ : 0 < ε) (h : ∀ s : Set X, diam s ≤ ε → μ s ≤ diam s ^ d) : μ ≤ μH[d]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

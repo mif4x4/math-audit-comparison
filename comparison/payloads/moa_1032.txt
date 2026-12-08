@@ -1,0 +1,19 @@
+# Object moa:1032
+
+unit_type: claim
+cluster_id: manuscript:A-negatively-pinched-Kahler-threefold-without-bounded-holomorphic-coordinates-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a contractible domain M⊂C^3 with a smooth complete Kähler metric whose real sectional curvatures lie between two finite negative constants.
+
+## Target (publication)
+target_id: 10.1090/jams/933
+
+We prove that a complete Kähler manifold with holomorphic curvature bounded between two negative constants admits a unique complete Kähler-Einstein metric. We also show this metric and the Kobayashi-Royden metric are both uniformly equivalent to the background Kähler metric. Furthermore, all three metrics are shown to be uniformly equivalent to the Berg- man metric, if the complete Kähler manifold is simply-connected, with the sectional curvature bounded between two negative constants. In particular, we confirm two conjectures of R. E. Greene and H. Wu posted in 1979.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

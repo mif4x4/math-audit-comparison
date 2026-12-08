@@ -1,0 +1,16 @@
+# Negative object neg:D449_02:IsPrincipalIdealRing.of_prime:7907
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7908
+
+## Claim text (candidate pool)
+
+IsPrincipalIdealRing.of_prime | theorem | theorem IsPrincipalIdealRing.of_prime (H : ∀ P : Ideal R, P.IsPrime → P.IsPrincipal) : IsPrincipalIdealRing R
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

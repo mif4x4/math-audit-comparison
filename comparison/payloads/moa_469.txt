@@ -1,0 +1,19 @@
+# Object moa:469
+
+unit_type: claim
+cluster_id: manuscript:Generalized-outer-electron-radii-of-neutral-Coulomb-atoms-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves the radius part of the generalized ionization conjecture for neutral nonrelativistic Coulomb atoms with two spin states.
+
+## Target (publication)
+target_id: 10.4007/annals.2003.158.509
+
+We prove the ionization conjecture within the Hartree-Fock theory of atoms. More precisely, we prove that, if the nuclear charge is allowed to tend to infinity, the maximal negative ionization charge and the ionization energy of atoms nevertheless remain bounded. Moreover, we show that in Hartree-Fock theory the radius of an atom (properly defined) is bounded independently of its nuclear charge.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

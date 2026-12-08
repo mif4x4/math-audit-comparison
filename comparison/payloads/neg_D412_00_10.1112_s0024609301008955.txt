@@ -1,0 +1,16 @@
+# Negative object neg:D412_00:10.1112/s0024609301008955:6109
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6109
+
+## Claim text (candidate pool)
+
+This paper provides examples of closed manifolds having a Morse number different from the stable Morse number. 2000 Mathematics Subject Classification 57Q10, 20F05.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

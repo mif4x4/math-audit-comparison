@@ -1,0 +1,16 @@
+# Negative object neg:D121_00:HasDerivedCategory:5138
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5138
+
+## Claim text (candidate pool)
+
+HasDerivedCategory | abbrev | abbrev HasDerivedCategory := MorphismProperty.HasLocalization.{w} (HomologicalComplex.quasiIso C (ComplexShape.up ℤ))
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

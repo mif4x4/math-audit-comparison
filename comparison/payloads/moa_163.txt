@@ -1,0 +1,19 @@
+# Object moa:163
+
+unit_type: claim
+cluster_id: manuscript:Tracial-projection-methods-and-uniform-property-Gamma-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper establishes a construction of uniform property Γ for nuclear C*-algebras.
+
+## Target (publication)
+target_id: 10.1093/imrn/rnaa282
+
+Abstract We further examine the concept of uniform property $\Gamma $ for $C^*$-algebras introduced in our joint work with Winter. In addition to obtaining characterisations in the spirit of Dixmier’s work on central sequences in II$_1$ factors, we establish the equivalence of uniform property $\Gamma $, a suitable uniform version of McDuff’s property for $C^*$-algebras, and the existence of complemented partitions of unity for separable nuclear $C^*$-algebras with no finite dimensional representations and a compact (non-empty) tracial state space. As a consequence, for $C^*$-algebras as in the Toms–Winter conjecture, the combination of strict comparison and uniform property $\Gamma $ is equivalent to Jiang–Su stability. We also show how these ideas can be combined with those of Matui–Sato to streamline Winter’s classification by embeddings technique.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

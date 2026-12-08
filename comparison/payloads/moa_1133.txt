@@ -1,0 +1,19 @@
+# Object moa:1133
+
+unit_type: claim
+cluster_id: manuscript:Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For arbitrary nonnegative integer margins of equal total, there are unbiased-bit algorithms for sampling contingency tables uniformly or almost uniformly.
+
+## Target (publication)
+target_id: 10.1002/rsa.20155
+
+We study the problem of counting and randomly sampling binary contingency tables. For given row and column sums, we are interested in approximately counting (or sampling) 0/1 n × m matrices with the specified row/column sums. We present a simulated annealing algorithm with running time O (( n m ) 2 D 3 d max log 5 ( n + m )) for any row/column sums, where D is the number of nonzero entries and d max is the maximum row/column sum. In the worst case, the running time of the algorithm is O ( n 11 log 5 n ) for an n × n matrix. This is the first algorithm to directly solve binary contingency tables for all row/column sums. Previous work reduced the problem to the permanent, or restricted attention to row/column sums that are close to regular. The interesting aspect of our simulated annealing algorithm is that it starts at a nontrivial instance, whose solution relies on the existence of short [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

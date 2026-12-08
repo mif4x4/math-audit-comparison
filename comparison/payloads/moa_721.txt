@@ -1,0 +1,20 @@
+# Object moa:721
+
+unit_type: claim
+cluster_id: manuscript:Termination-for-projective-log-canonical-fourfolds-with-rational-boundary-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is the projective four-dimensional case of the Termination of Flips Conjecture for ordinary log canonical pairs with rational boundary over an algebraically closed characteristic-zero field. It proves that every permitted program, without Q-factoriality or pseudo-effectivity assumptions, has finitely many birational steps and ends at a nef adjoint or a Mori fibre space. It also asserts existence of the required contraction and positive model for every negative extremal ray at each stage.
+That's 3 sentences.
+
+## Target (publication)
+target_id: 10.1007/s00209-025-03766-y
+
+Abstract Let (X, B) be a pseudo-effective log canonical 4-fold over an algebraically closed field of characteristic zero. We prove that any sequence of $$(K_X+B)$$ ( K X + B ) -flips terminates. In particular, any minimal model program for (X, B) terminates.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

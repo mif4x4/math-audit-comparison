@@ -1,0 +1,16 @@
+# Negative object neg:D057_00:SimpleGraph.chromaticNumber_le_of_forall_imp:7594
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7595
+
+## Claim text (candidate pool)
+
+SimpleGraph.chromaticNumber_le_of_forall_imp | theorem | theorem chromaticNumber_le_of_forall_imp {V' : Type*} {G' : SimpleGraph V'} (h : ∀ n, G'.Colorable n → G.Colorable n) : G.chromaticNumber ≤ G'.chromaticNumber
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

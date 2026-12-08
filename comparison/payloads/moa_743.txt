@@ -1,0 +1,19 @@
+# Object moa:743
+
+unit_type: claim
+cluster_id: manuscript:Mean-payoff-parity-games-in-quasipolynomial-time-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is a uniform deterministic algorithm that computes exactly the vertices from which Max can force both an even least infinitely recurring priority and nonnegative liminf mean payoff against every Min strategy.
+
+## Target (publication)
+target_id: 10.48550/arxiv.2603.07555
+
+We propose a new deterministic symmetric recursive algorithm for solving mean-payoff games.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

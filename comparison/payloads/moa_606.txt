@@ -1,0 +1,19 @@
+# Object moa:606
+
+unit_type: claim
+cluster_id: manuscript:Radius-of-comparison-equals-half-the-mean-dimension-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For a minimal homeomorphism \(h\) of an infinite compact metrizable space \(X\), the radius of comparison of the crossed product \(C(X)\rtimes_h\Z\) equals half the mean dimension, \(\rc(C(X)\rtimes_h\Z)=\frac12\mdim(X,h)\).
+
+## Target (publication)
+target_id: 10.3934/dcds.2017058
+
+Let $G$ be a countable infinite amenable group and $P$ be a polyhedron. We give a construction of minimal subshifts of $P^G$ with arbitrary mean topological dimension less than $\dim P$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

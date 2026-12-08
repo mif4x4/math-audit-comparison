@@ -1,0 +1,19 @@
+# Object moa:279
+
+unit_type: claim
+cluster_id: manuscript:Generalized-Cartan-Hadamard-isoperimetry-and-Euclidean-equality-rigidity-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Any relatively compact domain in a complete simply connected Riemannian manifold with nonpositive sectional curvature has boundary area at least that of an equal-volume ball in the model space of constant curvature κ ≤ 0.
+
+## Target (publication)
+target_id: 10.4171/rmi/1082
+
+The generalized Cartan–Hadamard conjecture says that if \Omega is a domain with fixed volume in a complete, simply connected Riemannian n -manifold M with sectional curvature K \le \kappa \le 0 , then \partial\Omega has the least possible boundary volume when \Omega is a round n -ball with constant curvature K=\kappa . The case n=2 and \kappa=0 is an old result of Weil. We give a unified proof of this conjecture in dimensions n=2 and n=4 when \kappa=0 , and a special case of the conjecture for \kappa < 0 and a version for \kappa > 0 . Our argument uses a new interpretation, based on optical transport, optimal transport, and linear programming, of Croke's proof for n=4 and \kappa=0 . The generalization to n=4 and \kappa \ne 0 is a new result. As Croke implicitly did, we relax the curvature condition K \le \kappa to a weaker candle condition Candle} (\kappa) or LCD} (\kappa) . We also find [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

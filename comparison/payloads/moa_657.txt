@@ -1,0 +1,19 @@
+# Object moa:657
+
+unit_type: claim
+cluster_id: manuscript:Open-Homomorphisms-of-Global-Solvably-Closed-Galois-Groups-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For number fields F_i and possibly infinite solvably closed Galois extensions E_i/F_i, every continuous open homomorphism Gal(E_1/F_1)->Gal(E_2/F_2) is induced by a unique field embedding E_2 hookrightarrow E_1.
+
+## Target (publication)
+target_id: 10.2996/kmj49104
+
+In the present paper, we study continuous open homomorphisms between the Galois groups of solvably closed Galois field extensions of number fields. In particular, we discuss Uchida’s conjecture that asserts that an arbitrary continuous open homomorphism between the Galois groups of solvably closed Galois field extensions of number fields arises from a homomorphism between the given Galois field extensions. In the present paper, we prove that this conjecture is equivalent to the assertion that if the Galois group of a Galois field extension of a number field is isomorphic to an open subgroup of the maximal prosolvable quotient of the absolute Galois group of the field of rational numbers, then, for all prime numbers l and all but finitely many prime numbers p, the given Galois extension field contains l roots of the polynomial tl-p. Moreover, we prove that this conjecture is also equivale [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

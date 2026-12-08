@@ -1,0 +1,19 @@
+# Object moa:579
+
+unit_type: claim
+cluster_id: manuscript:Uniform-quasipolynomial-time-trace-reconstruction-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a uniform quasipolynomial-time algorithm for trace reconstruction.
+
+## Target (publication)
+target_id: 10.1214/18-aap1394
+
+In the (deletion-channel) trace reconstruction problem, there is an unknown $n$-bit source string $x$. An algorithm is given access to independent traces of $x$, where a trace is formed by deleting each bit of $x$ independently with probability $\delta$. The goal of the algorithm is to recover $x$ exactly (with high probability), while minimizing samples (number of traces) and running time. Previously, the best known algorithm for the trace reconstruction problem was due to Holenstein et al. [in Proceedings of the Nineteenth Annual ACM-SIAM Symposium on Discrete Algorithms 389–398 (2008) ACM]; it uses $\exp(\widetilde{O}(n^{1/2}))$ samples and running time for any fixed $0<\delta<1$. It is also what we call a “mean-based algorithm,” meaning that it only uses the empirical means of the individual bits of the traces. Holenstein et al. also gave a lower bound, showing that any mean-based al [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

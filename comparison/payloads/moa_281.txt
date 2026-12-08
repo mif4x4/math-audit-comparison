@@ -1,0 +1,19 @@
+# Object moa:281
+
+unit_type: claim
+cluster_id: manuscript:Average-Sensitivity-of-Polynomial-Threshold-Functions-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any real multilinear polynomial \(p\) of degree at most \(d\), the sign function \(f(x)=\sgn(p(x))\) has average sensitivity \(I(f)\le 8d\sqrt n\).
+
+## Target (publication)
+target_id: 10.1137/1.9781611975031.45
+
+In 1991, Craig Gotsman and Nathan Linial conjectured that for all n and d , the average sensitivity of a degree- d polynomial threshold function on n variables is maximized by the degree- d symmetric polynomial which computes the parity function on the d layers of the hypercube with Hamming weight closest to n /2. We refute the conjecture for almost all d and for almost all n , and we confirm the conjecture in many of the remaining cases.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

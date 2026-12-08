@@ -1,0 +1,19 @@
+# Object moa:761
+
+unit_type: claim
+cluster_id: manuscript:The-Kirchberg-Rordam-character-criterion-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every nonzero unital separable complex C*-algebra without characters, its infinite minimal tensor power contains a unital copy of Z.
+
+## Target (publication)
+target_id: 10.1353/ajm.1999.0012
+
+We construct a unital separable C *-algebra Z as an analog of the hyperfinite type II 1 factor. Besides being nuclear, simple, projectionless, and infinite-dimensional, Z has a unique tracial state, and is KK-equivalent to [inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="01i" /], the algebra of complex numbers. It is shown that unital endomorphisms on Z are approximately inner, and that Z is isomorphic to the infinite tensor product of its replicas. It is also shown that A ≅ Z ⊗ A for certain interesting classes of unital simple nuclear C *-algebras A of real rank zero.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D679_00:homology'.condition:5147
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5147
+
+## Claim text (candidate pool)
+
+homology'.condition | theorem | @[simp] theorem homology'.condition : imageToKernel f g w ≫ homology'.π f g w = 0
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,18 @@
+# Negative object neg:D682_00:10.1515/ans-2022-0027:7376
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7376
+
+## Claim text (candidate pool)
+
+Abstract In the present article, we investigate the following Hénon-Lane-Emden elliptic system: − Δ u = ∣ x ∣ a v p , x ∈ R N , − Δ v = ∣ x ∣ b u q , x ∈ R N , \left\{\begin{array}{ll}-\Delta u={| x| }^{a}{v}^{p},& x\in {{\mathbb{R}}}^{N},\\ -\Delta v={| x| }^{b}{u}^{q},& x\in {{\mathbb{R}}}^{N},\end{array}\right. where N ≥ 2 N\ge 2 , p p , q > 0 q\gt 0 , a a , b ∈ R b\in {\mathbb{R}} . We partial
+
+## Target
+
+target_id: 10.1515/ans-2022-0027
+
+Abstract In the present article, we investigate the following Hénon-Lane-Emden elliptic system: − Δ u = ∣ x ∣ a v p , x ∈ R N , − Δ v = ∣ x ∣ b u q , x ∈ R N , \left\{\begin{array}{ll}-\Delta u={| x| }^{a}{v}^{p},& x\in {{\mathbb{R}}}^{N},\\ -\Delta v={| x| }^{b}{u}^{q},& x\in {{\mathbb{R}}}^{N},\end{array}\right. where N ≥ 2 N\ge 2 , p p , q > 0 q\gt 0 , a a , b ∈ R b\in {\mathbb{R}} . We partially prove the Hénon-Lane-Emden conjecture in the case of four and five dimensions. More specifically, we show that there is no nonnegative nontrivial classical solution for the Hénon-Lane-Emden elliptic system when a a ,
+
+---
+License: Apache-2.0. Quoted for review and criticism.

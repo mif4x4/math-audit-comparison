@@ -1,0 +1,19 @@
+# Object moa:1047
+
+unit_type: claim
+cluster_id: manuscript:Abundance-in-numerical-dimension-one-for-terminal-threefolds-in-positive-characteristic-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If X is a normal projective Q-factorial terminal threefold over an algebraically closed field of characteristic p>3 and K_X is nef with numerical dimension one, then some positive Cartier multiple of K_X has at least two independent global sections.
+
+## Target (publication)
+target_id: 10.1215/00127094-2018-0066
+
+We prove the nonvanishing theorem for 3-folds over an algebraically closed field k of characteristic p>5.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

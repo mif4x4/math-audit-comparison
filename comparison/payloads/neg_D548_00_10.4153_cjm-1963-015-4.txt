@@ -1,0 +1,16 @@
+# Negative object neg:D548_00:10.4153/cjm-1963-015-4:4127
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4127
+
+## Claim text (candidate pool)
+
+In the mathematical justification of the formal calculations of axiomatic quantum field theory and the theory of dispersion relations, a strategic role is played by a theorem on analytic functions of several complex variables which has been given the euphonious name of the edge of the wedge theorem. The statement of the theorem seems to be due originally to N. Bogoliubov (cf. 3, Mathematical Appen
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

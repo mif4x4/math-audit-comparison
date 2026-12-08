@@ -1,0 +1,19 @@
+# Object moa:1019
+
+unit_type: claim
+cluster_id: manuscript:A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a finite connected two-dimensional aspherical simplicial complex K satisfying a linear combinatorial disk-filling inequality but admitting no locally CAT(0) geodesic length metric inducing its topology.
+
+## Target (publication)
+target_id: 10.1016/j.aim.2026.111123
+
+Gromov's isoperimetric gap conjecture for Hadamard spaces states that cycles in dimensions greater than or equal to the asymptotic rank admit linear isoperimetric filling inequalities, as opposed to the inequalities of Euclidean type in lower dimensions. In the case of asymptotic rank 2, recent progress was made by Druţu–Lang–Papasoglu–Stadler who established a homotopical inequality for Lipschitz 2-spheres with exponents arbitrarily close to 1. We prove a homological inequality of the same type for general cycles in dimensions at least 2, assuming that the ambient space has finite linearly controlled asymptotic dimension. This holds in particular for all Hadamard 3-manifolds and finite-dimensional CAT ( 0 ) cube complexes.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

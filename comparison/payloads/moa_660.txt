@@ -1,0 +1,19 @@
+# Object moa:660
+
+unit_type: claim
+cluster_id: manuscript:Threshold-parallel-repetition-for-finite-dimensional-entangled-games-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every finite-dimensional entangled two-player one-round game with Boolean acceptance predicate and entangled value v<1, there exists a universal constant kappa0 such that for any delta>0 the probability of at least (v+delta)k wins in k repetitions is bounded above by exp(-kappa0 delta^5 k/(1+log d)) where d=|A||B|.
+
+## Target (publication)
+target_id: 10.4230/lipics.icalp.2016.77
+
+The behavior of games repeated in parallel, when played with quantumly entangled players, has received much attention in recent years. Quantum analogues of Raz's classical parallel repetition theorem have been proved for many special classes of games. However, for general entangled games no parallel repetition theorem was known. We prove that the entangled value of a two-player game G repeated n times in parallel is at most c_G*n^{-1/4}*log(n) for a constant c_G depending on G, provided that the entangled value of G is less than 1. In particular, this gives the first proof that the entangled value of a parallel repeated game must converge to 0 for all games whose entangled value is less than 1. Central to our proof is a combination of both classical and quantum correlated sampling.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

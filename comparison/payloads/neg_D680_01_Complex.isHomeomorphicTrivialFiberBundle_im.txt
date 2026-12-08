@@ -1,0 +1,16 @@
+# Negative object neg:D680_01:Complex.isHomeomorphicTrivialFiberBundle_im:5149
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5149
+
+## Claim text (candidate pool)
+
+Complex.isHomeomorphicTrivialFiberBundle_im | theorem | theorem isHomeomorphicTrivialFiberBundle_im : IsHomeomorphicTrivialFiberBundle ℝ im
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,21 @@
+# Object moa:751
+
+unit_type: claim
+cluster_id: manuscript:The-complexity-of-identifying-a-graph-by-Weisfeiler-Leman-refinement-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is that deciding whether a given nonempty finite simple undirected uncolored graph G has Weisfeiler–Leman dimension at most k, with k part of the input in binary, is EXPTIME-complete under deterministic polynomial-time many-one reductions. The paper proves membership by an exponential-time procedure and hardness by reducing arbitrary EXPTIME computations to graphs whose equivalent mates encode shifted linear constraints. It also shows the problem remains EXPTIME-complete when k is encoded in unary.
+
+That's 3 sentences. Good.
+
+## Target (publication)
+target_id: 10.1145/3798282
+
+The Weisfeiler-Leman dimension of a graph \( G \) is the least number \( k \) such that the \( k \) -dimensional Weisfeiler-Leman algorithm distinguishes \( G \) from every other non-isomorphic graph, or equivalently, the least \( k \) such that \( G \) is definable in \((k+1)\) -variable logic with counting. The dimension is a standard measure of the descriptive or structural complexity of a graph and recently finds various applications in particular in the context of machine learning. This article studies the complexity of computing the Weisfeiler-Leman dimension. We observe that deciding whether the Weisfeiler-Leman dimension of \( G \) is at most \( k \) is NP -hard, even if \( G \) is restricted to have 4-bounded color classes. Therefore, we study parameterized versions of the problem. For each fixed \(k\geq 2\) , we give a polynomial-time algorithm that decides whether the Weisfeil [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

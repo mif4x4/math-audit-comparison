@@ -1,0 +1,19 @@
+# Object moa:213
+
+unit_type: claim
+cluster_id: manuscript:GOE-bulk-universality-for-fixed-degree-random-regular-graphs-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every fixed degree \(d\ge3\) and fixed energy in the interior of the Kesten-McKay spectrum, the bulk eigenvalue statistics of random regular graphs converge to those of the Gaussian Orthogonal Ensemble (GOE).
+
+## Target (publication)
+target_id: 10.1002/cpa.21624
+
+Abstract We prove the Wigner‐Dyson‐Mehta conjecture at fixed energy in the bulk of the spectrum for generalized symmetric and Hermitian Wigner matrices. Previous results concerning the universality of random matrices either require an averaging in the energy parameter or they hold only for Hermitian matrices if the energy parameter is fixed. We develop a homogenization theory of the Dyson Brownian motion and show that microscopic universality follows from mesoscopic statistics.© 2016 Wiley Periodicals, Inc.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

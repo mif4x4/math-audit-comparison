@@ -1,0 +1,19 @@
+# Object moa:28
+
+unit_type: claim
+cluster_id: manuscript:Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1 (Donovan’s conjecture). Fix a prime p, an algebraically closed field K of characteristic p, and a positive integer M. As G ranges over finite groups and b over block idempotents of KG with defect groups of order at most M, only finitely many K-linear Morita equivalence classes of KGb occur.
+
+## Target (publication)
+target_id: 10.1007/s00209-025-03791-x
+
+Abstract We characterise the Morita equivalence classes of blocks with extraspecial defect groups $$p_+^{1+2}$$ p + 1 + 2 for $$p \ge 5$$ p ≥ 5 , and so show that Donovan’s conjecture and the Alperin-McKay conjecture hold for such p-groups. For $$p=3$$ p = 3 we reduce Donovan’s conjecture for blocks with defect group $$3_+^{1+2}$$ 3 + 1 + 2 to bounding the Cartan invariants for such blocks of quasisimple groups. We apply the characterisation to the case $$p=5$$ p = 5 as an example, to list the Morita equivalence classes of such blocks.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

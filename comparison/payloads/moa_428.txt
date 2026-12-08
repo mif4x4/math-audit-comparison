@@ -1,0 +1,19 @@
+# Object moa:428
+
+unit_type: claim
+cluster_id: manuscript:Hellinger-contraction-with-arbitrary-Boolean-output-bias-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves a Hellinger contraction inequality for nonconstant Boolean functions under binary noise, valid for every dimension n, function f, and parameter rho (equivalently s).
+
+## Target (publication)
+target_id: 10.1109/tit.2016.2584625
+
+Let 0n. Let f be a nonnegative function on {0,1}n. We upper bound the entropy of Tϵ f by the average entropy of conditional expectations of f, given sets of roughly (1-2ϵ)2n variables. In information-theoretic terms, we prove the following strengthening of Mrs. Gerber's Lemma: let X be a random binary vector of length n, and let Z be a noise vector, corresponding to a binary symmetric channel with crossover probability ϵ. Then, setting v = (1-2ϵ)2· n, we have (up to lower order terms): H(X⊕Z) ≥ n · H2(ϵ+ (1-2ϵ) · H2-1E|B| = vH ({Xi}iϵB}/v))). Assuming ϵ ≥ 1/2 - δ, for some absolute constant δ > 0, this inequality, combined with a strong version of a theorem of Friedgut et al., due to Jendrej et al., shows that if a Boolean function f is close to a characteristic function g of a subcube of dimension n-1, then the entropy of Tϵf is at most that of Tϵg. Taken together with a recent result o [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

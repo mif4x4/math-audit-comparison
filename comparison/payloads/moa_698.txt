@@ -1,0 +1,19 @@
+# Object moa:698
+
+unit_type: claim
+cluster_id: manuscript:Weak-pure-infiniteness-and-O-infinity-absorption-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A separable nuclear C*-algebra with the fixed-amplification property absorbs O∞ without requiring unitality or simplicity.
+
+## Target (publication)
+target_id: 10.1007/s11511-012-0084-4
+
+For any unital separable simple infinite-dimensional nuclear C∗-algebra with finitely many extremal traces, we prove that $ \mathcal{Z} $-absorption, strict comparison and property (SI) are equivalent. We also show that any unital separable simple nuclear C∗-algebra with tracial rank zero is approximately divisible, and hence is $ \mathcal{Z} $-absorbing.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

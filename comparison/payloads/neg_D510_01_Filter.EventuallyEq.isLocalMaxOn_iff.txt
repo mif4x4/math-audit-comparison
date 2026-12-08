@@ -1,0 +1,16 @@
+# Negative object neg:D510_01:Filter.EventuallyEq.isLocalMaxOn_iff:5489
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5489
+
+## Claim text (candidate pool)
+
+Filter.EventuallyEq.isLocalMaxOn_iff | theorem | theorem Filter.EventuallyEq.isLocalMaxOn_iff {f g : α → β} {a : α} (heq : f =ᶠ[𝓝[s] a] g) (hmem : a ∈ s) : IsLocalMaxOn f s a ↔ IsLocalMaxOn g s a
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

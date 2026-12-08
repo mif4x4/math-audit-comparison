@@ -1,0 +1,19 @@
+# Object moa:177
+
+unit_type: claim
+cluster_id: manuscript:A-Counterexample-to-Rysers-Covering-Conjecture-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For sufficiently large primes \(s\equiv 2\pmod{3}\) and odd integers \(n\), there exists an intersecting \((sn+1)\)-partite \((sn+1)\)-uniform hypergraph with covering number \(sn+1\).
+
+## Target (publication)
+target_id: 10.37236/6460
+
+We give a construction of $r$-partite $r$-uniform intersecting hypergraphs with cover number at least $r-4$ for all but finitely many $r$. This answers a question of Abu-Khazneh, Barát, Pokrovskiy and Szabó, and shows that a long-standing unsolved conjecture due to Ryser is close to being best possible for every value of $r$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

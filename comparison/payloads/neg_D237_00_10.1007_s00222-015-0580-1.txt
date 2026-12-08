@@ -1,0 +1,18 @@
+# Negative object neg:D237_00:10.1007/s00222-015-0580-1:7554
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7555
+
+## Claim text (candidate pool)
+
+Simple, separable, unital, monotracial and nuclear $$\mathrm {C}^{*}$$ -algebras are shown to have finite nuclear dimension whenever they absorb the Jiang–Su algebra $$\mathcal {Z}$$ tensorially. This completes the proof of the Toms–Winter conjecture in the unique trace case.
+
+## Target
+
+target_id: 10.1007/s00222-015-0580-1
+
+Simple, separable, unital, monotracial and nuclear $$\mathrm {C}^{*}$$ -algebras are shown to have finite nuclear dimension whenever they absorb the Jiang–Su algebra $$\mathcal {Z}$$ tensorially. This completes the proof of the Toms–Winter conjecture in the unique trace case.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

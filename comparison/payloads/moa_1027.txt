@@ -1,0 +1,19 @@
+# Object moa:1027
+
+unit_type: claim
+cluster_id: manuscript:Absolutely-Continuous-Spectrum-for-Weak-Disorder-Anderson-Models-in-Dimensions-at-Least-Three-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The eigenvalue mass and singular continuous mass are almost surely zero for the Anderson operator on Z^d with independent uniform site potentials.
+
+## Target (publication)
+target_id: 10.1002/cpa.3160390105
+
+We consider a selfadjoint operator, A, and a selfadjoint rank‐one projection, P, onto a vector, φ, which is cyclic for A. In terms of the spectral measure dμAφ, we give necessary and sufficient conditions for A + λ P to have empty singular continuous spectrum or to have only point spectrum for a.e. λ. We apply these results to questions of localization in the one‐ and multi‐dimensional Anderson models.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

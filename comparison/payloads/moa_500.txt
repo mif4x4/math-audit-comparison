@@ -1,0 +1,19 @@
+# Object moa:500
+
+unit_type: claim
+cluster_id: manuscript:Matrix-Multiplication-Nine-Fourths-October-2-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The matrix multiplication exponent over the complex numbers, ω, satisfies ω ≤ 9/4.
+
+## Target (publication)
+target_id: 10.1145/2213977.2214056
+
+We develop an automated approach for designing matrix multiplication algorithms based on constructions similar to the Coppersmith-Winograd construction. Using this approach we obtain a new improved bound on the matrix multiplication exponent ω<2.3727.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

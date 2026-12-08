@@ -1,0 +1,19 @@
+# Object moa:418
+
+unit_type: claim
+cluster_id: manuscript:Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is an arithmetic classification of singular versus absolutely continuous unbiased Bernoulli convolutions for every λ∈(0,1).
+
+## Target (publication)
+target_id: 10.1214/18-aop1324
+
+The Bernoulli convolution with parameter $\lambda\in(0,1)$ is the probability measure $\mu_{\lambda}$ that is the law of the random variable $\sum_{n\ge0}\pm\lambda^{n}$, where the signs are independent unbiased coin tosses. We prove that each parameter $\lambda\in(1/2,1)$ with $\dim\mu_{\lambda}<1$ can be approximated by algebraic parameters $\eta\in(1/2,1)$ within an error of order $\exp(-\deg(\eta)^{A})$ such that $\dim\mu_{\eta}<1$, for any number $A$. As a corollary, we conclude that $\dim\mu_{\lambda}=1$ for each of $\lambda=\ln2,e^{-1/2},\pi/4$. These are the first explicit examples of such transcendental parameters. Moreover, we show that Lehmer’s conjecture implies the existence of a constant $a<1$ such that $\dim\mu_{\lambda}=1$ for all $\lambda\in(a,1)$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:571
+
+unit_type: claim
+cluster_id: manuscript:The-curve-scaling-limit-of-half-plane-double-dimers-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is Theorem 1.1, which proves that the half-plane double-dimer loop collection converges in law to nested CLE₄ as the lattice mesh tends to zero, with full curve-matching of all macroscopic loops.
+
+## Target (publication)
+target_id: 10.1007/s00220-019-03437-0
+
+In this article we show the convergence of a loop ensemble of interfaces in the FK Ising model at criticality, as the lattice mesh tends to zero, to a unique conformally invariant scaling limit. The discrete loop ensemble is described by a canonical tree glued from the interfaces, which then is shown to converge to a tree of branching SLEs. The loop ensemble contains unboundedly many loops and hence our result describes the joint law of infinitely many loops in terms of SLE type processes, and the result gives the full scaling limit of the FK Ising model in the sense of random geometry of the interfaces. Some other results in this article are convergence of the exploration process of the loop ensemble (or the branch of the exploration tree) to $$\hbox {SLE}(\kappa ,\kappa -6)$$ , $$\kappa =16/3$$ , and convergence of a generalization of this process for 4 marked points to $$\hbox {SLE}[\ [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

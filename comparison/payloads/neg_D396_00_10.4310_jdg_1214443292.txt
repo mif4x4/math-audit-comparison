@@ -1,0 +1,16 @@
+# Negative object neg:D396_00:10.4310/jdg/1214443292:4997
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4997
+
+## Claim text (candidate pool)
+
+Soit (M,g ij (x)) une variete de Riemann a n dimensions complete non compacte de tenseur de complexe riemannien {R ijkl } satisfaisant: |R ijkl | 2 ≤k 0 sur M, ou 0 0 dependant seulement de n et de k 0 telle que l'equation d'evolution δg ij (x,t)|δt=−2R ij (x,t) sur M, g ij (x,o)=g ij (x) ∀x∈M ait une solution lisse g ij (x,t)>0 pour un temps court 0≤t≤T(u,k 0 ), et satisfait l'estimation suivante
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

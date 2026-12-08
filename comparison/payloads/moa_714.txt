@@ -1,0 +1,19 @@
+# Object moa:714
+
+unit_type: claim
+cluster_id: manuscript:Smooth-counterexamples-to-Yaus-nodal-upper-bound-in-dimensions-three-and-four-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper disproves the upper inequality in Yau's smooth nodal conjecture in dimensions three and four.
+
+## Target (publication)
+target_id: 10.4007/annals.2018.187.1.5
+
+Let $u$ be a harmonic function in the unit ball $B(0,1) \subset \mathbb{R}^n$, $n \ge 3$, such that $u(0)=0$. Nadirashvili conjectured that there exists a positive constant $c$, depending on the dimension $n$ only, such that $$ H^{n-1}(\{u=0\} \cap B) \ge c. $$ We prove Nadirashvili's conjecture as well as its counterpart on $C^\infty$-smooth Riemannian manifolds. The latter yields the lower bound in Yau's conjecture. Namely, we show that for any compact $C^\infty$-smooth Riemannian manifold $M$ (without boundary) of dimension $n$, there exists $c>0$ such that for any Laplace eigenfunction $\varphi_\lambda$ on $M$, which corresponds to the eigenvalue $\lambda$ the following inequality holds: $c\sqrt{\lambda} \le H^{n-1}(\{\varphi_\lambda = 0\})$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

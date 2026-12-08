@@ -1,0 +1,19 @@
+# Object moa:21
+
+unit_type: claim
+cluster_id: manuscript:A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1.For some sufficiently large even integer N, the manifold Q = S^9 × S^{N-1} admits a closed exact smoothly embedded Lagrangian L ⊂ T^*Q such that L is diffeomorphic to Q and no compactly supported Hamiltonian isotopy carries the zero section to L.
+
+## Target (publication)
+target_id: 10.1215/00127094-2024-0052
+
+We prove that, for closed exact embedded Lagrangian submanifolds of cotangent bundles, the homomorphism of homotopy groups induced by the stable Lagrangian Gauss map vanishes. In particular, we prove that this map is nullhomotopic for all spheres. The key tool that we introduce in order to prove this is the notion of twisted generating function, and we show that every closed exact Lagrangian can be described using such an object by extending a doubling argument developed in the setting of sheaf theory. Floer theory and sheaf theory constrain the type of twisted generating functions that can appear to a class which is closely related to Waldhausen’s tube space, and our main result follows by a theorem of Bökstedt that computes the rational homotopy type of the tube space.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

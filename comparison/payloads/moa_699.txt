@@ -1,0 +1,19 @@
+# Object moa:699
+
+unit_type: claim
+cluster_id: manuscript:Weak-pure-infiniteness-and-O-infinity-absorption-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A separable nuclear C*-algebra with the fixed-amplification property absorbs O∞ without requiring unitality or simplicity.
+
+## Target (publication)
+target_id: 10.1090/s0002-9947-07-04173-6
+
+Say that a separable, unital C ∗ C^* -algebra D ≆ C \mathcal {D} \ncong \mathbb {C} is strongly self-absorbing if there exists an isomorphism φ : D → D ⊗ D \varphi : \mathcal {D} \to \mathcal {D} \otimes \mathcal {D} such that φ \varphi and i d D ⊗ 1 D \mathrm {id}_{\mathcal {D}} \otimes \mathbf {1}_{\mathcal {D}} are approximately unitarily equivalent ∗ * -homomorphisms. We study this class of algebras, which includes the Cuntz algebras O 2 \mathcal {O}_2 , O ∞ \mathcal {O}_{\infty } , the UHF algebras of infinite type, the Jiang–Su algebra Z \mathcal {Z} and tensor products of O
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

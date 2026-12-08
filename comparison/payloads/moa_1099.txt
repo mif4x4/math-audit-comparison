@@ -1,0 +1,19 @@
+# Object moa:1099
+
+unit_type: claim
+cluster_id: manuscript:Conditional-good-minimal-models-for-compact-Kahler-fourfolds-October-6-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Under Iitaka subadditivity and effective abundance hypotheses in lower dimensions, there exist good log minimal models for compact Kähler fourfolds over C (and by base change, over any algebraically closed field of characteristic zero).
+
+## Target (publication)
+target_id: 10.1112/s0010437x09004564
+
+In this paper, we prove that the log minimal model program in dimension d −1 implies the existence of log minimal models for effective lc pairs (e.g. of non-negative Kodaira dimension) in dimension d . In fact, we prove that the same conclusion follows from a weaker assumption, namely, the log minimal model program with scaling in dimension d −1. This enables us to prove that effective lc pairs in dimension five have log minimal models. We also give new proofs of the existence of log minimal models for effective lc pairs in dimension four and of the Shokurov reduction theorem.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

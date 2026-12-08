@@ -1,0 +1,19 @@
+# Object moa:762
+
+unit_type: claim
+cluster_id: manuscript:The-Kirchberg-Rordam-character-criterion-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every nonzero unital separable complex C*-algebra without characters, its infinite minimal tensor power contains a unital copy of Z.
+
+## Target (publication)
+target_id: 10.1142/s0129167x15500494
+
+We investigate C*-algebras whose central sequence algebra has no characters, and we raise the question if such C*-algebras necessarily must absorb the Jiang–Su algebra (provided that they also are separable). We relate this question to a question of Dadarlat and Toms if the Jiang–Su algebra always embeds into the infinite tensor power of any unital C*-algebra without characters. We show that absence of characters of the central sequence algebra implies that the C*-algebra has the so-called strong Corona Factorization Property, and we use this result to exhibit simple nuclear separable unital C*-algebras whose central sequence algebra does admit a character. We show how stronger divisibility properties on the central sequence algebra imply stronger regularity properties of the underlying C*-algebra.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

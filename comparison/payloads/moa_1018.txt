@@ -1,0 +1,19 @@
+# Object moa:1018
+
+unit_type: claim
+cluster_id: manuscript:A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a finite connected two-dimensional aspherical simplicial complex K satisfying a linear combinatorial disk-filling inequality but admitting no locally CAT(0) geodesic length metric inducing its topology.
+
+## Target (publication)
+target_id: 10.2140/agt.2002.2.921
+
+Let K be a 2–dimensional finite flag complex. We study the CAT(0) dimension of the ‘Bestvina–Brady group’, or ‘Artin kernel’, Γ K . We show that Γ K has CAT(0) dimension 3 unless K admits a piecewise Euclidean metric of non-positive curvature. We give an example to show that this implication cannot be reversed. Different choices of K lead to examples where the CAT(0) dimension is 3, and either (i) the geometric dimension is 2, or (ii) the cohomological dimension is 2 and the geometric dimension is not known.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

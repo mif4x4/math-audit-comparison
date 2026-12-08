@@ -1,0 +1,16 @@
+# Negative object neg:D682_00:10.1090/s0002-9947-1982-0667172-9:5466
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5466
+
+## Claim text (candidate pool)
+
+On an $n$-dimensional domain $\Omega$, we consider the boundary value problem \[ (\ast )\quad Qu = 0\;{\text {in}}\Omega {\text {,}}\quad Nu = 0\;{\text {on}}\;\partial \Omega \] where $Q$ is a quasilinear elliptic second-order differential operator and $N$ is a nonlinear first order differential operator satisfying an Agmon-Douglis-Nirenberg consistency condition. If the coefficients of $Q$ and $
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,16 @@
+# Negative object neg:D377_02:10.1007/s11511-013-0094-x:5818
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5818
+
+## Claim text (candidate pool)
+
+We prove an extension theorem for effective purely log-terminal pairs (X, S + B) of non-negative Kodaira dimension ${\kappa (K_X+S+B)\ge 0}$ . The main new ingredient is a refinement of the Ohsawa–Takegoshi L2 extension theorem involving singular Hermitian metrics.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,16 @@
+# Negative object neg:D716_00:Configuration.ProjectivePlane.card_points:4959
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4959
+
+## Claim text (candidate pool)
+
+Configuration.ProjectivePlane.card_points | theorem | theorem card_points [Fintype P] [Finite L] : Fintype.card P = order P L ^ 2 + order P L + 1
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

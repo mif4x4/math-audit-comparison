@@ -1,0 +1,19 @@
+# Object moa:119
+
+unit_type: claim
+cluster_id: manuscript:Bose-Einstein-condensation-at-positive-temperature-in-the-dilute-hard-sphere-gas-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves Bose–Einstein condensation at positive temperature for the dilute hard-sphere gas.
+
+## Target (publication)
+target_id: 10.4171/ecr/18-1/7
+
+We give a short proof of Bose Einstein Condensation of dilute Bose gases on length scales much longer than the Gross–Pitaevskii scale.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

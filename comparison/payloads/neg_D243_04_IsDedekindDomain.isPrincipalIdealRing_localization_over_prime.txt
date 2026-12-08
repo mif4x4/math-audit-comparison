@@ -1,0 +1,16 @@
+# Negative object neg:D243_04:IsDedekindDomain.isPrincipalIdealRing_localization_over_prime:7664
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7664
+
+## Claim text (candidate pool)
+
+IsDedekindDomain.isPrincipalIdealRing_localization_over_prime | theorem | theorem IsDedekindDomain.isPrincipalIdealRing_localization_over_prime [IsDomain S] : IsPrincipalIdealRing Sₚ
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

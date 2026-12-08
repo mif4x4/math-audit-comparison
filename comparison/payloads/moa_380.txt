@@ -1,0 +1,19 @@
+# Object moa:380
+
+unit_type: claim
+cluster_id: manuscript:A-Coulomb-Ground-State-Density-without-Kohn-Sham-Ensemble-Representation-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves that there is a physical three-electron Coulomb system with two equal finite nuclear charges Z,Z at (0
+
+## Target (publication)
+target_id: 10.1002/cpa.21717
+
+Abstract We prove that in Thomas–Fermi–Dirac–von Weizsäcker theory, a nucleus of charge Z > 0 can bind at most Z + C electrons, where C is a universal constant. This result is obtained through a comparison with Thomas‐Fermi theory which, as a by‐product, gives bounds on the screened nuclear potential and the radius of the minimizer. A key ingredient of the proof is a novel technique to control the particles in the exterior region, which also applies to the liquid drop model with a nuclear background potential.© 2017 Wiley Periodicals, Inc.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

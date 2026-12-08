@@ -1,0 +1,19 @@
+# Object moa:966
+
+unit_type: claim
+cluster_id: manuscript:Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+\(p_c < p_u\) for nonamenable quasi‑transitive graphs.
+
+## Target (publication)
+target_id: 10.1214/aop/1022677450
+
+We show that independent percolation on any Cayley graph of a nonamenable group has no infinite components at the critical parameter. This result was obtained by the present authors earlier as a corollary of a general study of group-invariant percolation. The goal here is to present a simpler self-contained proof that easily extends to quasi-transitive graphs with a unimodular automorphism group. The key tool is a “mass-transport” method, which is a technique of averaging in nonamenable settings.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

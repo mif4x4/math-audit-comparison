@@ -1,0 +1,16 @@
+# Negative object neg:D117_00:RCLike.uniqueContinuousFunctionalCalculus_of_compactSpace_spectrum:4707
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4707
+
+## Claim text (candidate pool)
+
+RCLike.uniqueContinuousFunctionalCalculus_of_compactSpace_spectrum | theorem | theorem RCLike.uniqueContinuousFunctionalCalculus_of_compactSpace_spectrum [TopologicalSpace A] [T2Space A] [Ring A] [StarRing A] [Algebra 𝕜 A] [h : ∀ a : A, CompactSpace (spectrum 𝕜 a)] : UniqueContinuousFunctionalCalculus 𝕜 A where
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

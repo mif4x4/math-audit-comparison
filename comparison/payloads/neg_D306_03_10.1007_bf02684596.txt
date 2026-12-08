@@ -1,0 +1,16 @@
+# Negative object neg:D306_03:10.1007/bf02684596:4200
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.42
+
+## Claim text (candidate pool)
+
+Algebraic approximation of structures over complete local rings
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

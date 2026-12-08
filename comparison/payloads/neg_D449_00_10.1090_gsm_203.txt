@@ -1,0 +1,16 @@
+# Negative object neg:D449_00:10.1090/gsm/203:5743
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5743
+
+## Claim text (candidate pool)
+
+Prime numbers have fascinated mathematicians since the time of Euclid. This book presents some of our best tools to capture the properties of these fundamental objects, beginning with the most basic notions of asymptotic estimates and arriving at the forefront of mathematical research. Detailed proofs of the recent spectacular advances on small and large gaps between primes are made accessible for
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

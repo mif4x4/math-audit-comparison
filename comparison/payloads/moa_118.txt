@@ -1,0 +1,19 @@
+# Object moa:118
+
+unit_type: claim
+cluster_id: manuscript:Positivity-of-Serres-Intersection-Multiplicity-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A positivity theorem for Serre's intersection multiplicity exists in arbitrary dimension.
+
+## Target (publication)
+target_id: 10.1023/a:1001741230307
+
+Serre's nonnegativity conjecture for intersection multiplicities has recently been proven by O. Gabber. In this paper we investigate Serre's positivity conjecture using the methods which he developed. We show in particular that the positivity conjecture has implications for properties of symbolic powers of prime ideals in regular local rings.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:738
+
+unit_type: claim
+cluster_id: manuscript:Sharp-nodal-length-on-smooth-surfaces-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For a closed connected C^∞ Riemannian surface (M,g), there exists a constant C=C(M,g) such that every nonzero real Laplace eigenfunction u with -Δ_g u = λu, λ > 0, satisfies H_g^1(Z_u) ≤ C√λ.
+
+## Target (publication)
+target_id: 10.4007/annals.2018.187.1.4
+
+Let $\mathbb{M}$ be a compact $C^\infty$-smooth Riemannian manifold of dimension $n$, $n\ge 3$, and let $\varphi_\lambda = \Delta_M\varphi_\lambda + \lambda\varphi_\lambda = 0$ denote the Laplace eigenfunction on $\mathbb{M}$ corresponding to the eigenvalue $\lambda$. We show that $$ H^{n-1}(\{\varphi_\lambda = 0\}) \le C\lambda^\alpha, $$ where $\alpha > 1/2$ is a constant, which depends on $n$ only, and $C>0$ depends on $\mathbb{M}$. This result is a consequence of our study of zero sets of harmonic functions on $C^\infty$-smooth Riemannian manifolds. We develop a technique of propagation of smallness for solutions of elliptic PDE that allows us to obtain local bounds from above for the volume of the nodal sets in terms of the frequency and the doubling index.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:325
+
+unit_type: claim
+cluster_id: manuscript:A-finite-entropy-separation-of-microstates-and-nonmicrostates-free-entropy-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper constructs a bounded self-adjoint tuple X with finite microstates free entropy χ(X).
+
+## Target (publication)
+target_id: 10.1112/s0024609301008992
+
+Free entropy is the analogue of entropy in free probability theory. The paper is a survey of free entropy, its applications to von Neumann algebras and its connections to random matrix theory, as well as a discussion of open problems and of a basic variational problem, connected to random multimatrix models.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

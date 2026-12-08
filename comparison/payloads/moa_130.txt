@@ -1,0 +1,19 @@
+# Object moa:130
+
+unit_type: claim
+cluster_id: manuscript:A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A uniform lower bound of at least \(1/25\) exists on the gap above the Laughlin state for sufficiently large systems.
+
+## Target (publication)
+target_id: 10.1007/s10955-018-2082-1
+
+We consider general N-particle wave functions that have the form of a product of the Laughlin state with filling factor $$1/\ell $$ and an analytic function of the N variables. This is the most general form of a wave function that can arise through a perturbation of the Laughlin state by external potentials or impurities, while staying in the lowest Landau level and maintaining the strong correlations of the original state. We show that the perturbation can only shift or lower the 1-particle density but nowhere increase it above a maximum value. Consequences of this bound for the response of the Laughlin state to external fields are discussed.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

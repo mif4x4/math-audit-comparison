@@ -1,0 +1,16 @@
+# Negative object neg:D035_00:ContinuousLinearMap.norm_compSL_le:5179
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5179
+
+## Claim text (candidate pool)
+
+ContinuousLinearMap.norm_compSL_le | theorem | theorem norm_compSL_le : ‖compSL E F G σ₁₂ σ₂₃‖ ≤ 1
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

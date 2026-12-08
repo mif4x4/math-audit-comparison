@@ -1,0 +1,19 @@
+# Object moa:968
+
+unit_type: claim
+cluster_id: manuscript:Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+\(p_c < p_u\) for nonamenable quasi‑transitive graphs.
+
+## Target (publication)
+target_id: 10.1214/19-aop1395
+
+Around 2008, Schramm conjectured that the critical probabilities for Bernoulli bond percolation satisfy the following continuity property: If $(G_{n})_{n\geq 1}$ is a sequence of transitive graphs converging locally to a transitive graph $G$ and $\limsup_{n\to \infty }p_{c}(G_{n})<1$, then $p_{c}(G_{n})\to p_{c}(G)$ as $n\to \infty $. We verify this conjecture under the additional hypothesis that there is a uniform exponential lower bound on the volume growth of the graphs in question. The result is new even in the case that the sequence of graphs is uniformly nonamenable. In the unimodular case, this result is obtained as a corollary to the following theorem of independent interest: For every $g>1$ and $M<\infty $, there exist positive constants $C=C(g,M)$ and $\delta =\delta (g,M)$ such that if $G$ is a transitive unimodular graph with degree at most $M$ and growth $\operatorname{gr}(G [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

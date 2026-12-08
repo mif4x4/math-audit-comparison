@@ -1,0 +1,19 @@
+# Object moa:662
+
+unit_type: claim
+cluster_id: manuscript:Threshold-parallel-repetition-for-finite-dimensional-entangled-games-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every finite-dimensional entangled two-player one-round game with Boolean acceptance predicate and fixed question distribution, there exists a constant kappa_mu such that for any delta>0 the probability of at least (v+delta)k wins in k repetitions is bounded above by exp(-delta^3 k/(16384(1+kappa_mu)(1+log d))).
+
+## Target (publication)
+target_id: 10.1137/080734042
+
+A two-player game is played by cooperating players who are not allowed to communicate. A referee asks the players questions sampled from some known distribution and decides whether they win or not based on a known predicate of the questions and the players' answers. The parallel repetition of the game is the game in which the referee samples n independent pairs of questions and sends the corresponding questions to the players simultaneously. If the players cannot win the original game with probability better than $(1-\epsilon)$, what's the best they can do in the repeated game? We improve earlier results of [R. Raz, SIAM J. Comput., 27 (1998), pp. 763–803] and [T. Holenstein, Theory Comput., 5 (2009), pp. 141–172], who showed that the players cannot win all copies in the repeated game with probability better than $(1-\epsilon/2)^{\Omega(n\epsilon^2/c)}$ (here c is the length of the answe [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

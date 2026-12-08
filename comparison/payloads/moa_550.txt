@@ -1,0 +1,19 @@
+# Object moa:550
+
+unit_type: claim
+cluster_id: manuscript:Monochromatic-finite-sums-and-products-in-the-positive-integers-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any finite coloring of the positive integers and any integer m ≥ 1, there exist distinct positive integers a₁ < ... < aₘ such that all nonempty subset sums and products are monochromatic.
+
+## Target (publication)
+target_id: 10.1090/s0002-9947-1979-0517693-4
+
+The principal result of the paper is that, if $r < \omega$ and ${\{ {A_i}\} _{i < r}}$ is a partition of $\omega$, then there exist $i < r$ and infinite subsets B and C of $\omega$ such that $\sum F \in {A_i}$ and $\prod {G \in {A_i}}$ whenever F and G are finite nonempty subsets of B and C respectively. Conditions on the partition are obtained which are sufficient to guarantee that B and C can be chosen equal in the above statement, and some related finite questions are investigated.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

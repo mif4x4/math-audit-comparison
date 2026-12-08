@@ -1,0 +1,38 @@
+{
+ "artifact": "VP != VNP over every field",
+ "repository": "https://github.com/anthropics/formal-math (vp-vnp directory)",
+ "commit": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+ "pages": 70,
+ "lean_files": 324,
+ "lean_lines": 72932,
+ "bibliography_entries": 134,
+ "our_verdicts": {
+  "formal_oracle": {
+   "jobs": "9032/9032",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "sorry": "only in declaration-only Challenge.lean"
+  },
+  "semantic_triangulation": {
+   "consistent": 6,
+   "total": 6,
+   "corpus_baseline": "6/100"
+  },
+  "reference_resolution": {
+   "resolved": 117,
+   "total": 134,
+   "pct": 87.3
+  },
+  "bibliography_density": {
+   "refs_per_mb": 137.3,
+   "corpus_median": 23.3,
+   "corpus_max": 122.4
+  }
+ },
+ "mandatory_caveat": "The artifact has not been reviewed by a human. We measure the artifact and the method of recognising it; we do not claim the theorem.",
+ "what_it_confirms": "The discriminating channel (semantic triangulation) fires on real mathematics: 6/6 against 6/100.",
+ "what_would_refute": "If triangulation on the artifact gave the same share as on the synthetic corpus (~6/100), the channel would not discriminate and the zero result on the corpus would be uninterpretable."
+}

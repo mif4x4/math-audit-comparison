@@ -1,0 +1,19 @@
+# Object moa:1103
+
+unit_type: claim
+cluster_id: manuscript:Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper derives a corresponding monochromatic tree-cover consequence for complete graphs with (q+1)-edge-colorings
+
+## Target (publication)
+target_id: 10.1002/rsa.1021
+
+Let R(G) be the least integer p such that for all bicolorings of the edges of complete graph Kp, at least one of the monochromatic subgraphs contains a copy of G. We show that for any positive constant c and bipartite graph G=(U, V; E) of order n where the maximum degree of vertices in U is at most $c\,{\rm log}\,n,\,R(G) < n^{1+(c+\sqrt{c^2+4c})/2+o(1)}.$ In particular, this shows that the Ramsey number of the n‐cube Qn satisfies $R(Q_n)<2^{(3+\sqrt{5}n/2+o(n)}$ which improves the bound 2cn log n due to Graham, Rödl, and Ruciński. © 2001 John Wiley & Sons, Inc. Random Struct. Alg., 19: 99–101, 2001
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

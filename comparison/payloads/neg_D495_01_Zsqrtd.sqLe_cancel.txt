@@ -1,0 +1,16 @@
+# Negative object neg:D495_01:Zsqrtd.sqLe_cancel:5385
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5385
+
+## Claim text (candidate pool)
+
+Zsqrtd.sqLe_cancel | theorem | theorem sqLe_cancel {c d x y z w : ℕ} (zw : SqLe y d x c) (h : SqLe (x + z) c (y + w) d) : SqLe z c w d
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

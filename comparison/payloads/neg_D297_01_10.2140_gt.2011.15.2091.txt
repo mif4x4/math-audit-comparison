@@ -1,0 +1,16 @@
+# Negative object neg:D297_01:10.2140/gt.2011.15.2091:4999
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4999
+
+## Claim text (candidate pool)
+
+We study symplectic embeddings of ellipsoids into balls. In the main construction, we show that a given embedding of 2 m –dimensional ellipsoids can be suspended to embeddings of ellipsoids in any higher dimension. In dimension 6 , if the ratio of the areas of any two axes is sufficiently large then the ellipsoid is flexible in the sense that it fully fills a ball. We also show that the same prope
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

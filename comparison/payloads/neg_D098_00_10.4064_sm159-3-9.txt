@@ -1,0 +1,16 @@
+# Negative object neg:D098_00:10.4064/sm159-3-9:5863
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5863
+
+## Claim text (candidate pool)
+
+We give a characterization of those probability measures on the real line which satisfy certain Sobolev inequalities. Our starting point is a simpler approach to the Bobkov–Götze characterization of measures satisfying a logarithmic Sobolev inequality. As an application of the criterion we present a soft proof of the Latała–Oleszkiewicz inequality for exponential measures, and describe the measure
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

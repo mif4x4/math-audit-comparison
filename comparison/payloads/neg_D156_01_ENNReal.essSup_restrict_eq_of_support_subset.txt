@@ -1,0 +1,16 @@
+# Negative object neg:D156_01:ENNReal.essSup_restrict_eq_of_support_subset:4374
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4374
+
+## Claim text (candidate pool)
+
+ENNReal.essSup_restrict_eq_of_support_subset | lemma | lemma essSup_restrict_eq_of_support_subset {s : Set α} {f : α → ℝ≥0∞} (hsf : f.support ⊆ s) : essSup f (μ.restrict s) = essSup f μ := by apply le_antisymm (essSup_mono_measure' Measure.restrict_le_self) apply le_of_forall_lt (fun c hc ↦ ?_) obtain ⟨d, cd, hd⟩ : ∃ d, c < d ∧ d < essSup f μ := exists_between hc let t := {x | d < f x} have A : 0 
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

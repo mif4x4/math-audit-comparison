@@ -1,0 +1,19 @@
+# Object moa:877
+
+unit_type: claim
+cluster_id: manuscript:Projective-Space-Bases-of-Lagrangian-Fibrations-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 4. If X is a K3 surface and L is an ample line bundle on X, then the moduli space M_L(v) of μ_L-semistable sheaves with Chern class v is smooth and projective.
+
+## Target (publication)
+target_id: 10.1090/tran/9365
+
+Semistable reduction theorem for projective morphisms in the category of complex analytic spaces is established.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

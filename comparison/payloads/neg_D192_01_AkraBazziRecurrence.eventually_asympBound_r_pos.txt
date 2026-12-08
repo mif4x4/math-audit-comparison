@@ -1,0 +1,16 @@
+# Negative object neg:D192_01:AkraBazziRecurrence.eventually_asympBound_r_pos:5062
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5062
+
+## Claim text (candidate pool)
+
+AkraBazziRecurrence.eventually_asympBound_r_pos | lemma | lemma eventually_asympBound_r_pos : ∀ᶠ (n:ℕ) in atTop, ∀ i, 0 < asympBound g a b (r i n) := by rw [Filter.eventually_all] exact fun i => (R.tendsto_atTop_r i).eventually R.eventually_asympBound_pos
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

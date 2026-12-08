@@ -1,0 +1,19 @@
+# Object moa:216
+
+unit_type: claim
+cluster_id: manuscript:A-Cyclic-Polytabloid-Proof-of-Saxls-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The tensor square of the staircase representation contains every irreducible representation of the symmetric group \(S_{N_m}\).
+
+## Target (publication)
+target_id: 10.5802/alco.267
+
+Let n be a positive integer, and let ρ n = ( n , n - 1 , n - 2 , ... , 1 ) be the “staircase” partition of size N = n + 1 2 . The Saxl conjecture asserts that every irreducible representation S λ of the symmetric group S N appears as a subrepresentation of the tensor square S ρ n ⊗ S ρ n . In this short note we give two proofs that every irreducible representation of S N appears in the tensor cube S ρ n ⊗ S ρ n ⊗ S ρ n .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

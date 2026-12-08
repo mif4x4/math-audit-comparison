@@ -1,0 +1,19 @@
+# Object moa:478
+
+unit_type: claim
+cluster_id: manuscript:Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If an elliptic curve E/Q has full Selmer corank s_q(E) equal to 0 or 1 for some prime q, then the Tate–Shafarevich group of E is finite.
+
+## Target (publication)
+target_id: 10.1007/s40316-022-00203-y
+
+Abstract Let $$E/{\mathbb {Q}}$$ E / Q be a CM elliptic curve and p a prime of good ordinary reduction for E . We show that if $$\text {Sel}_{p^\infty }(E/{\mathbb {Q}})$$ Sel p ∞ ( E / Q ) has $${\mathbb {Z}}_p$$ Z p -corank one, then $$E({\mathbb {Q}})$$ E ( Q ) has a point of infinite order. The non-torsion point arises from a Heegner point, and thus $${{\,\textrm{ord}\,}}_{s=1}L(E,s)=1$$ ord s = 1 L ( E , s ) = 1 , yielding a p -converse to a theorem of Gross–Zagier, Kolyvagin, and Rubin in the spirit of [49, 54]. For $$p>3$$ p > 3 , this gives a new proof of the main result of [12], which our approach extends to all primes. The approach generalizes to CM elliptic curves over totally real fields [4].
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

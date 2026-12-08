@@ -1,0 +1,16 @@
+# Negative object neg:D619_03:CategoryTheory.GrothendieckTopology.preservesFiniteLimits_sheafification:6845
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6845
+
+## Claim text (candidate pool)
+
+CategoryTheory.GrothendieckTopology.preservesFiniteLimits_sheafification | instance | instance preservesFiniteLimits_sheafification [HasFiniteLimits D] [PreservesFiniteLimits (forget D)] [(forget D).ReflectsIsomorphisms] : PreservesFiniteLimits (J.sheafification D) := Limits.compPreservesFiniteLimits _ _
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

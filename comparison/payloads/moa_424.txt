@@ -1,0 +1,19 @@
+# Object moa:424
+
+unit_type: claim
+cluster_id: manuscript:Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Nearest-neighbor Bernoulli bond percolation on Z^3 has almost surely no infinite open cluster at its critical parameter.
+
+## Target (publication)
+target_id: 10.1214/aop/1022855749
+
+4 We construct a nearest-neighbor process ${S_n}$ on Z that is less predictable than simple random walk, in the sense that given the process until time $n$, the conditional probability that $S_{n+k} = x$ is uniformly bounded by $Ck^{-\infty}$ for some $\alpha > 1/2$. From this process, we obtain a probability measure $\mu$ on oriented paths in $\mathbf{Z}^3$ such that the number of intersections of two paths, chosen independently according to $\mu$, has an exponential tail. (For $d \geq 4$, the uniform measure on oriented paths from the origin in $\mathbf{Z}^d$ has this property.) We show that on any graph where such a measure on paths exists, oriented percolation clusters are transient if the retention parameter $p$ is close enough to 1. This yields an extension of a theorem of Grimmett, Kesten and Zhang, who proved that supercritical percolation clusters in $\mathbf{Z}^d$ are transient [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

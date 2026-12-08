@@ -1,0 +1,19 @@
+# Object moa:1045
+
+unit_type: claim
+cluster_id: manuscript:A-Sharp-Threshold-Bound-for-Monotone-Graph-Properties-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Var_p(f)≤2^{17}I_p(f)/(log n)^2 for all vertex-permutation-invariant Boolean f and 0<p<1.
+
+## Target (publication)
+target_id: 10.4007/annals.2019.190.3.6
+
+In this paper, we show that every $(2^{n-1}+1)$-vertex induced subgraph of the n-dimensional cube graph has maximum degree at least $\sqrt{n}$. This is the best possible result, and it improves a logarithmic lower bound shown by Chung, Füredi, Graham and Seymour in 1988. As a direct consequence, we prove that the sensitivity and degree of a boolean function are polynomially related, solving an outstanding foundational problem in theoretical computer science, the Sensitivity Conjecture of Nisan and Szegedy.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

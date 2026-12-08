@@ -1,0 +1,19 @@
+# Object moa:891
+
+unit_type: claim
+cluster_id: manuscript:Log-abundance-in-characteristic-zero-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If (X,B) is a projective lc pair over an algebraically closed field of characteristic zero and K_X+B is nef with rational coefficients, then K_X+B is semiample after a Cartier multiple.
+
+## Target (publication)
+target_id: 10.24033/asens.2269
+
+We prove that if $(X,A+B)$ is a pair defined over an algebraically closed field of positive characteristic such that $(X,B)$ is strongly $F$-regular, $A$ is ample and $K_X+A+B$ is strictly nef, then $K_X+A+B$ is ample. Similarly, we prove that for a log pair $(X,A+B)$ with $A$ being ample and $B$ effective, $K_X+A+B$ is big if it is nef and of maximal nef dimension. As an application, we establish a rationality theorem for the nef threshold and various results towards the minimal model program in dimension three in positive characteristic.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

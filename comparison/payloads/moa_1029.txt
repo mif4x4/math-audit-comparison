@@ -1,0 +1,19 @@
+# Object moa:1029
+
+unit_type: claim
+cluster_id: manuscript:A-conditional-abelianity-theorem-for-special-fourfold-pairs-with-a-half-weight-divisor-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If X is a smooth projective fourfold and D is a nonempty smooth connected reduced divisor whose order-two root orbifold is special, then the entire orbifold group G contains an abelian subgroup of finite index.
+
+## Target (publication)
+target_id: 10.1017/s0013091513000849
+
+Using orbifold metrics of the appropriately signed Ricci curvature on orbifolds with a negative or numerically trivial canonical bundle and the two-dimensional log minimal model programme, we prove that the fundamental group of special compact Kähler 3-folds is almost abelian. This property was conjectured in all dimensions by Campana in 2004, and also for orbifolds in 2007, where the notion of specialness was introduced. We briefly recall the definition, basic properties and the role of special manifolds in classification theory.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

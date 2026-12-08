@@ -1,0 +1,16 @@
+# Negative object neg:D637_00:10.1002/cpa.21886:7019
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7019
+
+## Claim text (candidate pool)
+
+We prove that the Parisi measure of the mixed p-spin model at zero temperature has infinitely many points in its support. This establishes Parisi's prediction that the functional order parameter of the Sherrington-Kirkpatrick model is not a step function at zero temperature. As a consequence, we show that the number of levels of broken replica symmetry in the Parisi formula of the free energy dive
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

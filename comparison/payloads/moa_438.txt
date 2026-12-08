@@ -1,0 +1,19 @@
+# Object moa:438
+
+unit_type: claim
+cluster_id: manuscript:A-Polynomial-Time-2-Approximation-for-Shortest-Common-Superstring-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The factor-2 approximation question for shortest common superstring has an affirmative answer.
+
+## Target (publication)
+target_id: 10.1137/s0097539796324661
+
+Given a set of strings S={s 1 ,s 2 . . . ,s n } over a finite alphabet $\Sigma$, a superstring of S is a string that contains each s i as a contiguous substring. The shortest superstring (SS) problem is to find a superstring of minimum length. This problem has important applications in computational biology and in data compression (see, respectively, [A. Lesk, ed., Computational Molecular Biology, Sources and Methods for Sequence Analysis, Oxford University Press, Oxford, 1988]; [J. Storer, Data Compression: Methods and Theory, Computer Science Press, Rockville, MD, 1988]). SS is MAX SNP-hard [A. Blum et al., Proc. 23rd Annual ACM Symposium on Theory of Computing, ACM, New York, 1991, pp. 328--336] so it is unlikely that the length of a shortest superstring can be approximated to within an arbitrary constant. Several heuristics have been suggested and it is conjectured that GREEDY achiev [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

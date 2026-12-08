@@ -1,0 +1,19 @@
+# Object moa:353
+
+unit_type: claim
+cluster_id: manuscript:A-translational-tile-with-no-fully-periodic-tiling-in-dimension-three-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a finite translational tile in dimension three that admits no fully periodic tiling in Z³
+
+## Target (publication)
+target_id: 10.1007/s11856-025-2716-3
+
+We show that translational tiling problems in a quotient of ℤ d can be effectively reduced or “simulated” by translational tiling problems in ℤ d . In particular, for any d ∈ ℕ, k < d and N 1, …, N k ∈ ℕ the existence of an aperiodic tile in ℤ d−k × (ℤ/N 1ℤ × ⋯ × ℤ/N k ℤ) implies the existence of an aperiodic tile in ℤ d . Greenfeld and Tao have recently disproved the well-known periodic tiling conjecture in ℤ d for sufficiently large d ∈ ℕ by constructing an aperiodic tile in ℤ d−k × (ℤ/N 1ℤ × ⋯ × ℤ/N k ℤ) for a suitable d, N 1,⋯, N k ∈ ℕ.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

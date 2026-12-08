@@ -1,0 +1,18 @@
+# Negative object neg:D377_00:10.3792/pjaa.96.017:6853
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6853
+
+## Claim text (candidate pool)
+
+We prove that the log Iitaka conjecture holds for log canonical fibrations when log canonical divisor of a sufficiently general fiber is abundant.
+
+## Target
+
+target_id: 10.3792/pjaa.96.017
+
+We prove that the log Iitaka conjecture holds for log canonical fibrations when log canonical divisor of a sufficiently general fiber is abundant.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

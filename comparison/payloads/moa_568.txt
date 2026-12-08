@@ -1,0 +1,19 @@
+# Object moa:568
+
+unit_type: claim
+cluster_id: manuscript:The-curve-scaling-limit-of-half-plane-double-dimers-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is Theorem 1.1, which proves that the half-plane double-dimer loop collection converges in law to nested CLE₄ as the lattice mesh tends to zero, with full curve-matching of all macroscopic loops.
+
+## Target (publication)
+target_id: 10.4171/jems/830
+
+The double-dimer model consists in superimposing two independent, identically distributed perfect matchings on a planar graph, which produces an ensemble of non-intersecting loops. In [20], Kenyon established conformal invariance in the small mesh limit by considering topological observables of the model parameterized by SL _2 (\mathbb C) representations of the fundamental group of the punctured domain. The scaling limit is conjectured to be CLE _4 , the Conformal Loop Ensemble at \kappa = 4 [36]. In support of this conjecture, we prove that a large subclass of these topological correlators converge to their putative CLE _4 limit. Both the small mesh limit of the double-dimer correlators and the corresponding CLE _4 correlators are identified in terms of the -functions introduced by Jimbo, Miwa and Ueno [14] in the context of isomonodromic deformations.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

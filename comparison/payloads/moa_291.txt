@@ -1,0 +1,19 @@
+# Object moa:291
+
+unit_type: claim
+cluster_id: manuscript:An-exact-Hausdorff-gauge-for-SLE-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists an exact Hausdorff gauge for SLE traces that yields positive finite Hausdorff measure almost surely.
+
+## Target (publication)
+target_id: 10.1007/s00440-015-0677-x
+
+We compute the almost-sure Hausdorff dimension of the double points of chordal $$\mathrm {SLE}_\kappa $$ for $$\kappa > 4$$ , confirming a prediction of Duplantier–Saleur (1989) for the contours of the FK model. We also compute the dimension of the cut points of chordal $$\mathrm {SLE}_\kappa $$ for $$\kappa > 4$$ as well as analogous dimensions for the radial and whole-plane $$\mathrm {SLE}_\kappa (\rho )$$ processes for $$\kappa > 0$$ . We derive these facts as consequences of a more general result in which we compute the dimension of the intersection of two flow lines of the formal vector field $$e^{ih/\chi }$$ , where h is a Gaussian free field and $$\chi > 0$$ , of different angles with each other and with the domain boundary.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

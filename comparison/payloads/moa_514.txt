@@ -1,0 +1,19 @@
+# Object moa:514
+
+unit_type: claim
+cluster_id: manuscript:The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1: There are no strictly positive \(C^2(\R^n\setminus\{0\})\cap C(\R^n)\) solutions to the Hénon–Lane–Emden system when \((n+A)/(p+1)+(n+B)/(q+1)>n-2\) for all dimensions \(n\ge3\) and real weights \(A,B>-2\).
+
+## Target (publication)
+target_id: 10.1515/ans-2022-0027
+
+Abstract In the present article, we investigate the following Hénon-Lane-Emden elliptic system: − Δ u = ∣ x ∣ a v p , x ∈ R N , − Δ v = ∣ x ∣ b u q , x ∈ R N , \left\{\begin{array}{ll}-\Delta u={| x| }^{a}{v}^{p},& x\in {{\mathbb{R}}}^{N},\\ -\Delta v={| x| }^{b}{u}^{q},& x\in {{\mathbb{R}}}^{N},\end{array}\right. where N ≥ 2 N\ge 2 , p p , q > 0 q\gt 0 , a a , b ∈ R b\in {\mathbb{R}} . We partially prove the Hénon-Lane-Emden conjecture in the case of four and five dimensions. More specifically, we show that there is no nonnegative nontrivial classical solution for the Hénon-Lane-Emden elliptic system when a a ,
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

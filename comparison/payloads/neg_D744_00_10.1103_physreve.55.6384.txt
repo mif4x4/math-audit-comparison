@@ -1,0 +1,18 @@
+# Negative object neg:D744_00:10.1103/physreve.55.6384:7342
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.7342
+
+## Claim text (candidate pool)
+
+We consider the motion of a point particle in right triangular billiards. By considering the global dynamics (when acute angles are not rationally connected to \ensuremath{\pi}), or the discrete reduced dynamics (when acute angles are rational multiples of \ensuremath{\pi}), we find numerical evidence for the conjecture that the motion is ergodic and weakly mixing. These dynamical features are int
+
+## Target
+
+target_id: 10.1103/physreve.55.6384
+
+We consider the motion of a point particle in right triangular billiards. By considering the global dynamics (when acute angles are not rationally connected to \ensuremath{\pi}), or the discrete reduced dynamics (when acute angles are rational multiples of \ensuremath{\pi}), we find numerical evidence for the conjecture that the motion is ergodic and weakly mixing. These dynamical features are intimately related to nontrivial scaling properties of the spectrum of the evolution operator.
+
+---
+License: Apache-2.0. Quoted for review and criticism.

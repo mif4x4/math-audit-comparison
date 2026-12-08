@@ -1,0 +1,26 @@
+{
+ "n_verdicts": 2064,
+ "sum_by_class": 2064,
+ "sum_matches": true,
+ "n_classes": 14,
+ "classes": {
+  "ECHO": 578,
+  "INDEPENDENT": 508,
+  "NO_REFERENCE": 173,
+  "RESOLVED": 145,
+  "PENDING": 120,
+  "KNOWN": 113,
+  "STEP": 113,
+  "OPEN": 80,
+  "FORMAL_LIBRARY": 68,
+  "MISSTATED": 60,
+  "UNRESOLVED": 39,
+  "NOT_A_WORK": 28,
+  "EXCLUDED_1B": 20,
+  "WARMUP": 19
+ },
+ "check": {
+  "verdicts_without_class": 0,
+  "classes_outside_definitions": []
+ }
+}

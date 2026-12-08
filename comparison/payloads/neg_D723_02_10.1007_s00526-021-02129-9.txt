@@ -1,0 +1,16 @@
+# Negative object neg:D723_02:10.1007/s00526-021-02129-9:4481
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4481
+
+## Claim text (candidate pool)
+
+Abstract We consider the torsional rigidity and the principal eigenvalue related to the p-Laplace operator. The goal is to find upper and lower bounds to products of suitable powers of the quantities above in various classes of domains. The limit cases $$p=1$$ p = 1 and $$p=\infty $$ p = ∞ are also analyzed, which amount to consider the Cheeger constant of a domain and functionals involving the di
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

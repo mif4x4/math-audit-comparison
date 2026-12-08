@@ -1,0 +1,16 @@
+# Negative object neg:D013_00:Set.two_lt_ncard:4336
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4336
+
+## Claim text (candidate pool)
+
+Set.two_lt_ncard | theorem | theorem two_lt_ncard (hs : s.Finite := by toFinite_tac) : 2 < s.ncard ↔ ∃ a ∈ s, ∃ b ∈ s, ∃ c ∈ s, a ≠ b ∧ a ≠ c ∧ b ≠ c
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

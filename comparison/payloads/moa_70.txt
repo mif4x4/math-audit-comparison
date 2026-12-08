@@ -1,0 +1,19 @@
+# Object moa:70
+
+unit_type: claim
+cluster_id: manuscript:Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-October-7-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.2 (Goldfeld’s analytic density conjecture). For every elliptic curve E/Q and each j ∈ {0,1}, lim_{X→∞} #{d∈D(X) : a(E(d)) = j} / #D(X) = 1/2.
+
+## Target (publication)
+target_id: 10.1017/fms.2019.9
+
+Given an elliptic curve $E$ over $\mathbb{Q}$ , a celebrated conjecture of Goldfeld asserts that a positive proportion of its quadratic twists should have analytic rank 0 (respectively 1). We show that this conjecture holds whenever $E$ has a rational 3-isogeny. We also prove the analogous result for the sextic twists of $j$ -invariant 0 curves. For a more general elliptic curve $E$ , we show that the number of quadratic twists of $E$ up to twisting discriminant $X$ of analytic rank 0 (respectively 1) is $\gg X/\log ^{5/6}X$ , improving the current best general bound toward Goldfeld’s conjecture due to Ono–Skinner (respectively Perelli–Pomykala). To prove these results, we establish a congruence formula between $p$ -adic logarithms of Heegner points and apply it in the special cases $p=3$ and $p=2$ to construct the desired twists explicitly. As a by-product, we also prove the correspondi [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

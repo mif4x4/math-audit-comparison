@@ -1,0 +1,19 @@
+# Object moa:591
+
+unit_type: claim
+cluster_id: manuscript:Regular-trajectories-pruning-and-quantum-parity-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Constant‑depth quantum circuits with polynomially many qubits cannot compute parity with bounded error.
+
+## Target (publication)
+target_id: 10.1145/3798129.3800922
+
+In this work, we establish the strongest known lower bounds against QAC 0 , while allowing its full power of polynomially many ancillae and gates. Our two main results show that: (1) Depth 3 QAC 0 circuits cannot compute PARITY regardless of size, and require at least Ω(exp(√ n )) many gates to compute MAJORITY. (2) Depth 2 circuits cannot approximate high-influence Boolean functions (e.g., PARITY) with non-negligible advantage, regardless of size. We present new techniques for simulating certain QAC 0 circuits classically in AC 0 to obtain our depth 3 lower bounds. In these results, we relax the output requirement of the quantum circuit to a single bit (i.e., no restrictions on input preservation/reversible computation), making our depth 2 approximation bound stronger than the previous bounds. This also enables us to draw natural comparisons with classical AC 0 circuits, which can compu [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

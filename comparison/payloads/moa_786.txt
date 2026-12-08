@@ -1,0 +1,19 @@
+# Object moa:786
+
+unit_type: claim
+cluster_id: manuscript:Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There is an absolute constant c>0 such that every real zero β∈(0,1) of every primitive nonprincipal real Dirichlet L-function of conductor q≥3 satisfies (1−β)logq≥c.
+
+## Target (publication)
+target_id: 10.5486/pmd.2022.9252
+
+Let $ζ(s)$ be the Riemann zeta function. We prove the statement in the title, which improves a recent result of Rivoal and Zudilin by lowering $69$ to $35$. We also prove that at least one of $β(2),β(4),\ldots,β(10)$ is irrational, where $β(s) = L(s,χ_4)$ and $χ_4$ is the Dirichlet character with conductor $4$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

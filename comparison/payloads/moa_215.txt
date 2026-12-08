@@ -1,0 +1,19 @@
+# Object moa:215
+
+unit_type: claim
+cluster_id: manuscript:A-Cyclic-Polytabloid-Proof-of-Saxls-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every integer \(m\ge 1\) and every partition \(\lambda\vdash N_m\), the Kronecker coefficient \(g(\rho_m,\rho_m,\lambda)>0\).
+
+## Target (publication)
+target_id: 10.2140/pjm.2010.248.31
+
+We give some elementary manifestly positive formulas for the Kronecker products s ( d,d ) ∗ s ( d + k,d − k ) . These formulas demonstrate some fundamental properties of the Kronecker coefficients, and we use them to deduce a number of enumerative and combinatorial results.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

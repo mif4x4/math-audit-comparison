@@ -1,0 +1,16 @@
+# Negative object neg:D127_01:10.1145/73007.73038:5296
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5296
+
+## Claim text (candidate pool)
+
+This paper gives a full characterization of the time needed to compute a Boolean function on a CREW PRAM with an unlimited number of processors. The characterization is given in terms of a new complexity measure of Boolean functions: the “block sensitivity”. This measure is a generalization of the well know “critical sensitivity” measure (see [W], [CDR], [Si]). The block sensitivity is also shown 
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

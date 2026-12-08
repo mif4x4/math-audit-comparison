@@ -1,0 +1,19 @@
+# Object moa:410
+
+unit_type: claim
+cluster_id: manuscript:Existential-universal-real-sentences-in-the-counting-hierarchy-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The level j is independent of input length, variable counts, circuit degrees, and coefficient magnitudes.
+
+## Target (publication)
+target_id: 10.1109/sfcs.1985.49
+
+We present exponential lower bounds on the size of depth-k Boolean circuits for computing certain functions. These results imply that there exists an oracle set A such that, relative to A, all the levels in the polynomial-time hierarchy are distinct, i.e., ΣkP,A is properly contained in Σk+1P,A for all k.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

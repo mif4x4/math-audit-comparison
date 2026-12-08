@@ -1,0 +1,19 @@
+# Object moa:122
+
+unit_type: claim
+cluster_id: manuscript:Bose-Einstein-condensation-at-positive-temperature-in-the-dilute-hard-sphere-gas-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves Bose–Einstein condensation at positive temperature for the dilute hard-sphere gas.
+
+## Target (publication)
+target_id: 10.1007/s00205-020-01489-4
+
+We consider a dilute, homogeneous Bose gas at positive temperature. The system is investigated in the Gross–Pitaevskii limit, where the scattering lengthais so small that the interaction energy is of the same order of magnitude as the spectral gap of the Laplacian, and for temperatures that are comparable to the critical temperature of the ideal gas. We show that the difference between the specific free energy of the interacting system and the one of the ideal gas is to leading order given by $$4 \pi a \left( 2 \varrho ^2 - \varrho _0^2 \right) $$ 4πa2ϱ2-ϱ02 . Here $$\varrho $$ ϱ denotes the density of the system and $$\varrho _0$$ ϱ0 is the expected condensate density of the ideal gas. Additionally, we show that the one-particle density matrix of any approximate minimizer of the Gibbs free energy functional is to leading order given by the one of the ideal gas. This in particular proves [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

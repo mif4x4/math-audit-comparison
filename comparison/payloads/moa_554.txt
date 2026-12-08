@@ -1,0 +1,19 @@
+# Object moa:554
+
+unit_type: claim
+cluster_id: manuscript:SLE3-universality-for-weak-finite-range-Ising-interactions-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1: For sufficiently small weak finite-range Ising interactions preserving square lattice symmetries, the critical spin interface scaling limit is chordal SLE₃ in any bounded Jordan domain with distinct boundary points a,b.
+
+## Target (publication)
+target_id: 10.4007/annals.2010.172.1435
+
+We construct discrete holomorphic fermions in the random cluster Ising model at criticality and show that they have conformally covariant scaling limits (as mesh of the lattice tends to zero). In the sequels those observables are used to construct conformally invariant scaling limits of interfaces and identify those with Schramm’s SLE curves. Though the critical Ising model is often cited as a classical example of conformal invariance, it seems that ours is the first paper where it is actually established.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

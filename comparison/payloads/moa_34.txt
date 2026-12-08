@@ -1,0 +1,19 @@
+# Object moa:34
+
+unit_type: claim
+cluster_id: manuscript:Giglis-distributional-curvature-characterization-of-Alexandrov-spaces-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every integer n≥ 2 and κ∈R , a complete separable metric space is an n‑dimensional Alexandrov space of curvature at least κ if and only if, with reference measure Hⁿ, it is a full‑support RCD((n− 1)κ,n ) space whose distributional sectional curvature is at least κ in Gigli’s original global test classes.
+
+## Target (publication)
+target_id: 10.1016/j.crma.2019.06.003
+
+We show that, on every RCD space, it is possible to introduce, by a distributional-like approach, a Riemann curvature tensor. Since, after the works of Petrunin and Zhang–Zhu, we know that finite dimensional Alexandrov spaces are RCD spaces, our construction applies in particular to the Alexandrov setting. We conjecture that an RCD space is Alexandrov if and only if the sectional curvature – defined in terms of such abstract Riemann tensor – is bounded from below.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

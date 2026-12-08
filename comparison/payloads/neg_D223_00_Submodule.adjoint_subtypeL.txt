@@ -1,0 +1,16 @@
+# Negative object neg:D223_00:Submodule.adjoint_subtypeL:4898
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.4898
+
+## Claim text (candidate pool)
+
+Submodule.adjoint_subtypeL | theorem | theorem _root_.Submodule.adjoint_subtypeL (U : Submodule 𝕜 E) [CompleteSpace U] : U.subtypeL† = orthogonalProjection U
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

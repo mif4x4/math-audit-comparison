@@ -1,0 +1,19 @@
+# Object moa:64
+
+unit_type: claim
+cluster_id: manuscript:Uniform-log-Iitaka-fibrations-and-bounded-moduli-denominators-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For normal projective log canonical pairs over algebraically closed fields of characteristic zero, of fixed dimension d ≥ 5 and with effective boundary coefficients in a fixed finite rational set, one complete rounded pluricanonical system generates the full Iitaka field whenever the Q-Cartier log canonical divisor has nonnegative Kodaira dimension.
+
+## Target (publication)
+target_id: 10.1007/s10240-016-0080-x
+
+For every smooth complex projective variety W of dimension d and nonnegative Kodaira dimension, we show the existence of a universal constant m depending only on d and two natural invariants of the very general fibres of an Iitaka fibration of W such that the pluricanonical system | m K W | defines an Iitaka fibration. This is a consequence of a more general result on polarized adjoint divisors. In order to prove these results we develop a generalized theory of pairs, singularities, log canonical thresholds, adjunction, etc.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

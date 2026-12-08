@@ -1,0 +1,19 @@
+# Object moa:451
+
+unit_type: claim
+cluster_id: manuscript:An-Endpoint-Gradient-Bound-for-the-Centered-Disk-Maximal-Operator-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+||∇Mf||_1 ≤ C||∇f||_1 for every real f∈W^{1,1}(R^2)
+
+## Target (publication)
+target_id: 10.4310/arkiv.2018.v56.n1.a9
+
+It is shown for the non-centered Hardy–Littlewood maximal operator $M$ that ${\lVert DMf \rVert}_1 \: \leq C_n \: {\lVert Df \rVert}_1$ for all radial functions in $W^{1,1} (\mathbb{R}^n)$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

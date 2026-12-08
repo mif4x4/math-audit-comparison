@@ -1,0 +1,19 @@
+# Object moa:870
+
+unit_type: claim
+cluster_id: manuscript:uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every degree d≥1 there exists a finite constant B(d) such that any real planar polynomial vector field of degree at most d has at most B(d) limit cycles in the whole plane.
+
+## Target (publication)
+target_id: 10.11948/2017094
+
+This paper deals with the problem of location and existence of limit cycles for real planar polynomial differential systems. We provide a method to construct Poincaré-Bendixson regions by using transversal curves, that enables us to prove the existence of a limit cycle that has been numerically detected. We apply our results to several known systems, like the Brusselator one or some Liénard systems, to prove the existence of the limit cycles and to locate them very precisely in the phase space. Our method, combined with some other classical tools can be applied to obtain sharp bounds for the bifurcation values of a saddle-node bifurcation of limit cycles, as we do for the Rychkov system.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

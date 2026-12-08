@@ -1,0 +1,19 @@
+# Object moa:803
+
+unit_type: claim
+cluster_id: manuscript:Reconstruction-of-Function-Fields-from-Mod-ell-Milnor-K-Theory-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+It identifies every compatible linear isomorphism and the only ambiguity in the inducing field isomorphism is Frobenius powers in positive characteristic.
+
+## Target (mathlib)
+target_id: RingHom.map_frobenius
+
+RingHom.map_frobenius | theorem | theorem RingHom.map_frobenius : g (frobenius R p x) = frobenius S p (g x)
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

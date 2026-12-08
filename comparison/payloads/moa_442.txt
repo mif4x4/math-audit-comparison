@@ -1,0 +1,19 @@
+# Object moa:442
+
+unit_type: claim
+cluster_id: manuscript:A-superquadratic-separation-between-sensitivity-and-block-sensitivity-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a sequence of functions f with ratio bs(f)/s(f)^2 at least 2^d/(4(d+2)^2) for depth d
+
+## Target (publication)
+target_id: 10.1145/12130.12132
+
+Article Almost optimal lower bounds for small depth circuits Share on Author: J Hastad Applied Mathematics department and Laboratory of Computer Science, MIT Applied Mathematics department and Laboratory of Computer Science, MITView Profile Authors Info & Claims STOC '86: Proceedings of the eighteenth annual ACM symposium on Theory of computingNovember 1986 Pages 6–20https://doi.org/10.1145/12130.12132Online:01 November 1986Publication History 257citation973DownloadsMetricsTotal Citations257Total Downloads973Last 12 Months50Last 6 weeks6 Get Citation AlertsNew Citation Alert added!This alert has been successfully added and will be sent to:You will be notified whenever a record that you have chosen has been cited.To manage your alert preferences, click on the button below.Manage my AlertsNew Citation Alert!Please log in to your account Save to BinderSave to BinderCreate a New BinderNameCa [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

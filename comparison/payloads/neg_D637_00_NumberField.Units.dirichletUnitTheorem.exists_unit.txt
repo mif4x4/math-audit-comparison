@@ -1,0 +1,16 @@
+# Negative object neg:D637_00:NumberField.Units.dirichletUnitTheorem.exists_unit:4313
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4313
+
+## Claim text (candidate pool)
+
+NumberField.Units.dirichletUnitTheorem.exists_unit | theorem | theorem exists_unit (w₁ : InfinitePlace K) : ∃ u : (𝓞 K)ˣ, ∀ w : InfinitePlace K, w ≠ w₁ → Real.log (w u) < 0
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

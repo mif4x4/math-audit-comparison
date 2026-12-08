@@ -1,0 +1,19 @@
+# Object moa:364
+
+unit_type: claim
+cluster_id: manuscript:An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists an infinite finitely presented simple amenable group
+
+## Target (publication)
+target_id: 10.4171/ggd/534
+
+We give new examples of simple finitely generated groups arising from actions of free abelian groups on the Cantor sets. As particular examples, we discuss groups of interval exchange transformations, and a group naturally associatedwith the Penrose tilings. Many groups in this class are amenable.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:1070
+
+unit_type: claim
+cluster_id: manuscript:Equidistribution-of-Primitive-Quartic-Torus-Packets-for-Arbitrary-Orders-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper proves an equidistribution statement for primitive quartic torus packets attached to arbitrary orders.
+
+## Target (publication)
+target_id: 10.1215/00127094-2009-023
+
+We prove results toward the equidistribution of certain families of periodic torus orbits on homogeneous spaces, with particular focus on the case of the diagonal torus acting on quotients of PGLn(R). After attaching to each periodic orbit an integral invariant (the discriminant), our results have the following flavor: certain standard conjectures about the distribution of such orbits hold up to exceptional sets of at most O(Δϵ) orbits of discriminant at most Δ. The proof relies on the well-separatedness of periodic orbits together with measure rigidity for torus actions. We give examples of sequences of periodic orbits of this action that fail to become equidistributed even in higher rank. We also give an application of our results to sharpen a theorem of Minkowski on ideal classes in totally real number fields of cubic and higher degrees
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

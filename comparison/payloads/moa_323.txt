@@ -1,0 +1,19 @@
+# Object moa:323
+
+unit_type: claim
+cluster_id: manuscript:Conformal-Limits-of-Critical-Square-Lattice-Random-Cluster-Interfaces-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Angular transfer estimates are established for critical square-lattice random-cluster interfaces.
+
+## Target (publication)
+target_id: 10.1016/j.crma.2013.12.002
+
+We show how to combine our earlier results to deduce strong convergence of the interfaces in the planar critical Ising model and its random-cluster representation to Schrammʼs SLE curves with parameters κ = 3 and κ = 16 / 3 , respectively.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

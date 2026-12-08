@@ -1,0 +1,19 @@
+# Object moa:1075
+
+unit_type: claim
+cluster_id: manuscript:A-polynomial-time-construction-of-strong-thin-trees-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a simultaneous cost-and-cut rounding corollary with factor 24B for all cuts and total cost.
+
+## Target (publication)
+target_id: 10.1137/s0097539794285983
+
+It is shown that the minimum cut ratio is within a factor of O(log k) of the maximum concurrent flow for k-commodity flow instances with arbitrary capacities and demands. This improves upon the previously best-known bound of O(log 2 k ) and is existentially tight, up to a constant factor. An algorithm for finding a cut with ratio within a factor of O(log k) of the maximum concurrent flow, and thus of the optimal min-cut ratio, is presented.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

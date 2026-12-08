@@ -1,0 +1,16 @@
+# Negative object neg:D083_00:Dilation.ratioHom:6705
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6705
+
+## Claim text (candidate pool)
+
+Dilation.ratioHom | def | @[simps] def ratioHom : (α →ᵈ α) →* ℝ≥0 := ⟨⟨ratio, ratio_one⟩, ratio_mul⟩
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

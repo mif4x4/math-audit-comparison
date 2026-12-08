@@ -1,0 +1,16 @@
+# Negative object neg:D623_00:eventually_norm_pow_le:6714
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6714
+
+## Claim text (candidate pool)
+
+eventually_norm_pow_le | theorem | theorem eventually_norm_pow_le (a : α) : ∀ᶠ n : ℕ in atTop, ‖a ^ n‖ ≤ ‖a‖ ^ n
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

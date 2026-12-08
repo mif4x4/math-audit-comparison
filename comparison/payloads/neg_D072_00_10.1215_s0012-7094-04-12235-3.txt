@@ -1,0 +1,16 @@
+# Negative object neg:D072_00:10.1215/s0012-7094-04-12235-3:7786
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7787
+
+## Claim text (candidate pool)
+
+All the results in this paper are conditional on the Riemann hypothesis for the $L$-functions of elliptic curves. Under this assumption, we show that the average analytic rank of all elliptic curves over $\mathbb{Q}$ is at most 2, thereby improving a result of Brumer [2]. We also show that the average within any family of quadratic twists is at most $3/2$, improving a result of Goldfeld [3]. A thi
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

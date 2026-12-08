@@ -1,0 +1,19 @@
+# Object moa:459
+
+unit_type: claim
+cluster_id: manuscript:Constant-factor-hardness-of-directed-feedback-vertex-set-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every fixed real A≥1, approximating minimum directed feedback vertex set within factor A on unweighted digraphs is NP-hard.
+
+## Target (publication)
+target_id: 10.4086/toc.2016.v012a006
+
+The Feedback Vertex Set problem (FVS), where the goal is to find a small subset of vertices that intersects every cycle in an input directed graph, is among the fundamental problems whose approximability is not well understood. One can efficiently find an $\widetilde{O}(\log n)$-factor approximation, and efficient constant-factor approximation is ruled out under the Unique Games Conjecture (UGC). We give a simpler proof that Feedback Vertex Set is hard to approximate within any constant factor, assuming UGC.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

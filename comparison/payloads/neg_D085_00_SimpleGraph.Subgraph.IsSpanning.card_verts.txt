@@ -1,0 +1,16 @@
+# Negative object neg:D085_00:SimpleGraph.Subgraph.IsSpanning.card_verts:6611
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6611
+
+## Claim text (candidate pool)
+
+SimpleGraph.Subgraph.IsSpanning.card_verts | theorem | theorem IsSpanning.card_verts [Fintype V] {G' : Subgraph G} [Fintype G'.verts] (h : G'.IsSpanning) : G'.verts.toFinset.card = Fintype.card V
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

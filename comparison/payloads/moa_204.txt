@@ -1,0 +1,19 @@
+# Object moa:204
+
+unit_type: claim
+cluster_id: manuscript:Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The generalized amplitude-damping channel exhibits additivity when composed with finite-dimensional channels.
+
+## Target (publication)
+target_id: 10.1063/1.1500791
+
+Additivity of the Holevo capacity is proved for product channels, under the condition that one of the channels is a unital qubit channel, with the other completely arbitrary. As a byproduct this proves that the Holevo bound is the classical information capacity of such qubit channels, and provides an explicit formula for this classical capacity. Additivity of minimal entropy and multiplicativity of p-norms are also proved under the same assumptions. The proof relies on a new bound for the p-norm of an output state from the half-noisy phase-damping channel.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

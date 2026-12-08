@@ -1,0 +1,19 @@
+# Object moa:1088
+
+unit_type: claim
+cluster_id: manuscript:Conditional-good-minimal-models-for-compact-Kahler-fourfolds-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+It shows that after passing to a common resolution the adjoint K_X+B is nef and then semiample.
+
+## Target (publication)
+target_id: 10.1215/s0012-7094-00-10237-2
+
+Let (X, ∆) be a proper semi log canonical threefold with K X + ∆ nef.Then K X + ∆ is semi-ample.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

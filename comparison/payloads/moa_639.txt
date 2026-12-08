@@ -1,0 +1,19 @@
+# Object moa:639
+
+unit_type: claim
+cluster_id: manuscript:Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Every invertible mixing probability-preserving transformation is mixing of every finite order.
+
+## Target (publication)
+target_id: 10.1017/s0143385700004090
+
+Suppose that (X, ℬ, μ) is a probability measure space and T is an invertible measure perserving transformation of (X, ℬ, μ). T is called weakly mixing if for any two sets A1A2 ∈ ℬ one has:
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

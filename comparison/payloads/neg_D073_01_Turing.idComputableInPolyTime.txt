@@ -1,0 +1,16 @@
+# Negative object neg:D073_01:Turing.idComputableInPolyTime:6840
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.684
+
+## Claim text (candidate pool)
+
+Turing.idComputableInPolyTime | def | def idComputableInPolyTime {α : Type} (ea : FinEncoding α) : @TM2ComputableInPolyTime α α ea ea id where tm := idComputer ea inputAlphabet := Equiv.cast rfl outputAlphabet := Equiv.cast rfl time := 1 outputsFun _ := { steps := 1 evals_in_steps := rfl steps_le_m := by simp only [Polynomial.eval_one, le_refl] }
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

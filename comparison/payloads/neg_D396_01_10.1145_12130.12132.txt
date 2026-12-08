@@ -1,0 +1,16 @@
+# Negative object neg:D396_01:10.1145/12130.12132:5949
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5949
+
+## Claim text (candidate pool)
+
+Article Almost optimal lower bounds for small depth circuits Share on Author: J Hastad Applied Mathematics department and Laboratory of Computer Science, MIT Applied Mathematics department and Laboratory of Computer Science, MITView Profile Authors Info & Claims STOC '86: Proceedings of the eighteenth annual ACM symposium on Theory of computingNovember 1986 Pages 6–20https://doi.org/10.1145/12130.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

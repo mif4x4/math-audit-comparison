@@ -1,0 +1,19 @@
+# Object moa:493
+
+unit_type: claim
+cluster_id: manuscript:Weak-Hessian-bounds-along-every-geodesic-in-RCD-spaces-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+A weak Hessian bound on a function \(F\) in an \(\RCD(K,N)\) space implies the distributional inequality \((F\circ\sigma)''\le\ell^2G\circ\sigma\) along every minimizing geodesic \(\sigma\).
+
+## Target (publication)
+target_id: 10.1007/s00526-026-03367-5
+
+We use a Korevaar-style maximum principle approach to show the following: Fixing a $$C^{2}$$ C 2 bound on the log densities of a set of smooth measures, there is a quantifiably-sized Wasserstein neighborhood over which all pairs of such measures will enjoy smooth optimal transport. We do this in spite of unhelpful MTW curvature, by showing that when the gradient of the Kantorovich potential is small enough, the Hessian “bound" places the Hessian in one of two disconnected regions, one bounded and the other unbounded. Tracking the estimate along a continuity path which starts in the bounded region, we conclude the Hessian must stay bounded.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

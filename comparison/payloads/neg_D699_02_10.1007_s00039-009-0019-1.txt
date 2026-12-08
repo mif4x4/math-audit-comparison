@@ -1,0 +1,16 @@
+# Negative object neg:D699_02:10.1007/s00039-009-0019-1:5107
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5107
+
+## Claim text (candidate pool)
+
+We prove existence and uniqueness of foliations by stable spheres with constant mean curvature for 3-manifolds which are asymptotic to anti-de Sitter–Schwarzschild metrics with positive mass. These metrics arise naturally as spacelike timeslices for solutions of the Einstein equation with a negative cosmological constant.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

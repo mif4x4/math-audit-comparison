@@ -1,0 +1,19 @@
+# Object moa:927
+
+unit_type: claim
+cluster_id: manuscript:Unrestricted-pro-modularity-at-the-prime-two-October-6-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The theorem allows auxiliary odd primes in the level and includes scalar or reducible residual representations.
+
+## Target (mathlib)
+target_id: IsCyclotomicExtension.Rat.discr_odd_prime'
+
+IsCyclotomicExtension.Rat.discr_odd_prime' | theorem | theorem discr_odd_prime' [IsCyclotomicExtension {p} ℚ K] (hζ : IsPrimitiveRoot ζ p) (hodd : p ≠ 2) : discr ℚ (hζ.subOnePowerBasis ℚ).basis = (-1) ^ (((p : ℕ) - 1) / 2) * p ^ ((p : ℕ) - 2)
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

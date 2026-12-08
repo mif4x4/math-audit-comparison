@@ -1,0 +1,19 @@
+# Object moa:375
+
+unit_type: claim
+cluster_id: manuscript:Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a jointly real-analytic family of strictly convex caustics whose zero leaf is the boundary and whose positive leaves fill a relatively open physical collar near it.
+
+## Target (publication)
+target_id: 10.1017/s0143385700001681
+
+Consider the billiard ball problem in an open, convex, bounded region of the plane whose boundary is C2 and has at least one point of zero curvature. Then there are trajectories which come arbitrarily close to being positively tangent to the boundary and also come arbitrarily close to being negatively tangent to the boundary.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

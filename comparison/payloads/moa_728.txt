@@ -1,0 +1,19 @@
+# Object moa:728
+
+unit_type: claim
+cluster_id: manuscript:Maximal-multipoint-Seshadri-constants-in-positive-characteristic-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For an ample line bundle L on a smooth integral projective variety X over an algebraically closed field of positive characteristic, with dim X = n ≥ 3, there exists an integer r0 such that for every integer r ≥ r0 the ordinary multipoint Seshadri constant at the geometric generic tuple equals (L^n / r)^{1/n}.
+
+## Target (publication)
+target_id: 10.4310/jdg/1214457231
+
+Let $L$ be a nef line bundle on a smooth complex projective variety $X$ of dimension $n$. Demailly has introduced a very interesting invariant --- the Seshadri constant $ε(L,x)$ --- which in effect measures how positive $L$ is locally near a given point $x \in X$. For instance, Seshadri's criterion for ampleness may be phrased as stating that $L$ is ample if and only if there exists a positive number $e > 0$ such that $ε(L,x) > e$ for all $x \in X$, and if $L$ is VERY ample, then $ε(L,x) \ge 1$ for every $x$. We prove the somewhat surprising result that in each dimension $n$ there is a uniform lower bound on the Seshadri constant of an ample line bundle $L$ at a very general point of $X$. Specifically, $ε(L,x) \ge (1/n) $ for all $x \in X$ outside the union of countably many proper subvarieties of $X$. Examples of Miranda show that there cannot exist a bound (independent of $X$ and $L$) [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

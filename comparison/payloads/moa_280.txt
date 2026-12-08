@@ -1,0 +1,19 @@
+# Object moa:280
+
+unit_type: claim
+cluster_id: manuscript:Generalized-Cartan-Hadamard-isoperimetry-and-Euclidean-equality-rigidity-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+If a bounded set attains the Euclidean isoperimetric inequality, its interior metric must be isometric to a round Euclidean ball.
+
+## Target (mathlib)
+target_id: exists_homeomorph_image_interior_closure_frontier_eq_unitBall
+
+exists_homeomorph_image_interior_closure_frontier_eq_unitBall | theorem | theorem exists_homeomorph_image_interior_closure_frontier_eq_unitBall {s : Set E} (hc : Convex ℝ s) (hne : (interior s).Nonempty) (hb : IsBounded s) : ∃ h : E ≃ₜ E, h '' interior s = ball 0 1 ∧ h '' closure s = closedBall 0 1 ∧ h '' frontier s = sphere 0 1
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

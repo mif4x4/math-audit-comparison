@@ -1,0 +1,16 @@
+# Negative object neg:D640_02:NumberField.InfinitePlace.card_isUnramified_compl:5643
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5643
+
+## Claim text (candidate pool)
+
+NumberField.InfinitePlace.card_isUnramified_compl | lemma | lemma card_isUnramified_compl [NumberField k] [IsGalois k K] : Finset.card (univ.filter <| IsUnramified k (K := K))ᶜ = Finset.card (univ.filter <| IsUnramifiedIn K (k := k))ᶜ * (finrank k K / 2) := by letI := Module.Finite.of_restrictScalars_finite ℚ k K rw [← IsGalois.card_aut_eq_finrank, Finset.card_eq_sum_card_fiberwise (f := (comap · 
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

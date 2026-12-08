@@ -1,0 +1,16 @@
+# Negative object neg:D196_00:HomologicalComplex.cylinder:4397
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4397
+
+## Claim text (candidate pool)
+
+HomologicalComplex.cylinder | abbrev | noncomputable abbrev cylinder := homotopyCofiber (biprod.lift (𝟙 K) (-𝟙 K))
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

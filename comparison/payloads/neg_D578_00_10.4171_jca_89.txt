@@ -1,0 +1,16 @@
+# Negative object neg:D578_00:10.4171/jca/89:6582
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6582
+
+## Claim text (candidate pool)
+
+Let k be a division ring and let G be either a torsion-free virtually compact special group or a finitely generated torsion-free 3 -manifold group. We embed the group algebra kG in a division ring and prove that the embedding is Hughes-free whenever G is locally indicable. In particular, we prove that Kaplansky’s Zero Divisor Conjecture holds for all group algebras of torsion-free 3 -manifold grou
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

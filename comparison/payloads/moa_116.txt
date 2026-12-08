@@ -1,0 +1,19 @@
+# Object moa:116
+
+unit_type: claim
+cluster_id: manuscript:Commuting-Division-Coefficient-Forms-and-the-Artinian-Eisenbud-Green-Harris-Conjecture-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The Artinian Eisenbud–Green–Harris (EGH) conjecture is true over the complex numbers for arbitrary degrees.
+
+## Target (publication)
+target_id: 10.1090/s0002-9939-2014-12216-7
+
+It has been conjectured by Eisenbud, Green and Harris that if $I$ is a homogeneous ideal in $k[x_1,\dots ,x_n]$ containing a regular sequence $f_1,\dots ,f_n$ of degrees $\deg (f_i)=a_i$, where $2\leq a_1\leq \cdots \leq a_n$, then there is a homogeneous ideal $J$ containing $x_1^{a_1},\dots ,x_n^{a_n}$ with the same Hilbert function. In this paper we prove the Eisenbud-Green-Harris Conjecture when $f_i$ splits into linear factors for all $i$.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

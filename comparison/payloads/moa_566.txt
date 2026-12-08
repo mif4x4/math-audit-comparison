@@ -1,0 +1,19 @@
+# Object moa:566
+
+unit_type: claim
+cluster_id: manuscript:Quantitative-Near-Kerr-Evolution-and-Generic-C2-Future-Inextendibility-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper shows that the interior of subextremal Kerr black holes develops weak null singularities under small perturbations
+
+## Target (publication)
+target_id: 10.1007/s00222-025-01387-0
+
+We prove the $C^{0,1}_{\mathrm{loc}}$ C loc 0 , 1 -inextendibility of weak null singularities without any symmetry assumptions. The proof introduces a new strategy to infer $C^{0,1}_{\mathrm{loc}}$ C loc 0 , 1 -inextendibility from the blow-up of curvature. The assumed blow-up is expected to be satisfied for weak null singularities in the interior of generic rotating black holes. Thus, we expect the result presented here to directly contribute to the resolution of the $C^{0,1}_{\mathrm{loc}}$ C loc 0 , 1 -formulation of the strong cosmic censorship conjecture in a neighbourhood of subextremal Kerr.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

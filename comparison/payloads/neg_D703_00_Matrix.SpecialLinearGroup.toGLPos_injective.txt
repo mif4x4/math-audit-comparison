@@ -1,0 +1,16 @@
+# Negative object neg:D703_00:Matrix.SpecialLinearGroup.toGLPos_injective:5434
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5434
+
+## Claim text (candidate pool)
+
+Matrix.SpecialLinearGroup.toGLPos_injective | theorem | theorem toGLPos_injective : Function.Injective (toGLPos : SpecialLinearGroup n R → GLPos n R)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

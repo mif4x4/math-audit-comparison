@@ -1,0 +1,16 @@
+# Negative object neg:D298_01:lowerBounds_mono_set:6552
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6552
+
+## Claim text (candidate pool)
+
+lowerBounds_mono_set | theorem | theorem lowerBounds_mono_set ⦃s t : Set α⦄ (hst : s ⊆ t) : lowerBounds t ⊆ lowerBounds s
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

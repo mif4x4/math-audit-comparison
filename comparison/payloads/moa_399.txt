@@ -1,0 +1,19 @@
+# Object moa:399
+
+unit_type: claim
+cluster_id: manuscript:Fixed-energy-universality-for-weak-Anderson-disorder-on-random-regular-graphs-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Fixed-energy bulk universality holds for the Anderson model on random regular graphs of degree d≥3 under sufficiently weak positive disorder w.
+
+## Target (publication)
+target_id: 10.1007/s00220-019-03345-3
+
+We study the adjacency matrices of random d-regular graphs with large but fixed degree d. In the bulk of the spectrum $${[-2\sqrt{d-1}+\varepsilon, 2\sqrt{d-1}-\varepsilon]}$$ down to the optimal spectral scale, we prove that the Green’s functions can be approximated by those of certain infinite tree-like (few cycles) graphs that depend only on the local structure of the original graphs. This result implies that the Kesten–McKay law holds for the spectral density down to the smallest scale and the complete delocalization of bulk eigenvectors. Our method is based on estimating the Green’s function of the adjacency matrices and a resampling of the boundary edges of large balls in the graphs.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

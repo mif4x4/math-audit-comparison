@@ -1,0 +1,19 @@
+# Object moa:1013
+
+unit_type: claim
+cluster_id: manuscript:Finite-Smith-Toda-Complexes-at-Varying-Primes-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every integer n≥0 there exist a prime p and a finite p-local spectrum X with BP_*X≅BP_*/(p,v_1,...,v_n) as graded BP_*BP-comodules, with the canonical quotient coaction and generator in degree zero.
+
+## Target (publication)
+target_id: 10.1007/s00209-026-04032-5
+
+When p is an odd prime, we prove that the $$\mathbb {F}_p$$ F p -cohomology of $$\textrm{BP}\langle n\rangle $$ BP ⟨ n ⟩ as a module over the Steenrod algebra determines the p -local spectrum $$\textrm{BP}\langle n\rangle $$ BP ⟨ n ⟩ . In particular, we prove that the p -local spectrum $$\textrm{BP}\langle n\rangle $$ BP ⟨ n ⟩ only depends on its p -completion $$\textrm{BP}\langle n\rangle _p^\wedge $$ BP ⟨ n ⟩ p ∧ . As a corollary, this proves that the p -local homotopy type of $$\textrm{BP}\langle n\rangle $$ BP ⟨ n ⟩ does not depend on the ideal by which we take the quotient of $$\textrm{BP}$$ BP . In the course of the argument, we show that there is a vanishing line for odd degree classes in the Adams spectral sequence for endomorphisms of $$\textrm{BP}\langle n\rangle $$ BP ⟨ n ⟩ . We also prove that there are enough endomorphisms of $$\textrm{BP}\langle n\rangle $$ BP ⟨ n ⟩ in a su [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

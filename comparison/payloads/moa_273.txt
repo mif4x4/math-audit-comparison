@@ -1,0 +1,19 @@
+# Object moa:273
+
+unit_type: claim
+cluster_id: manuscript:An-explicit-exact-Hausdorff-gauge-for-SLE-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The gauge \(h(r)=r^d(\log\log(1/r))^{(2-d)/2}\) gives finite positive measure to every nontrivial compact segment of chordal \(\mathrm{SLE}_\kappa\) for \(0<\kappa<8\).
+
+## Target (publication)
+target_id: 10.1214/25-aop1768
+
+We find optimal (up to constant) bounds for the following measures for the regularity of the Schramm–Loewner evolution (SLE): variation regularity, modulus of continuity and law of the iterated logarithm. For the latter two, we consider the SLE with its natural parametrization. More precisely, denoting by d∈(0,2] the dimension of the curve, we show the following: 1. The optimal ψ-variation is ψ(x)=xd(loglogx−1)−(d−1) in the sense that η is a.s. of finite ψ-variation for this ψ and not for any function decaying more slowly as x↓0. 2. The optimal modulus of continuity is ω(s)=cs1/d(logs−1)1−1/d, that is, for some random c>0 we have |η(t)−η(s)|≤ω(t−s) a.s., while this does not hold for any function ω decaying faster as s↓0. 3. lim supt↓0|η(t)|(t1/d(loglogt−1)1−1/d)−1 is a.s. equal to a deterministic constant in (0,∞). We also show that the natural parametrization of SLE is given by the fine [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

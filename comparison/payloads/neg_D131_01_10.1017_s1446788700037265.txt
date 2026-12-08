@@ -1,0 +1,16 @@
+# Negative object neg:D131_01:10.1017/s1446788700037265:6262
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6262
+
+## Claim text (candidate pool)
+
+For a module M Over an Artin algebra R, we discuss the question of whether the Yoneda extension algebra Ext (M, M) is finitely generated as an algebra. We give an answer for bounded modules M. (These are modules whose syzygies have direct summands of bounded lengths.)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

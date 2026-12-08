@@ -1,0 +1,16 @@
+# Negative object neg:D557_01:Metric.ball_subset_closedBall:6973
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6973
+
+## Claim text (candidate pool)
+
+Metric.ball_subset_closedBall | theorem | theorem ball_subset_closedBall : ball x ε ⊆ closedBall x ε
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

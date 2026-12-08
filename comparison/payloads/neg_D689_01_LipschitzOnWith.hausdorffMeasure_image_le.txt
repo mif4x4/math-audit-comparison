@@ -1,0 +1,16 @@
+# Negative object neg:D689_01:LipschitzOnWith.hausdorffMeasure_image_le:6102
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6103
+
+## Claim text (candidate pool)
+
+LipschitzOnWith.hausdorffMeasure_image_le | theorem | theorem hausdorffMeasure_image_le (h : LipschitzOnWith K f s) {d : ℝ} (hd : 0 ≤ d) : μH[d] (f '' s) ≤ (K : ℝ≥0∞) ^ d * μH[d] s
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

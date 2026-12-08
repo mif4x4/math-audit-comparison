@@ -1,0 +1,16 @@
+# Negative object neg:D692_00:CategoryTheory.Triangulated.TStructure:6282
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.6282
+
+## Claim text (candidate pool)
+
+CategoryTheory.Triangulated.TStructure | structure | structure TStructure where LE (n : ℤ) : C → Prop GE (n : ℤ) : C → Prop LE_closedUnderIsomorphisms (n : ℤ) : ClosedUnderIsomorphisms (LE n) := by infer_instance GE_closedUnderIsomorphisms (n : ℤ) : ClosedUnderIsomorphisms (GE n) := by infer_instance LE_shift (n a n' : ℤ) (h : a + n' = n) (X : C) (hX : LE n X) : LE n' (X⟦a⟧) GE_shift (n a n' : ℤ) 
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

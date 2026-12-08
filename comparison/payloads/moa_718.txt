@@ -1,0 +1,19 @@
+# Object moa:718
+
+unit_type: claim
+cluster_id: manuscript:Quantum-Depletion-for-Fixed-Bounded-Repulsive-Potentials-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem: For a 3D Bose gas with fixed bounded nonnegative radial interaction of finite range and positive scattering length \(a\), the thermodynamic limit at each fixed density (before the dilute limit) yields that every thermodynamic accumulation value fraction outside the constant mode satisfies \(\frac{8}{3\sqrt{\pi}}\sqrt{\rho a^3}+o(\sqrt{\rho a^3})\) as \(\rho\downarrow 0\).
+
+## Target (publication)
+target_id: 10.1017/fms.2021.66
+
+Abstract We establish an upper bound for the ground state energy per unit volume of a dilute Bose gas in the thermodynamic limit, capturing the correct second-order term, as predicted by the Lee–Huang–Yang formula. This result was first established in [20] by H.-T. Yau and J. Yin. Our proof, which applies to repulsive and compactly supported $V \in L^3 (\mathbb {R}^3)$ , gives better rates and, in our opinion, is substantially simpler.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

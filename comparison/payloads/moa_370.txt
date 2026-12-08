@@ -1,0 +1,19 @@
+# Object moa:370
+
+unit_type: claim
+cluster_id: manuscript:A-doubling-Hilbert-subset-with-no-finite-dimensional-bi-Lipschitz-embedding-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There is a fixed subset S of real l2, with its induced Hilbert distance, whose doubling constant is at most 76800 and which admits no bi-Lipschitz embedding into R^k for any positive integer k at any finite distortion.
+
+## Target (publication)
+target_id: 10.4171/rmi/706
+
+It is shown that for every K>0 and \varepsilon\in (0,1/2) there exist N=N(K)\in \mathbb{N} and D=D(K,\varepsilon)\in (1,\infty) with the following properties. For every metric space (X,d) with doubling constant at most K , the metric space (X,d^{1-\varepsilon}) admits a bi-Lipschitz embedding into \mathbb{R}^N with distortion at most D . The classical Assouad embedding theorem makes the same assertion, but with N\to \infty as \varepsilon\to 0 .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

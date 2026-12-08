@@ -1,0 +1,19 @@
+# Object moa:938
+
+unit_type: claim
+cluster_id: manuscript:Natural-Occupation-Measures-for-Critical-Square-Lattice-FK-Interfaces-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every fixed cluster weight q in [1,4), the rescaled counting measure of a critical square-lattice FK interface converges to the d-dimensional Minkowski-content measure of its chordal SLE_kappa limit.
+
+## Target (publication)
+target_id: 10.1007/s00440-024-01269-1
+
+Abstract We find the scaling limits of a general class of boundary-to-boundary connection probabilities and multiple interfaces in the critical planar FK-Ising model, thus verifying predictions from the physics literature. We also discuss conjectural formulas using Coulomb gas integrals for the corresponding quantities in general critical planar random-cluster models with cluster-weight $${q \in [1,4)}$$ q ∈ [ 1 , 4 ) . Thus far, proofs for convergence, including ours, rely on discrete complex analysis techniques and are beyond reach for other values of q than the FK-Ising model ( $$q=2$$ q = 2 ). Given the convergence of interfaces, the conjectural formulas for other values of q could be verified similarly with relatively minor technical work. The limit interfaces are variants of $$\text {SLE}_\kappa $$ SLE κ curves (with $$\kappa = 16/3$$ κ = 16 / 3 for $$q=2$$ q = 2 ). Their partition [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

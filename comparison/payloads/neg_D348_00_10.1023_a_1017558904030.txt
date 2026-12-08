@@ -1,0 +1,16 @@
+# Negative object neg:D348_00:10.1023/a:1017558904030:5449
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5449
+
+## Claim text (candidate pool)
+
+We study the moment map associated to the cotangent bundle of the space of representations of a quiver, determining when it is flat, and giving a stratification of its Marsden–Weinstein reductions. In order to do this we determine the possible dimension vectors of simple representations of deformed preprojective algebras. In an appendix we use deformed preprojective algebras to give a simple proof
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

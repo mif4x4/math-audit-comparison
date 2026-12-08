@@ -1,0 +1,19 @@
+# Object moa:644
+
+unit_type: claim
+cluster_id: manuscript:The-second-Kahn-Kalai-conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The threshold is within a universal logarithmic factor of the graph expectation threshold.
+
+## Target (publication)
+target_id: 10.37236/12611
+
+A conjecture of Talagrand (2010) states that the so-called expectation and fractional expectation thresholds are always within at most some constant factor from each other. The expectation threshold $q$ for an increasing class $\mathcal{F}\subseteq 2^X$ allows to locate the threshold for $\mathcal{F}$ within a logarithmic factor. The same holds for the fractional expectation threshold $q_f$. These are important breakthrough results of Park and Pham (2022), resp. Frankston, Kahn, Narayanan and Park (2019). We will survey what is known about the relation between $q$ and $q_f$ and prove some further special cases of Talagrand’s conjecture.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

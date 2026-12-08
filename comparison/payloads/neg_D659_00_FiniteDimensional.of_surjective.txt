@@ -1,0 +1,16 @@
+# Negative object neg:D659_00:FiniteDimensional.of_surjective:7734
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7734
+
+## Claim text (candidate pool)
+
+FiniteDimensional.of_surjective | theorem | theorem of_surjective (f : V →ₗ[K] V₂) (w : Function.Surjective f) [FiniteDimensional K V] : FiniteDimensional K V₂
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

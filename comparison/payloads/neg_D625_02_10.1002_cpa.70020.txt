@@ -1,0 +1,16 @@
+# Negative object neg:D625_02:10.1002/cpa.70020:4280
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.428
+
+## Claim text (candidate pool)
+
+Abstract We study isoperimetric inequalities on “slabs”, namely weighted Riemannian manifolds obtained as the product of the uniform measure on a finite length interval with a codimension‐one base. As our two main applications, we consider the case when the base is the flat torus and the standard Gaussian measure on . The isoperimetric conjecture on the three‐dimensional cube predicts that minimiz
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

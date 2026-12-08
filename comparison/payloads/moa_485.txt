@@ -1,0 +1,19 @@
+# Object moa:485
+
+unit_type: claim
+cluster_id: manuscript:Finite-Circle-Obstructions-Binary-Codes-and-Histogram-Embeddings-for-Edit-Distance-September-27-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every sufficiently large length cap d and every finite alphabet of size at least two, the optimal l1 distortion E_Sigma(d) lies between exp(c sqrt(log d log log d)) and exp(C sqrt(log d log log d)).
+
+## Target (publication)
+target_id: 10.1145/1284320.1284322
+
+We show that {0, 1} d endowed with edit distance embeds into ℓ 1 with distortion 2 O (√log d log log d ). We further show efficient implementation of the embedding that yield solutions to various computational problems involving edit distance. These include sketching, communication complexity, nearest neighbor search. For all these problems, we improve upon previous bounds.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

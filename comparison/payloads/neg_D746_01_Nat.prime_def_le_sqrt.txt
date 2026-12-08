@@ -1,0 +1,16 @@
+# Negative object neg:D746_01:Nat.prime_def_le_sqrt:6522
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6522
+
+## Claim text (candidate pool)
+
+Nat.prime_def_le_sqrt | theorem | theorem prime_def_le_sqrt {p : ℕ} : Prime p ↔ 2 ≤ p ∧ ∀ m, 2 ≤ m → m ≤ sqrt p → ¬m ∣ p
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

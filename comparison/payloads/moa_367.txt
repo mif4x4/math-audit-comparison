@@ -1,0 +1,19 @@
+# Object moa:367
+
+unit_type: claim
+cluster_id: manuscript:A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There is a dimension-independent Poincaré inequality for the zero-field Sherrington–Kirkpatrick Gibbs law at every fixed inverse temperature β<1.
+
+## Target (publication)
+target_id: 10.2140/pmp.2024.5.131
+
+We show that the two point correlation matrix $ \textbf{M}= (\langle σ_i σ_j\rangle)_{1\leq i,j\leq N} $ of the Sherrington-Kirkpatrick model with zero external field satisfies \[ \lim_{N\to\infty} \| \textbf{M} - ( 1+β^2 - β\textbf{G})^{-1} \|_{\text{op}} =0 \] in probability, in the full high temperature regime $β< 1$. Here, $\textbf{G}$ denotes the GOE interaction matrix of the model.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

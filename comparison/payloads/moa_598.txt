@@ -1,0 +1,19 @@
+# Object moa:598
+
+unit_type: claim
+cluster_id: manuscript:Strong-diffeomorphic-approximation-in-three-dimensions-for-p-gt-2-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any bounded domains \(\Omega,\Lambda\subset\R^3\) and homeomorphism \(f:\Omega\to\Lambda\) in \(W^{1,p}(\Omega;\R^3)\) with \(2<p<\infty\), there exists a sequence of smooth diffeomorphisms \(f_j:\Omega\to\Lambda\) that strongly approximate \(f\) in the \(W^{1,p}\) norm.
+
+## Target (publication)
+target_id: 10.1007/s12220-026-02398-w
+
+Given any f , a locally finitely piecewise affine homeomorphism of $$\Omega \subset \mathbb {R}^d$$ Ω ⊂ R d onto $$\Delta \subset \mathbb {R}^d$$ Δ ⊂ R d (for $$d=3, 4$$ d = 3 , 4 ) such that $$f\in W^{1,p}(\Omega , \mathbb {R}^d)$$ f ∈ W 1 , p ( Ω , R d ) and $$f^{-1}\in W^{1,q}(\Delta , \mathbb {R}^d)$$ f - 1 ∈ W 1 , q ( Δ , R d ) , $$1\le p,q < \infty $$ 1 ≤ p , q < ∞ and any $$\varepsilon >0$$ ε > 0 we construct a diffeomorphism $$\tilde{f}$$ f ~ such that $$\begin{aligned} \Vert f-\tilde{f}\Vert _{W^{1,p}(\Omega ,\mathbb {R}^d)} + \Vert f^{-1}-\tilde{f}^{-1}\Vert _{W^{1,q}(\Delta ,\mathbb {R}^d)} < \varepsilon . \end{aligned}$$ ‖ f - f ~ ‖ W 1 , p ( Ω ,
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

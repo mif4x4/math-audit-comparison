@@ -1,0 +1,16 @@
+# Negative object neg:D731_00:SimpleGraph.Partitionable:7551
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7551
+
+## Claim text (candidate pool)
+
+SimpleGraph.Partitionable | def | def Partitionable (n : ℕ) : Prop := ∃ P : G.Partition, P.PartsCardLe n
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

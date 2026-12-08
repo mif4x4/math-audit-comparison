@@ -1,0 +1,19 @@
+# Object moa:503
+
+unit_type: claim
+cluster_id: manuscript:Vanishing-of-higher-bounded-Hochschild-cohomology-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For any complex von Neumann algebra \(M\) and every integer \(k\geq2\), the Hochschild cohomology group \(H_b^k(M,M)\) vanishes.
+
+## Target (publication)
+target_id: 10.7153/oam-09-31
+
+In this paper, Property for a type II 1 von Neumann algebra is introduced as a generalization of Murray and von Neumann's Property for a type II 1 factor. The main result of this paper is that if a type II 1 von Neumann algebra M with separable predual has Property , then the continuous Hochschild cohomology group H k (M ,M ) vanishes for every k 2 . This gives a generalization of an earlier result in [4].
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

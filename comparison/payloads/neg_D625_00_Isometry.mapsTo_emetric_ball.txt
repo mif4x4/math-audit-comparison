@@ -1,0 +1,16 @@
+# Negative object neg:D625_00:Isometry.mapsTo_emetric_ball:5328
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5328
+
+## Claim text (candidate pool)
+
+Isometry.mapsTo_emetric_ball | theorem | theorem mapsTo_emetric_ball (hf : Isometry f) (x : α) (r : ℝ≥0∞) : MapsTo f (EMetric.ball x r) (EMetric.ball (f x) r)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

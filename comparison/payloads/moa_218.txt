@@ -1,0 +1,19 @@
+# Object moa:218
+
+unit_type: claim
+cluster_id: manuscript:A-Cyclic-Polytabloid-Proof-of-Saxls-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The tensor square of the staircase representation contains every irreducible representation of the symmetric group \(S_{N_m}\).
+
+## Target (publication)
+target_id: 10.4153/cjm-1954-030-1
+
+Each irreducible representation [λ] of the symmetric group S n may be identified by a partition [λ] of n into non-negative integral parts λ 1 ≥ λ 2 ≥ … λ n ≥ 0, of which the first λ' j parts are ≥ j , or by a right (Young) diagram also called [λ], that contains λ i nodes in its ith row and λ' j nodes in its jth column.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

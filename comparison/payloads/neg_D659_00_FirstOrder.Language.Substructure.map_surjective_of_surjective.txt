@@ -1,0 +1,16 @@
+# Negative object neg:D659_00:FirstOrder.Language.Substructure.map_surjective_of_surjective:7607
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7607
+
+## Claim text (candidate pool)
+
+FirstOrder.Language.Substructure.map_surjective_of_surjective | theorem | theorem map_surjective_of_surjective : Function.Surjective (map f)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

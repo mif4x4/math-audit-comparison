@@ -1,0 +1,19 @@
+# Object moa:813
+
+unit_type: claim
+cluster_id: manuscript:Log-abundance-for-compact-Kahler-spaces-under-logarithmic-Iitaka-subadditivity-October-4-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The pseudo-effective log adjoint admits a birational decomposition into a semiample positive part and its analytic negative divisor.
+
+## Target (publication)
+target_id: 10.1090/s1056-3911-2012-00574-8
+
+We prove that a holomorphic line bundle on a projective manifold is pseudo-effective if and only if its degree on any member of a covering family of curves is non-negative. This is a consequence of a duality statement between the cone of pseudo-effective divisors and the cone of “movable curves”, which is obtained from a general theory of movable intersections and approximate Zariski decomposition for closed positive ( 1 , 1 ) (1,1) -currents. As a corollary, a projective manifold has a pseudo-effective canonical bundle if and only if it is not uniruled. We also prove that a 4-fold with a canonical bundle which is pseudo-effective and of numerical class zero in restriction to curves of a good covering family, has non-negative Kodaira dimension.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,16 @@
+# Negative object neg:D623_02:Behrend.card_sphere_le_rothNumberNat:6606
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6607
+
+## Claim text (candidate pool)
+
+Behrend.card_sphere_le_rothNumberNat | theorem | theorem card_sphere_le_rothNumberNat (n d k : ℕ) : (sphere n d k).card ≤ rothNumberNat ((2 * d - 1) ^ n)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

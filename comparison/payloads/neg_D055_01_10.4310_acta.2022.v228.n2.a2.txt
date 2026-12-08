@@ -1,0 +1,16 @@
+# Negative object neg:D055_01:10.4310/acta.2022.v228.n2.a2:6558
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6558
+
+## Claim text (candidate pool)
+
+does the same with M and M ′ reversed.Note that the integrand is equal to e -r for each r>0 such an invariance principle for ergodic scale-free random environments 305 that no such homeomorphism exists.When we speak of random embedded lattices, we implicitly assume that their laws are defined w.r.t. the Borel σ -algebra associated with the topology defined by (1.1).It is a classical problem to det
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

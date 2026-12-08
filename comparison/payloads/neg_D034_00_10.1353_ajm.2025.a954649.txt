@@ -1,0 +1,16 @@
+# Negative object neg:D034_00:10.1353/ajm.2025.a954649:5158
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5158
+
+## Claim text (candidate pool)
+
+abstract: The finite-rank Lieb-Thirring inequality provides an estimate on a Riesz sum of the $N$ lowest eigenvalues of a Schr\"odinger operator $-\Delta-V(x)$ in terms of an $L^p(\mathbb{R}^d)$ norm of the potential $V$. We prove here the existence of an optimizing potential for each $N$, discuss its qualitative properties and the Euler--Lagrange equation (which is a system of coupled nonlinear S
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

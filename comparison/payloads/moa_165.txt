@@ -1,0 +1,19 @@
+# Object moa:165
+
+unit_type: claim
+cluster_id: manuscript:Tracial-projection-methods-and-uniform-property-Gamma-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The paper completes the unital Toms-Winter equivalence.
+
+## Target (publication)
+target_id: 10.1007/s00222-015-0580-1
+
+Simple, separable, unital, monotracial and nuclear $$\mathrm {C}^{*}$$ -algebras are shown to have finite nuclear dimension whenever they absorb the Jiang–Su algebra $$\mathcal {Z}$$ tensorially. This completes the proof of the Toms–Winter conjecture in the unique trace case.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

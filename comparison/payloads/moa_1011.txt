@@ -1,0 +1,19 @@
+# Object moa:1011
+
+unit_type: claim
+cluster_id: manuscript:Deforming-hypersymplectic-four-manifolds-to-hyperkahler-triples-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+This resolves
+
+## Target (mathlib)
+target_id: Lean.Meta.Linear.resolve
+
+Lean.Meta.Linear.resolve | def | def resolve (s : State) (cl : Cnstr) (cu : Cnstr) : Sum Result State := let kl : Int := - cl.lhs.getMaxVarCoeff let ku : Int := cu.lhs.getMaxVarCoeff let lhs := Poly.combine ku cl.lhs kl cu.lhs let rhs := ku * cl.rhs + kl * cu.rhs let c := { lhs, rhs, kind := if cl.isStrict || cu.isStrict then CnstrKind.lt else CnstrKind.le jst := Justification.combine kl cl.jst ku cu.jst : Cnstr } if !c.isUnsat s.assignment then Sum.inl Result.unsupported else if lhs.size == 0 then Sum.inl <| Result.unsat c.jst else let ma
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

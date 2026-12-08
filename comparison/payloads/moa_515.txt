@@ -1,0 +1,19 @@
+# Object moa:515
+
+unit_type: claim
+cluster_id: manuscript:The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1: There are no strictly positive \(C^2(\R^n\setminus\{0\})\cap C(\R^n)\) solutions to the Hénon–Lane–Emden system when \((n+A)/(p+1)+(n+B)/(q+1)>n-2\) for all dimensions \(n\ge3\) and real weights \(A,B>-2\).
+
+## Target (publication)
+target_id: 10.57262/ade/1355702970
+
+We consider the Hardy-Hénon system $-\Delta u =|x|^a v^p$, $-\Delta v =|x|^b u^q$ with $p,q>0$ and $a,b\in {\mathbb R}$ and we are concerned in particular with the Liouville property, i.e., the nonexistence of positive solutions in the whole space ${\mathbb R}^N$. In view of known results, it is a natural conjecture that this property should be true if and only if $(N+a)/(p+1)+(N+b)/(q+1)>(N-2)$. In this paper, we prove the conjecture for dimension $N=3$ in the case of bounded solutions and in dimensions $N\le 4$ when $a,b\le 0$, among other partial nonexistence results. As far as we know, this is the first optimal Liouville-type result for the Hardy-H\'enon system. Next, as applications, we give results on singularity and decay estimates as well as a priori bounds of positive solutions.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

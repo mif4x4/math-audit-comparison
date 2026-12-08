@@ -1,0 +1,16 @@
+# Negative object neg:D326_02:10.1063/1.4973850:4172
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4172
+
+## Claim text (candidate pool)
+
+We will give a proof that the maximal excess charge for an atom described by a family of density-matrix-functionals, which includes Hartree-Fock and Müller theories, is bounded by a universal constant. We will use the new technique introduced by Frank et al. [preprint arXiv:1608.05625 (2016)].
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

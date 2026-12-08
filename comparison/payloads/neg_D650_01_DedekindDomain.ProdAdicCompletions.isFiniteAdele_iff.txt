@@ -1,0 +1,16 @@
+# Negative object neg:D650_01:DedekindDomain.ProdAdicCompletions.isFiniteAdele_iff:6160
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.616
+
+## Claim text (candidate pool)
+
+DedekindDomain.ProdAdicCompletions.isFiniteAdele_iff | lemma | @[simp] lemma isFiniteAdele_iff (x : K_hat R K) : x.IsFiniteAdele ↔ {v | x v ∉ adicCompletionIntegers K v}.Finite := Iff.rfl
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

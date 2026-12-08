@@ -1,0 +1,16 @@
+# Negative object neg:D282_02:Zspan.fractRestrict:4305
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4305
+
+## Claim text (candidate pool)
+
+Zspan.fractRestrict | def | def fractRestrict (x : E) : fundamentalDomain b := ⟨fract b x, fract_mem_fundamentalDomain b x⟩
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

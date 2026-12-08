@@ -1,0 +1,19 @@
+# Object moa:310
+
+unit_type: claim
+cluster_id: manuscript:Global-Uniqueness-for-the-Smooth-Isotropic-Elasticity-Inverse-Problem-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The static displacement‑to‑traction map uniquely determines both Lamé moduli on any bounded connected smooth domain.
+
+## Target (publication)
+target_id: 10.1088/0266-5611/18/3/324
+
+We derive three results on the inverse problem of determining the Lamé parameters λ ( x ) and μ ( x ) for an isotropic elastic body from its Dirichlet-to-Neumann map.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

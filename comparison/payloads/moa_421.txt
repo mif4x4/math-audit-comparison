@@ -1,0 +1,19 @@
+# Object moa:421
+
+unit_type: claim
+cluster_id: manuscript:Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Nearest-neighbor Bernoulli bond percolation on Z^3 has almost surely no infinite open cluster at its critical parameter.
+
+## Target (publication)
+target_id: 10.1002/cpa.21641
+
+Abstract We prove that for Bernoulli percolation on a graph , there is no infinite cluster at criticality, almost surely. The proof extends to finite‐range Bernoulli percolation models on ℤ 2 that are invariant under ‐rotation and reflection.© 2016 Wiley Periodicals, Inc.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:287
+
+unit_type: claim
+cluster_id: manuscript:From-critical-crossings-to-quenched-near-critical-universality-in-Voronoi-percolation-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The law of threshold vectors for quenched near-critical Poisson–Voronoi percolation converges to a universal measure after normalization by the expected pivotal count.
+
+## Target (publication)
+target_id: 10.1214/19-ejp293
+
+We prove annealed scaling relations for planar Voronoi percolation. To our knowledge, this is the first result of this kind for a continuum percolation model. We are mostly inspired by the proof of scaling relations for Bernoulli percolation by Kesten [22]. Along the way, we show an annealed quasi-multiplicativity property by relying on the quenched box-crossing property proved by Ahlberg, Griffiths, Morris and Tassion [3]. Intermediate results also include the study of quenched and annealed notions of pivotal events and the extension of the quenched box-crossing property of [3] to the near-critical regime.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

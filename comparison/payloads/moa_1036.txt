@@ -1,0 +1,19 @@
+# Object moa:1036
+
+unit_type: claim
+cluster_id: manuscript:A-Counterexample-to-the-Group-Ring-Determinant-Conjecture-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The logarithmic integral defining the determinant is finite and strictly negative.
+
+## Target (mathlib)
+target_id: IsIntegral.det
+
+IsIntegral.det | theorem | theorem IsIntegral.det {n : Type*} [Fintype n] [DecidableEq n] {M : Matrix n n A} (h : ∀ i j, IsIntegral R (M i j)) : IsIntegral R M.det
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

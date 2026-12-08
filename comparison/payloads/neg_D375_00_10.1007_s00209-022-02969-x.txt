@@ -1,0 +1,16 @@
+# Negative object neg:D375_00:10.1007/s00209-022-02969-x:5770
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5771
+
+## Claim text (candidate pool)
+
+Abstract Let $$0<\alpha <d$$ 0 < α < d and $$1\le p<d/\alpha $$ 1 ≤ p < d / α . We present a proof that for all $$f\in W^{1,p}({\mathbb {R}}^d)$$ f ∈ W 1 , p ( R d ) both the centered and the uncentered Hardy–Littlewood fractional maximal operator $${\mathrm {M}}_\alpha f$$ M α f are weakly differentiable and $$ \Vert \nabla {\mathrm {M}}_\alpha f\Vert _{p^*} \le C_{d,\alpha ,p} \Vert \nabla f\Ver
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

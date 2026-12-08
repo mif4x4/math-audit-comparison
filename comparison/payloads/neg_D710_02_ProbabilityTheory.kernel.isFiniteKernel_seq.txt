@@ -1,0 +1,16 @@
+# Negative object neg:D710_02:ProbabilityTheory.kernel.isFiniteKernel_seq:5454
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5454
+
+## Claim text (candidate pool)
+
+ProbabilityTheory.kernel.isFiniteKernel_seq | instance | instance isFiniteKernel_seq (κ : kernel α β) [h : IsSFiniteKernel κ] (n : ℕ) : IsFiniteKernel (kernel.seq κ n) := h.tsum_finite.choose_spec.1 n
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

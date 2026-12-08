@@ -1,0 +1,19 @@
+# Object moa:518
+
+unit_type: claim
+cluster_id: manuscript:Termination-of-generalized-canonical-flips-on-compact-Kahler-fourfolds-October-6-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+The main result is a termination theorem for sequences of generalized-canonical flips on compact Kähler fourfolds, asserting that such sequences are finite under specified conditions on discrepancies and nef data.
+
+## Target (publication)
+target_id: 10.4310/mrl.2020.v27.n5.a6
+
+We prove that termination of lower dimensional flips for generalized klt pairs implies termination of flips for log canonical generalized pairs with a weak Zariski decomposition. Moreover, we prove that the existence of weak Zariski decompositions for pseudo-effective generalized klt pairs implies the existence of minimal models for such pairs.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

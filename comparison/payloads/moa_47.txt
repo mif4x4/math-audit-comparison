@@ -1,0 +1,19 @@
+# Object moa:47
+
+unit_type: claim
+cluster_id: manuscript:Uniformization-of-complete-Kahler-manifolds-with-positive-bisectional-curvature-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Every complete connected noncompact Kähler manifold with strictly positive holomorphic bisectional curvature is biholomorphic to complex Euclidean space.
+
+## Target (publication)
+target_id: 10.4310/jdg/1211512638
+
+Let (M n , g) be a complete non-compact Kähler manifold with non-negative and bounded holomorphic bisectional curvature.We prove that M is holomorphically covered by a pseudoconvex domain in C n which is homeomorphic to R 2n , provided (M n , g) has uniform linear average quadratic curvature decay.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

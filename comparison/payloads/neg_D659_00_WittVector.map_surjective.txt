@@ -1,0 +1,16 @@
+# Negative object neg:D659_00:WittVector.map_surjective:7631
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.7631
+
+## Claim text (candidate pool)
+
+WittVector.map_surjective | theorem | theorem map_surjective (f : R →+* S) (hf : Surjective f) : Surjective (map f : 𝕎 R → 𝕎 S)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

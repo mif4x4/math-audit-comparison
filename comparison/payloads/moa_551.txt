@@ -1,0 +1,19 @@
+# Object moa:551
+
+unit_type: claim
+cluster_id: manuscript:SLE3-universality-for-weak-finite-range-Ising-interactions-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1: For sufficiently small weak finite-range Ising interactions preserving square lattice symmetries, the critical spin interface scaling limit is chordal SLE₃ in any bounded Jordan domain with distinct boundary points a,b.
+
+## Target (publication)
+target_id: 10.1214/18-aop1301
+
+In this paper, we consider the set of interfaces between $+$ and $-$ spins arising for the critical planar Ising model on a domain with $+$ boundary conditions, and show that it converges to nested CLE$_{3}$. Our proof relies on the study of the coupling between the Ising model and its random cluster (FK) representation, and of the interactions between FK and Ising interfaces. The main idea is to construct an exploration process starting from the boundary of the domain, to discover the Ising loops and to establish its convergence to a conformally invariant limit. The challenge is that Ising loops do not touch the boundary; we use the fact that FK loops touch the boundary (and hence can be explored from the boundary) and that Ising loops in turn touch FK loops, to construct a recursive exploration process that visits all the macroscopic loops. A key ingredient in the proof is the converge [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

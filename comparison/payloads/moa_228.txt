@@ -1,0 +1,19 @@
+# Object moa:228
+
+unit_type: claim
+cluster_id: manuscript:Failure-of-Bounded-Approximation-in-a-Lipschitz-Free-Space-over-a-Uniformly-Discrete-Metric-Space-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a countable, uniformly discrete metric space \(M\) such that its Lipschitz‑free space \(\mathcal{F}(M)\) has the approximation property.
+
+## Target (publication)
+target_id: 10.1007/s12220-025-02260-5
+
+Abstract The geometric analysis of non-locally convex quasi-Banach spaces presents rich and nuanced challenges. In this paper, we introduce the Schur p -property and the strong Schur p -property for $$0 < p \le 1$$ 0 < p ≤ 1 , providing new tools to deepen the understanding of these spaces, and the Lipschitz free p -spaces in particular. Moreover, by developing an adapted version of the compact reduction principle, we prove that Lipschitz free p -spaces over discrete metric spaces possess the approximation property, thereby answering positively a question raised by Albiac et al. in [4].
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

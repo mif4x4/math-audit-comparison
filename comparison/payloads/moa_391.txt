@@ -1,0 +1,19 @@
+# Object moa:391
+
+unit_type: claim
+cluster_id: manuscript:Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class-September-27-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Schwarzschild hyperboloidal exteriors attain equality in the Bondi–Penrose inequality.
+
+## Target (publication)
+target_id: 10.1215/00127094-2009-020
+
+The positive mass theorem states that a complete asymptotically flat manifold of nonnegative scalar curvature has nonnegative mass and that equality is achieved only for the Euclidean metric. The Riemannian Penrose inequality provides a sharp lower bound for the mass when black holes are present. More precisely, this lower bound is given in terms of the area of an outermost minimal hypersurface, and equality is achieved only for Schwarzschild metrics. The Riemannian Penrose inequality was first proved in three dimensions in 1997 by G. Huisken and T. Ilmanen for the case of a single black hole (see [HI]). In 1999, Bray extended this result to the general case of multiple black holes using a different technique (see [Br]). In this article, we extend the technique of [Br] to dimensions less than eight. Part of the argument is contained in a companion article by Lee [L]. The equality case of [...]
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

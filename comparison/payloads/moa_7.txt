@@ -1,0 +1,19 @@
+# Object moa:7
+
+unit_type: claim
+cluster_id: manuscript:A-positive-solution-to-Tingleys-problem-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Theorem 1.1.Let X,Y be nonzero real Banach spaces and let f:S X →S Y be a surjective isometry. Then T(0)=0,T(x)=∥x∥ f( x ∥x∥ ) (x̸=0) is a surjective real-linear isometry. It is the unique linear extension of f .
+
+## Target (mathlib)
+target_id: IsometryEquiv.coe_toRealLinearIsometryEquivOfMapZero_symm
+
+IsometryEquiv.coe_toRealLinearIsometryEquivOfMapZero_symm | theorem | @[simp] theorem coe_toRealLinearIsometryEquivOfMapZero_symm (f : E ≃ᵢ F) (h0 : f 0 = 0) : ⇑(f.toRealLinearIsometryEquivOfMapZero h0).symm = f.symm
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

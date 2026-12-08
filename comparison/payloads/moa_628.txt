@@ -1,0 +1,19 @@
+# Object moa:628
+
+unit_type: claim
+cluster_id: manuscript:Row-column-symmetry-and-contraction-of-coordinate-sweeps-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every dyadic n and irreducible representation λ of the symmetric group S_n, there exists an absolute exponent p such that D_λ ∥(μ_d)_λ∥_p^p ≤ 1.
+
+## Target (publication)
+target_id: 10.4153/cjm-1954-030-1
+
+Each irreducible representation [λ] of the symmetric group S n may be identified by a partition [λ] of n into non-negative integral parts λ 1 ≥ λ 2 ≥ … λ n ≥ 0, of which the first λ' j parts are ≥ j , or by a right (Young) diagram also called [λ], that contains λ i nodes in its ith row and λ' j nodes in its jth column.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

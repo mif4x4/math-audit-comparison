@@ -1,0 +1,16 @@
+# Negative object neg:D476_00:10.1112/s0025579317000316:6985
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6985
+
+## Claim text (candidate pool)
+
+Define to be the largest cardinality of a set that does not contain four elements in arithmetic progression. In 1998, Gowers proved that for some absolute constant . In 2005, the authors improved this to In this paper we further improve this to which appears to be the limit of our methods.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

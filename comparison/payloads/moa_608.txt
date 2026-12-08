@@ -1,0 +1,19 @@
+# Object moa:608
+
+unit_type: claim
+cluster_id: manuscript:The-Kervaire-Invariant-Problem-at-the-Prime-Three-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For every \(\jmath\geq4\), the class \(b_{\jmath}\) does not survive the classical Adams spectral sequence.
+
+## Target (publication)
+target_id: 10.1070/im1967v001n04abeh000591
+
+The goal of this work is the construction of the analogue to the Adams spectral sequence in cobordism theory, calculation of the ring of cohomology operations in this theory, and also a number of applications: to the problem of computing homotopy groups and the classical Adams spectral sequence, fixed points of transformations of period p , and others.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

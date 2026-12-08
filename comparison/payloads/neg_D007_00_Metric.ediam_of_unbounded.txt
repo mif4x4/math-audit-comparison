@@ -1,0 +1,16 @@
+# Negative object neg:D007_00:Metric.ediam_of_unbounded:4447
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4447
+
+## Claim text (candidate pool)
+
+Metric.ediam_of_unbounded | theorem | theorem ediam_of_unbounded (h : ¬IsBounded s) : EMetric.diam s = ∞
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

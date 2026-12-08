@@ -1,0 +1,16 @@
+# Negative object neg:D331_00:10.1017/fmp.2016.4:3729
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.3729
+
+## Claim text (candidate pool)
+
+The author would like to make some changes to the previously published article [1] by correcting two definitions.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

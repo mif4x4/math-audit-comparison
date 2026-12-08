@@ -1,0 +1,19 @@
+# Object moa:1031
+
+unit_type: claim
+cluster_id: manuscript:A-negatively-pinched-Kahler-threefold-without-bounded-holomorphic-coordinates-September-25-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a contractible domain M⊂C^3 with a smooth complete Kähler metric whose real sectional curvatures lie between two finite negative constants.
+
+## Target (publication)
+target_id: 10.4310/mrl.2006.v13.n3.a13
+
+1 × M 2 be a product of complex manifolds.We prove that M cannot admit a complete Kähler metric with sectional curvature K < c < 0 and Ricci curvature Ric > d, where c and d are arbitrary constants.In particular, a product domain in C n cannot cover a compact Kähler manifold with negative sectional curvature.On the other hand, we observe that there are complete Kähler metrics with negative sectional curvature on C n .Hence the upper sectional curvature bound is necessary.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

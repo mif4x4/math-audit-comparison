@@ -1,0 +1,16 @@
+# Negative object neg:D184_00:SzemerediRegularity.Positivity.eps_pos:4375
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4375
+
+## Claim text (candidate pool)
+
+SzemerediRegularity.Positivity.eps_pos | theorem | private theorem eps_pos {ε : ℝ} {n : ℕ} (h : 100 ≤ (4 : ℝ) ^ n * ε ^ 5) : 0 < ε
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

@@ -1,0 +1,19 @@
+# Object moa:1143
+
+unit_type: claim
+cluster_id: manuscript:Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+Every Gaussian prime can be expressed as a sum of two squares of integers.
+
+## Target (mathlib)
+target_id: GaussianInt.sq_add_sq_of_nat_prime_of_not_irreducible
+
+GaussianInt.sq_add_sq_of_nat_prime_of_not_irreducible | theorem | theorem sq_add_sq_of_nat_prime_of_not_irreducible (p : ℕ) [hp : Fact p.Prime] (hpi : ¬Irreducible (p : ℤ[i])) : ∃ a b, a ^ 2 + b ^ 2 = p
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

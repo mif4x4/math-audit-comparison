@@ -1,0 +1,16 @@
+# Negative object neg:D147_04:SzemerediRegularity.initialBound_le_bound:5435
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5435
+
+## Claim text (candidate pool)
+
+SzemerediRegularity.initialBound_le_bound | theorem | theorem initialBound_le_bound : initialBound ε l ≤ bound ε l
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

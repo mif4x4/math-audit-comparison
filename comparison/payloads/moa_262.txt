@@ -1,0 +1,19 @@
+# Object moa:262
+
+unit_type: claim
+cluster_id: manuscript:A-PD4-group-without-an-aspherical-manifold-model-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a Poincaré duality group (PD4 group) which is not the fundamental group of any closed, aspherical topological 4-manifold.
+
+## Target (publication)
+target_id: 10.1215/ijm/1385129948
+
+A combination of Bestvina–Brady Morse theory and an acyclic reflection group trick produces a torsion-free finitely presented $\mathbb{Q}$-Poincaré duality group which is not the fundamental group of an aspherical closed ANR $\mathbb{Q}$-homology manifold. The acyclic construction suggests asking which $\mathbb{Q}$-Poincaré duality groups act freely on $\mathbb{Q}$-acyclic spaces (i.e., which groups are $\operatorname{FH} (\mathbb{Q})$). For example, the orbifold fundamental group $\Gamma$ of a good orbifold satisfies $\mathbb{Q}$-Poincaré duality, and we show $\Gamma$ is $\operatorname{FH} (\mathbb{Q})$ if the Euler characteristics of certain fixed sets vanish.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

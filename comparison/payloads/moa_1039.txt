@@ -1,0 +1,19 @@
+# Object moa:1039
+
+unit_type: claim
+cluster_id: manuscript:Directional-transience-implies-ballisticity-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For d≥2, iid uniformly elliptic nearest-neighbor transition rows, almost-sure transience in a fixed direction ℓ implies an almost-sure deterministic velocity v=v(ν) with positive projection v·ℓ>0 and X_n/n→v.
+
+## Target (publication)
+target_id: 10.1214/07-aop338
+
+We show that random walk in uniformly elliptic i.i.d. environment in dimension ≥5 has at most one non zero limiting velocity. In particular this proves a law of large numbers in the distributionally symmetric case and establishes connections between different conjectures.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

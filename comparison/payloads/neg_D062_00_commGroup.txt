@@ -1,0 +1,16 @@
+# Negative object neg:D062_00:commGroup:5286
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5287
+
+## Claim text (candidate pool)
+
+commGroup | instance | instance commGroup : CommGroup circle := Metric.sphere.commGroup
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

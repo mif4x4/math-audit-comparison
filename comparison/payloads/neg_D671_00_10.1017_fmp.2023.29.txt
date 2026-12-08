@@ -1,0 +1,16 @@
+# Negative object neg:D671_00:10.1017/fmp.2023.29:5736
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.5736
+
+## Claim text (candidate pool)
+
+Abstract Let A be an $n \times n$ symmetric matrix with $(A_{i,j})_{i\leqslant j}$ independent and identically distributed according to a subgaussian distribution. We show that $$ \begin{align*}\mathbb{P}(\sigma_{\min}(A) \leqslant \varepsilon n^{-1/2} ) \leqslant C \varepsilon + e^{-cn},\end{align*} $$ where $\sigma _{\min }(A)$ denotes the least singular value of A and the constants $C,c>0 $ dep
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

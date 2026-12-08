@@ -1,0 +1,16 @@
+# Negative object neg:D381_00:10.1090/s1056-3911-09-00515-3:6729
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6729
+
+## Claim text (candidate pool)
+
+For every n n -dimensional projective manifold X X of Kodaira dimension 2 2 we show that Φ | M K X | \Phi _{|M K_X|} is birational to an Iitaka fibration for a computable positive integer M = M ( b , B n − 2 ) M = M(b, B_{n-2}) , where b > 0 b > 0 is minimal with | b K F | ≠ ∅ |bK_F| \ne \emptyset for a general fibre F F of an Iitaka fibration of X X , and where B n − 2 B_{n-2} is the Betti number
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

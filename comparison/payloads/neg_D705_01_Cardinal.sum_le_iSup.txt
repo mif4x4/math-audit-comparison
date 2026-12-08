@@ -1,0 +1,16 @@
+# Negative object neg:D705_01:Cardinal.sum_le_iSup:6676
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6676
+
+## Claim text (candidate pool)
+
+Cardinal.sum_le_iSup | theorem | theorem sum_le_iSup {ι : Type u} (f : ι → Cardinal.{u}) : sum f ≤ #ι * iSup f
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

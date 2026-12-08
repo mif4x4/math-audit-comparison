@@ -1,0 +1,19 @@
+# Object moa:235
+
+unit_type: claim
+cluster_id: manuscript:Endpoint-pointwise-convergence-for-the-Schrodinger-equation-in-higher-dimensions-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For compactly supported f ∈ Hˢ(ℝⁿ) and every unit ball Ω, ∫ₙ sup₀≤t<₁ |S(t)f(x)| dx ≤ C‖f‖_{H⁰ᵉᵉ}(ℝⁿ).
+
+## Target (publication)
+target_id: 10.1215/s0012-7094-87-05535-9
+
+Soit f dans l'espace de Schwartz S(R n ) et soit S t f(x)=u(x,t)=∫ Rn exp(ix•ξ)•exp(it|ξ| 2 )•f^(ξ)dξ, x∈R n , t∈R. f^ est la transformee de Fourier de f. On considere u solution de l'equation de Schrodinger Δu=i(δu/δt). On pose S*f(x)=sup 0<t<1 |S t f(x)|, x∈R n . On introduit des espaces de Sobolev H S en posant H s ={f∈S'; ∥f∥ Hd s<∞}, s∈R, ou ∥f∥ Hd s=(∫ Rn (1+|ξ| 2 ) s |f^(ξ)| 2 dξ) 1/2 . On etudie pour quelles valeurs de s on a (∫ B |S*f(x)| 2 dx) 1/2 ≤C B |f| Hd s, f∈S(R n ) pour toutes les boucles B de R n
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

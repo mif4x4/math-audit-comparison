@@ -1,0 +1,16 @@
+# Negative object neg:D727_00:10.24033/bsmf.1606:4382
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.35, 0.45]
+score_axis: embed_cos = 0.4382
+
+## Claim text (candidate pool)
+
+Suites très bien réparties
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

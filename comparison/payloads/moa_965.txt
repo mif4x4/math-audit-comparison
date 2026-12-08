@@ -1,0 +1,19 @@
+# Object moa:965
+
+unit_type: claim
+cluster_id: manuscript:Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+On every nonamenable quasi‑transitive graph, the critical connection operator is bounded.
+
+## Target (publication)
+target_id: 10.1093/imrn/rnz265
+
+We prove that critical percolation has no infinite clusters almost surely on any unimodular quasi-transitive graph satisfying a return probability upper bound of the form $p_n(v,v) \leq \exp \left [-\Omega (n^\gamma )\right ]$ for some $\gamma>1/2$. The result is new in the case that the graph is of intermediate volume growth.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

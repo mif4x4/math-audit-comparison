@@ -1,0 +1,16 @@
+# Negative object neg:D659_00:Ideal.map_surjective_of_surjective:8026
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=mathlib cos_bin=[0.75, 1.01]
+score_axis: embed_cos = 0.8026
+
+## Claim text (candidate pool)
+
+Ideal.map_surjective_of_surjective | theorem | theorem map_surjective_of_surjective : Surjective (map f)
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

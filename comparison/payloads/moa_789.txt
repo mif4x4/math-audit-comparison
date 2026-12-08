@@ -1,0 +1,21 @@
+# Object moa:789
+
+unit_type: claim
+cluster_id: manuscript:Strict-convexity-and-differentiability-of-the-planar-exponential-first-passage-limit-shape-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+etc. No extra. Each answer 2-4 concise sentences. Our lines have 3 sentences each. Need ensure no line breaks within answer. Use semicolons? Fine. Need maybe avoid too long? It's okay. Ensure only from text. "planar first-passage percolation" in title and intro. "exponential edge weights of any rate". Good.
+
+Potential issue
+
+## Target (publication)
+target_id: 10.1214/19-aihp1043
+
+Nous montrons des bornes inférieures de $\sqrt{\log n}$ pour l’ordre des fluctuations de trois modèles planaires de croissance (percolation de premier passage, percolation de dernier passage et polymères dirigés) sans autre hypothèse sur la loi des poids des sommets ou des arêtes que les conditions minimales permettant d’éviter les cas pathologiques. De telles bornes étaient connues auparavant seulement pour certaines classes restreintes de lois. De surcroît, nous montrons que l’exposant des fluctuations autour de la forme limite pour la percolation de premier passage est au moins $1/8$, ce qui étend des résultats précédents à des lois plus générales.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

@@ -1,0 +1,19 @@
+# Object moa:1072
+
+unit_type: claim
+cluster_id: manuscript:Fontaine-Mazur-modularity-at-the-prime-2-September-23-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+It shows that, after solvable totally real base change
+
+## Target (publication)
+target_id: 10.1007/s00222-025-01392-3
+
+Abstract We show that for any quadratic extension of number fields $K/F$ K / F , there exists an abelian variety $A/F$ A / F of positive rank whose rank does not grow upon base change to $K$ K . This result implies that Hilbert’s tenth problem over the ring of integers of any number field has a negative solution. That is, for the ring ${\mathcal{O}}_{K}$ O K of integers of any number field $K$ K , there does not exist an algorithm that answers the question of whether a polynomial equation in several variables over ${\mathcal{O}}_{K}$ O K has solutions in ${\mathcal{O}}_{K}$ O K .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

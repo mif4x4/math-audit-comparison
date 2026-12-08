@@ -1,0 +1,16 @@
+# Negative object neg:D134_01:10.1017/s0305004124000264:5709
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.55, 0.65]
+score_axis: embed_cos = 0.571
+
+## Claim text (candidate pool)
+
+Abstract Let $r_5(N)$ be the largest cardinality of a set in $\{1,\ldots,N\}$ which does not contain 5 elements in arithmetic progression. Then there exists a constant $c\in (0,1)$ such that \[r_5(N)\ll \frac{N}{\exp\!((\!\log\log N)^{c})}.\] Our work is a consequence of recent improved bounds on the $U^4$ -inverse theorem of J. Leng and the fact that 3-step nilsequences may be approximated by loc
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

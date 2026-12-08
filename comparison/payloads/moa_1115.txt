@@ -1,0 +1,19 @@
+# Object moa:1115
+
+unit_type: claim
+cluster_id: manuscript:A-power-saving-for-square-difference-free-sets-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists absolute constants C<∞ and c>0 such that |A|≤C N^{1-c} whenever A⊂[N] has no positive integer-square difference.
+
+## Target (publication)
+target_id: 10.1090/jams/1036
+
+Suppose that A ⊂ { 1 , … , N } A \subset \{1,\dots , N\} has no two elements differing by p − 1 p-1 , p p prime. Then | A | ≪ N 1 − c |A| \ll N^{1 - c} .
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

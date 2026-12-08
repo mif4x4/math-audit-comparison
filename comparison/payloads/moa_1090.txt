@@ -1,0 +1,19 @@
+# Object moa:1090
+
+unit_type: claim
+cluster_id: manuscript:Conditional-good-minimal-models-for-compact-Kahler-fourfolds-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+It shows that after passing to a common resolution the adjoint K_X+B is nef and then semiample.
+
+## Target (publication)
+target_id: 10.1017/s0010437x26103406
+
+In this paper, we prove the abundance conjecture for threefolds over a perfect field k of characteristic p greater than 3 p > 3 $p \gt 3$ in the case where the numerical dimension is equal to 2. More precisely, we show that, if ( X , B ) is a projective log canonical pair of dimension 3 over k such that upper K Subscript upper X Baseline plus upper B K X + B $K_{X}+B$ is nef and nu left parenthesis upper K Subscript upper X Baseline plus upper B right parenthesis equals 2 ν ( K X + B ) = 2 $\nu(K_{X}+B)=2$ , then upper K Subscript upper X Baseline plus upper B K X + B $K_{X}+B$ is semi-ample.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

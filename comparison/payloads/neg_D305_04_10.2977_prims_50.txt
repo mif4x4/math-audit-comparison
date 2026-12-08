@@ -1,0 +1,16 @@
+# Negative object neg:D305_04:10.2977/prims/50:5118
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.5118
+
+## Claim text (candidate pool)
+
+In this paper, we prove the cone theorem and the contraction theorem for pairs (X, B) , where X is a normal variety and B is an effective \mathbb R -divisor on X such that K_X+B is \mathbb R -Cartier.
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

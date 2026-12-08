@@ -1,0 +1,16 @@
+# Negative object neg:D539_01:10.1214/18-ejp223:6911
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.65, 0.75]
+score_axis: embed_cos = 0.6911
+
+## Claim text (candidate pool)
+
+We show that the canonical random-cluster measure associated to isoradial graphs is critical for all $q \geq 1$. Additionally, we prove that the phase transition of the model is of the same type on all isoradial graphs: continuous for $1 \leq q \leq 4$ and discontinuous for $q > 4$. For $1 \leq q \leq 4$, the arm exponents (assuming their existence) are shown to be the same for all isoradial graph
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

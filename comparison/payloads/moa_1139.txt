@@ -1,0 +1,19 @@
+# Object moa:1139
+
+unit_type: claim
+cluster_id: manuscript:Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+No infinite walk through distinct Gaussian primes can have bounded steps.
+
+## Target (publication)
+target_id: 10.1080/10586458.1997.10504616
+
+A question of Gordon, mistakenly attributed to Erdős, asks if one can start at the origin and walk from there to infinity on Gaussian primes in steps of bounded length. We conjecture that one can start anywhere and the answer is still no. We introduce the concept of periodic Gaussian moats to prove our conjecture for step sizes of √2 and 2.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

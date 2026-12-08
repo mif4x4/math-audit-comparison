@@ -1,0 +1,19 @@
+# Object moa:467
+
+unit_type: claim
+cluster_id: manuscript:Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+For the square-lattice planar XY model with cosine interaction, the axis correlation length has an essential singularity at the BKT point.
+
+## Target (publication)
+target_id: 10.1088/0022-3719/7/6/005
+
+The critical properties of the xy model with nearest-neighbour interactions on a two-dimensional square lattice are studied by a renormalization group technique. The mean magnetization is zero for all temperatures, and the transition is from a state of finite to one of infinite susceptibility. The correlation length is found to diverge faster than any power of the deviation from the critical temperature. Analogues of the strong scaling laws are derived and the critical exponents, eta , and delta , are the same as for the two-dimensional Ising model.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

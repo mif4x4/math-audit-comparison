@@ -1,0 +1,19 @@
+# Object moa:170
+
+unit_type: claim
+cluster_id: manuscript:A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026
+source: math-openai-audit @ bc422d4d659aedbca7315d0d1db9df9dc0283c25
+public_url: https://github.com/mif4x4/math-openai-audit/blob/main/artifacts/full_corpus_echo.json
+
+## Claim
+
+There exists a polynomial-time algorithm for three-machine unit-job scheduling with precedence constraints.
+
+## Target (publication)
+target_id: 10.1137/0117070
+
+This paper presents an efficient algorithm for a class of sequencing problems in which n tasks with an arbitrary precedence relation have to be processed by two processors of equal ability, and each task requires one unit of time.
+
+---
+License: Apache-2.0 (OpenAI Math Release, see NOTICE). Quoted for
+review and criticism; full file at the public_url above.

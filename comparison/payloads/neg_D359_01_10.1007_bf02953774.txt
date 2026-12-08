@@ -1,0 +1,16 @@
+# Negative object neg:D359_01:10.1007/bf02953774:4700
+
+unit_type: claim (BELOW threshold)
+stratum: target_type=openalex cos_bin=[0.45, 0.55]
+score_axis: embed_cos = 0.47
+
+## Claim text (candidate pool)
+
+Positive scalar curvature and the Dirac operator on complete riemannian manifolds
+
+## Target
+
+(target text held in the candidate pool; see source_path)
+
+---
+License: Apache-2.0. Quoted for review and criticism.

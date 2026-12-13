@@ -155,3 +155,7 @@ coverage gaps; what we did not measure.
 | math-openai (Apache-2.0) | quote a fragment | redistribute the corpus whole |
 | erdos-census | number, verdict, link | the problem text |
 | lefttosolve | id, declared type, PR link | the problem text |
+
+## Author / Contact
+
+**mif4x4** — horizondevel@gmail.com · https://github.com/mif4x4

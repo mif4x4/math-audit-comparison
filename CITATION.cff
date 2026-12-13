@@ -16,7 +16,9 @@ abstract: >-
   set is a distribution statistic, not an accuracy gate.
 authors:
   - name: "mif4x4"
-version: "1.0.1"
+    email: "horizondevel@gmail.com"
+    website: "https://github.com/mif4x4"
+version: "1.0.4"
 date-released: "2026-12-13"
 year: 2026
 url: "https://github.com/mif4x4/math-audit-comparison"

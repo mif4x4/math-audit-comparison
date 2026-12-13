@@ -4,17 +4,17 @@
   {
    "step": "full pool",
    "value": 98017,
-   "note": "все модули корпуса"
+   "note": "all modules in the corpus"
   },
   {
    "step": "minus never attempted",
    "value": -150,
-   "note": "сборка оборвана ENOSPC на маркере 97 867/98 017"
+   "note": "build aborted by ENOSPC at marker 97,867/98,017"
   },
   {
    "step": "= processed",
    "value": 97867,
-   "note": "прогресс-маркер обработки, ВКЛЮЧАЯ ошибки"
+   "note": "processing progress marker, INCLUDING failures"
   },
   {
    "step": "minus infrastructure failures",
@@ -29,7 +29,7 @@
   {
    "step": "= compiled",
    "value": 97484,
-   "note": "числитель"
+   "note": "numerator"
   },
   {
    "step": "clean denominator",
@@ -48,7 +48,7 @@
  "wrong_formula_in_prompt": {
   "expression": "98017 - 353 - 28",
   "result": 97636,
-  "why_wrong": "пропущено вычитание 150 не запущенных модулей",
+  "why_wrong": "the subtraction of the 150 never-launched modules is omitted",
   "correct": "98017 - 353 - 28 - 150 = 97486"
  }
 }

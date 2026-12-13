@@ -1,0 +1,54 @@
+{
+ "pool": 98017,
+ "steps": [
+  {
+   "step": "full pool",
+   "value": 98017,
+   "note": "все модули корпуса"
+  },
+  {
+   "step": "minus never attempted",
+   "value": -150,
+   "note": "сборка оборвана ENOSPC на маркере 97 867/98 017"
+  },
+  {
+   "step": "= processed",
+   "value": 97867,
+   "note": "прогресс-маркер обработки, ВКЛЮЧАЯ ошибки"
+  },
+  {
+   "step": "minus infrastructure failures",
+   "value": -381,
+   "note": "353 ENOSPC + 28 OOM"
+  },
+  {
+   "step": "minus true compile failures",
+   "value": -2,
+   "note": "Schoenflies/Subarc.lean, FixedPointTheorems/cubical_sperner_prep.lean"
+  },
+  {
+   "step": "= compiled",
+   "value": 97484,
+   "note": "числитель"
+  },
+  {
+   "step": "clean denominator",
+   "value": 97486,
+   "note": "processed − infrastructure"
+  }
+ ],
+ "identities": {
+  "compiled_plus_fails_eq_processed": true,
+  "clean_eq_pool_minus_all": true,
+  "clean_eq_processed_minus_infra": true,
+  "compiled_eq_clean_minus_true_fail": true
+ },
+ "ratio": 0.99997948,
+ "ratio_pct": 99.99795,
+ "wrong_formula_in_prompt": {
+  "expression": "98017 - 353 - 28",
+  "result": 97636,
+  "why_wrong": "пропущено вычитание 150 не запущенных модулей",
+  "correct": "98017 - 353 - 28 - 150 = 97486"
+ }
+}

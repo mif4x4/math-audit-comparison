@@ -11,15 +11,15 @@ the copy.
 
 ## Result: 389 blind out of 2064
 
-| Source | Total | Blind | NOT blind |
-|---|---:|---:|---:|
-| `erdos-census-audit` | 405 | **405** | 0 |
-| `lefttosolve-audit` | 505 | 0 | **505** |
-| `math-openai-audit` | 1154 | 0 | **1154** |
-| **total** | **2064** | **389** | **1675** |
+| Source | Total | Blind | NOT blind (source field) | Open by design |
+|---|---:|---:|---:|---:|
+| `erdos-census-audit` | 405 | **389** | 0 | **16** |
+| `lefttosolve-audit` | 505 | 0 | **505** | 0 |
+| `math-openai-audit` | 1154 | 0 | **1154** | 0 |
+| **total** | **2064** | **389** | **1659** | **16** |
 
-Before removing the overlap with `demo_slice_50` there were 405 blind objects; 16 objects
-overlapped the demo slice (open by design) and were excluded: **389**.
+Row and column checks: `389 + 0 + 0 = 389`; `0 + 505 + 1154 = 1659`; `16 + 0 + 0 = 16`;
+`405 + 505 + 1154 = 2064`; `389 + 1659 + 16 = 2064`.
 
 ---
 
@@ -78,7 +78,7 @@ The brief names 212 removals. In fact **717 payloads** were changed:
 |---|---|
 | Set for publication | **2064** (the whole harness) |
 | Set for **blind** statistics | **389** |
-| Set for **non-blind** cross-check | 1675 |
+| Excluded from blind statistics | **1675** = 1,659 source-derived + 16 open-by-design |
 
 On the 505 + 1154 objects our agreement with a colleague measures **the independence of
 their instrument from a public field**, not independence of judgement.

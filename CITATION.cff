@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this comparison harness, please cite it as below."
+type: software
+title: "Comparison Harness for Automatic Audits of AI-Generated Mathematics"
+abstract: >-
+  A comparison package for running an independent automatic audit over the same
+  2,064 objects and comparing the result numerically with ours. It publishes
+  per-record verdicts under a sealed-verdict protocol, object-level class
+  definitions, an offline scorer, controls and the limits we are obliged to
+  warn about. Of the 2,064 objects, 1,659 carry their answers in public source
+  fields (505 lefttosolve records whose verdict is the platform declaration,
+  plus 1,154 corpus pairs whose class follows from two public fields), 16 are
+  open by design, and 389 are blind-eligible (erdos only). The protocol
+  verdict denominator is 163 non-refusal records, compared against an 84.05 %
+  constant baseline (137/163); the 68.5 % modal share of the 200-record label
+  set is a distribution statistic, not an accuracy gate.
+authors:
+  - name: "mif4x4"
+version: "1.0.1"
+date-released: "2026-12-13"
+year: 2026
+url: "https://github.com/mif4x4/math-audit-comparison"
+repository-code: "https://github.com/mif4x4/math-audit-comparison"
+keywords:
+  - automatic audit
+  - AI-generated mathematics
+  - Lean 4
+  - comparison harness
+  - reproducibility
+  - blind evaluation
+  - research integrity
+doi: "[PENDING: DOI]"
+license: Apache-2.0
+license-url: "https://www.apache.org/licenses/LICENSE-2.0"

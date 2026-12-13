@@ -54,8 +54,8 @@ The output **coincided byte for byte**. Not a single axiom: no `Lean.ofReduceBoo
 `sorry` → `sorryAx`; an explicit `axiom` → its name; `Classical.choice` → `Classical.choice`;
 `native_decide` → a native axiom. All four fired, including the run under Mathlib 4.34.1.
 
-**There is no version gap.** Mathlib 4.34.1 was built in a separate project
-(`~/mathlib434`, a 6.7 GB cache); the unrelated `~/leanaide/LeanAide/.lake` was not touched.
+**There is no version gap.** Mathlib 4.34.1 was built in a separate local project
+(a ~6.7 GB cache); no unrelated pre-existing Lean environment was modified.
 
 **For a colleague:** the check is reproducible from the public `statements/` and OEIS
 terms, `by decide`, without our code. The expected result is `does not depend on any axioms`.
@@ -128,11 +128,13 @@ An explicit list, so that a colleague does not attribute to us claims we did not
 |---|---|
 | `concordance` | `constant_baseline_pct` and `discriminative_power` |
 | `accuracy` | coverage (how many objects were assessed) and the refusal counts of both sides |
-| "proved by the kernel" | `axiom_recheck_not_performed` |
+| "proved by the kernel" | `axiom_recheck_performed_in_target_environment` (§5.2) |
 
 ---
 
 ## 5.6 Identity of the copies: two different cases
+
+**Status: state BEFORE the rollback, superseded by §5.8.**
 
 The identity anchor from N2 (`payload_sha256`) distinguishes two situations that must not
 be confused.
@@ -182,26 +184,22 @@ All **505** `lefttosolve-audit` objects (the `lts:*` series). Their `payload_sha
 
 | Stratum | n | Status | Why |
 |---|---:|---|---|
-| Blind set, total | **389** | erdos | `blind_eligible = true` |
+| Blind-eligible set, total | **389** | erdos | `blind_eligible = true` |
 | − `EXCLUDED_1B` | −20 | **non-comparable** | the class = our processing history ("accounted for in phase 1B"), a colleague cannot reproduce it |
 | = comparable | **369** | | |
 | − `NO_REFERENCE` | −169 | outside the denominator | the literature column is empty, nothing to compare |
-| = **verdict denominator** | **200** | **compared** | 137 RESOLVED + 37 UNRESOLVED + 26 NOT_A_WORK |
+| = **blind label set** | **200** | labelled | 137 RESOLVED + 37 UNRESOLVED + 26 NOT_A_WORK |
+| = **protocol verdict denominator** | **163** | **compared** | 200 − 37 `UNRESOLVED` refusals; refusals are reported separately under §2 |
 | `lefttosolve-audit` | 505 | **a stratum, not a verdict** | our verdict is literally equal to `outcome` of the public API; there is no independent judgement |
 | `math-openai-audit` | 1154 | **a stratum, not a verdict** | `class` = a deterministic function of `in_bibliography` + `target_type` of the public file |
 
-**Agreement is computed only over the 200.** On the 505 and 1154 objects what is compared
-is the reading of a public field, not an audit.
+**Protocol agreement is computed only over the 163 non-refusal records.** The 200-label
+set, including 37 `UNRESOLVED` refusals, is a distribution statistic, not an accuracy
+denominator. On the 505 and 1154 objects what is compared is the reading of a public
+field, not an audit.
 
 ## 5.8 Identity of the copies after the rollback
 
-The 505 `lefttosolve` payloads were returned **to their verbatim form** (including
-`declared_kind`): truncation did not restore blindness (the answer is in the public API)
-but broke byte identity — a net loss.
-
-The 212 `erdos` payloads remain **edited**: our `seg_status` was removed (our annotation).
-These copies are closer to the source than they were.
-
-**Objects whose copy is not byte-identical to the source: 0.** All 505 lts copies are
-verbatim; the 212 erdos copies have our judgement removed but contain nothing that is not
-in the source.
+**0 lefttosolve copies differ from the source**: all 505 lts copies are verbatim, byte
+for byte. The 212 erdos copies are our rendering with our annotation removed and are not
+byte-comparable to a wiki page; they contain nothing that is not in the source.

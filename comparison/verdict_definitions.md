@@ -262,7 +262,7 @@ and continues with the agreement matrix.
 | NONCOMPUTABLE | yes | the type of the constant | **passed** (refusal class) |
 | NEEDS_MATHLIB | yes | the library requirement | **passed** (refusal class) |
 | ABSTAIN | yes | absence of application | **passed** (refusal class) |
-| PROVED | yes, with a caveat | the definition + reference values are public | **passed** with `axiom_recheck_not_performed` |
+| PROVED | yes | the definition + reference values are public | **passed**; axiom recheck performed in both environments (§5) |
 
 **R-B outcome: 19 of 19 classes passed. Excluded by the stop line: 0.**
 

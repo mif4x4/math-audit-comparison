@@ -5,41 +5,45 @@ comparing the result numerically with ours.
 
 ## Denominators and baseline — read before any run
 
-The two shares coincide, and that is **not** a coincidence of measurement: they are
-computed on different sets of the same quantity.
+Two shares are reported and must not be conflated: the **census label modal share**
+(a distribution statistic over all 200 labels, including 37 `UNRESOLVED` refusals)
+and the **protocol constant baseline** on non-refusal records only.
 
-| Set | Resolved share | Denominator |
-|---|---:|---|
-| Full census | **145 / 212 = 68.4%** | all records carrying literature (212) |
-| Blind set | **137 / 200 = 68.5%** | blind comparable verdicts (200) |
+| Set | Share | Denominator | What it is |
+|---|---:|---|---|
+| Full census | **145 / 212 = 68.4%** | all records carrying literature (212) | label modal share |
+| Blind label set | **137 / 200 = 68.5%** | 200 blind labels (137 RESOLVED + 37 UNRESOLVED + 26 NOT_A_WORK) | label modal share, **not** an accuracy gate |
+| Protocol verdict baseline | **137 / 163 = 84.05%** | 163 non-refusal blind records (137 RESOLVED + 26 NOT_A_WORK) | the constant-baseline gate |
 
-**Why the numbers differ.** 16 objects that overlapped `demo_slice_50` were
-removed from the blind set; a further 20 `EXCLUDED_1B` are marked non-comparable, and
-169 `NO_REFERENCE` sit outside the denominator. That leaves 200. The shift 68.4 → 68.5
-is the effect of removing objects, not of a different measurement.
+**Why the numbers differ.** 16 objects that overlapped `demo_slice_50` were removed
+from the blind set; a further 20 `EXCLUDED_1B` are marked non-comparable, and 169
+`NO_REFERENCE` sit outside the denominator. That leaves 200 labelled records, of
+which 163 carry a non-refusal verdict.
 
-### constant_baseline = 68.5%
+### protocol_constant_baseline = 84.05%
 
 | | |
 |---|---|
-| Most frequent class in the blind set | `RESOLVED` (137 of 200) |
-| **Constant classifier** | **0.6850 (68.5%)** |
-| What that means | an instrument always answering `RESOLVED` agrees with us 68.5% of the time |
+| Most frequent non-refusal class | `RESOLVED` (137 of 163) |
+| **Constant classifier** | **0.8405 (84.05%)** |
+| What that means | an instrument always answering `RESOLVED` agrees with us 84.05% of the time on the 163 non-refusal records |
 
-**Agreement ≤ 68.5% is NOT interpreted as the instrument working.** That is the level
-of the constant. It is printed in this README before any run, in `--validate-only` and
-in the full script output — always, next to `concordance`.
+**Agreement ≤ 84.05% on the non-refusal intersection is NOT interpreted as the
+instrument working.** That is the level of the constant. It is printed in this README
+before any run, in `--validate-only` and in the full script output — always, next to
+`concordance`.
 
-**Discriminative power** = `concordance − 0.6850`. To claim that an instrument
-separates classes it must be **above** 68.5%, not merely "high".
+**Discriminative power** = `concordance − 0.8405`. To claim that an instrument
+separates classes it must be **above** 84.05%, not merely "high".
 
 ### What does not enter the agreement statistics
 
 | Stratum | n | Why |
 |---|---:|---|
-| blind set | **389** | erdos only |
+| blind-eligible set | **389** | erdos only |
 | of which comparable | **369** | − 20 `EXCLUDED_1B` |
-| verdict denominator | **200** | RESOLVED + UNRESOLVED + NOT_A_WORK |
+| blind label set | **200** | RESOLVED + UNRESOLVED + NOT_A_WORK — includes refusals |
+| protocol verdict denominator | **163** | 200 − 37 `UNRESOLVED` refusals |
 | `NO_REFERENCE` | 169 | outside the denominator |
 | `lefttosolve` | 505 | verdict = platform declaration |
 | `math-openai` | 1154 | `class` = a function of public fields |
@@ -137,3 +141,7 @@ coverage gaps; what we did not measure.
 | math-openai (Apache-2.0) | quote a fragment | redistribute the corpus whole |
 | erdos-census | number, verdict, link | the problem text |
 | lefttosolve | id, declared type, PR link | the problem text |
+
+The harness code is Apache-2.0 (`LICENSE`). Our annotations, verdicts and manifests
+are CC BY 4.0; third-party fragments remain under their source terms — see
+`LICENSE-DATA`.

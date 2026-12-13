@@ -1,0 +1,79 @@
+LICENSE-DATA — Terms for the data in this package
+
+Copyright (c) 2026 mif4x4
+
+This file states the terms for the DATA in this package (verdicts, metadata,
+manifests, denominators, class definitions, control sets, and the text of the
+documentation). The CODE in this package (score_comparison.py and any scripts)
+is licensed separately under the Apache License, Version 2.0 — see LICENSE.
+
+
+1. ORIGINAL MATERIAL — CC BY 4.0
+------------------------------------------------------------------------------
+Our own contributions are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+This covers, among other things:
+  - our per-record verdicts and the sealed hash list (our_verdicts.sha256);
+  - the comparison metadata in objects.jsonl that we authored
+    (object_id, verdict, class, cluster_id, payload_sha256, caveats);
+  - the manifests, denominator ledgers and histogram counts;
+  - the class definitions, protocol, limits and other documentation text;
+  - the control sets we constructed (null model, negative control,
+    demonstration slice, negatives sample).
+
+Attribution: please cite this package (see CITATION.cff) and indicate if
+changes were made.
+
+
+2. THIRD-PARTY MATERIAL — SOURCE LICENCES PREVAIL
+------------------------------------------------------------------------------
+The package contains fragments derived from third-party sources. For those
+fragments the terms of the original source apply and take precedence over
+section 1. Nothing in this package grants rights beyond what the source
+licence allows.
+
+2.1 math-openai corpus (OpenAI Math Release, autumn 2026)
+    Source licence: Apache-2.0.
+    Included here: short quoted fragments only, as the material of individual
+    comparison objects (comparison/payloads/moa_*.txt) and as control text.
+    NOT included: the corpus as a whole. Redistributing the full corpus is not
+    granted by this package; obtain it from its own release.
+
+2.2 lefttosolve / open-math-agents
+    Included here: problem identifiers, declared fields, and pull-request
+    links only. The text of the problems is NOT included. No licence to the
+    problem statements is granted by this package.
+
+2.3 erdos-census (Erdős Problems census)
+    Included here: problem numbers, our verdicts and reference links only.
+    The text of the problems is NOT included. No licence to the problem
+    statements is granted by this package.
+
+2.4 OEIS-derived statements and terms
+    Some objects reference OEIS sequences and terms. Terms of the OEIS
+    Foundation apply to that material and were NOT re-licensed here. Anyone
+    intending to redistribute or reuse OEIS-derived content must check the
+    OEIS terms separately before inclusion. This package makes no
+    representation about those terms.
+
+
+3. WHAT THIS PACKAGE DOES NOT GRANT
+------------------------------------------------------------------------------
+  - No right to redistribute the math-openai corpus as a whole.
+  - No right to the problem text of lefttosolve or erdos-census objects.
+  - No right to OEIS content beyond what the OEIS terms allow.
+  - No warranty of any kind. The data is provided "as is", without warranty
+    of any kind, express or implied, including but not limited to the
+    warranties of merchantability, fitness for a particular purpose and
+    non-infringement.
+
+
+4. SCOPE NOTE
+------------------------------------------------------------------------------
+This is a comparison harness: it publishes per-record verdicts and the
+material needed to recompute every reported number. It is not a redistribution
+of the audited corpora. Where a fragment could not be included within the
+source licence, the object still carries its identifier and hash so that a
+reader can obtain the source themselves.

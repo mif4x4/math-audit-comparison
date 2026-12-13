@@ -1,85 +1,86 @@
-# A1. Реестр знаменателя компиляции
+# A1. Compilation denominator ledger
 
-**Вывод: три «несовместимых» набора — одно и то же, посчитанное на трёх
-разных знаменателях. Формула `98 017 − 353 − 28 = 97 636` ошибочна: в ней
-пропущено вычитание 150 не запущенных модулей.**
+**Conclusion: the three "incompatible" figures are the same quantity computed on
+three different denominators. The formula `98,017 − 353 − 28 = 97,636` is wrong:
+it omits the subtraction of the 150 modules that were never launched.**
 
-## Цепочка
+## Chain
 
-| Шаг | Значение | Что это |
+| Step | Value | What it is |
 |---|---:|---|
-| Пул модулей | **98 017** | все модули корпуса |
-| − не запущено | −150 | сборка оборвана ENOSPC на маркере 97 867/98 017 |
-| = **обработано** | **97 867** | **прогресс-маркер, включая ✖** — это НЕ «скомпилировано» |
-| − инфраструктурные сбои | −381 | 353 ENOSPC + 28 OOM |
-| = **чистый знаменатель** | **97 486** | processed − infrastructure |
-| − истинные FAIL | −2 | `Schoenflies/Subarc.lean`, `FixedPointTheorems/cubical_sperner_prep.lean` |
-| = **скомпилировано** | **97 484** | числитель |
+| Module pool | **98,017** | all modules in the corpus |
+| − not launched | −150 | build was interrupted by ENOSPC at marker 97,867/98,017 |
+| = **processed** | **97,867** | **progress marker, including ✖** — this is NOT "compiled" |
+| − infrastructure failures | −381 | 353 ENOSPC + 28 OOM |
+| = **clean denominator** | **97,486** | processed − infrastructure |
+| − true FAILs | −2 | `Schoenflies/Subarc.lean`, `FixedPointTheorems/cubical_sperner_prep.lean` |
+| = **compiled** | **97,484** | numerator |
 
-Доля: **97 484 / 97 486 = 99,99795 %** (в тексте округляется до 99,998 %).
+Share: **97,484 / 97,486 = 99.99795 %** (rounded to 99.998 % in the text).
 
-## Тождества (все проверены программно)
+## Identities (all verified programmatically)
 
 ```
-97 484 + 383 + 150 = 98 017          ← полный пул
-383 = 381 (инфра) + 2 (истинные)
-97 867 − 381 = 97 486                ← чистый знаменатель
-98 017 − 353 − 28 − 150 = 97 486     ← то же самое
-97 486 − 2 = 97 484                  ← числитель
+97,484 + 383 + 150 = 98,017          ← full pool
+383 = 381 (infra) + 2 (true)
+97,867 − 381 = 97,486                ← clean denominator
+98,017 − 353 − 28 − 150 = 97,486     ← same thing
+97,486 − 2 = 97,484                  ← numerator
 ```
 
-## Где ошибка в постановке
+## Where the framing went wrong
 
-`98 017 − 353 − 28 = 97 636`. Это не знаменатель, потому что **150 модулей не
-запускались вовсе** — их нельзя ни засчитать скомпилированными, ни записать в
-FAIL. Правильно: `98 017 − 353 − 28 − 150 = 97 486`.
+`98,017 − 353 − 28 = 97,636`. This is not a denominator, because **150 modules
+were never launched at all** — they can be counted neither as compiled nor as
+FAIL. Correct: `98,017 − 353 − 28 − 150 = 97,486`.
 
-## Почему 97 867 — не «скомпилировано»
+## Why 97,867 is not "compiled"
 
-97 867 — это **прогресс-маркер обработки**: сколько модулей сборка успела
-тронуть до обрыва по диску. Внутри него есть 383 модуля с ✖ (381
-инфраструктурных + 2 истинных). Поэтому:
+97,867 is a **processing progress marker**: how many modules the build managed
+to touch before the disk-space interruption. Inside it there are 383 modules
+with ✖ (381 infrastructure + 2 true failures). Therefore:
 
-- `97 867` ≠ скомпилировано;
-- `97 867 − 383 = 97 484` — скомпилировано;
-- `97 867 − 381 = 97 486` — чистый знаменатель.
+- `97,867` ≠ compiled;
+- `97,867 − 383 = 97,484` — compiled;
+- `97,867 − 381 = 97,486` — clean denominator.
 
-## Что публиковать
+## What to publish
 
-| Величина | Значение | Знаменатель |
+| Quantity | Value | Denominator |
 |---|---:|---|
-| Доля компиляции | **99,998 %** | 97 484 / 97 486 |
-| От полного пула | 99,46 % | 97 484 / 98 017 (150 не запускались — не оценка компиляции) |
+| Compilation share | **99.998 %** | 97,484 / 97,486 |
+| Of the full pool | 99.46 % | 97,484 / 98,017 (150 never launched — not a compilation estimate) |
 
-**Рекомендация:** в статье указывать `97 484 / 97 486 = 99,998 %` и сноской —
-что 150 модулей не запускались из-за обрыва сборки, а 381 отказ был
-инфраструктурным. Три числа из разных мест статьи должны быть заменены на эту
-таблицу.
+**Recommendation:** in the paper state `97,484 / 97,486 = 99.998 %` with a
+footnote that 150 modules were never launched due to the interrupted build, and
+381 failures were infrastructure-related. The three figures from different
+parts of the paper must be replaced by this table.
 
-## Семантика: 97 867 — это ЗАПУЩЕНО, а не «скомпилируется»
+## Semantics: 97,867 is LAUNCHED, not "compiles"
 
-В паспорте 13.11 число 97 867 названо «прогресс до обрыва ENOSPC», и его легко
-прочитать как «столько скомпилируется». Это неверно. Явная цепочка:
+In the 13.11 passport the number 97,867 is called "progress until the ENOSPC
+interruption", and it is easy to read it as "this many compile". That is wrong.
+Explicit chain:
 
 ```
-пул                       98 017
-  − не запущено              150   (сборка оборвана на маркере 97 867)
-  = ЗАПУЩЕНО                97 867   ← это число ЗАПУЩЕННЫХ модулей
-  − инфраструктурные отказы   381   (353 ENOSPC + 28 OOM)
-  = чистый знаменатель      97 486
-  = успех                   97 484
-  + истинных FAIL                2
+pool                       98,017
+  − not launched              150   (build interrupted at marker 97,867)
+  = LAUNCHED                97,867   ← number of LAUNCHED modules
+  − infrastructure failures   381   (353 ENOSPC + 28 OOM)
+  = clean denominator       97,486
+  = success                 97,484
+  + true FAILs                  2
 ```
 
-**97 867 — сколько модулей сборка успела тронуть**, включая 383 отказа
-(381 инфраструктурный + 2 истинных). Внутри этого числа уже сидят ошибки.
+**97,867 is how many modules the build managed to touch**, including 383
+failures (381 infrastructure + 2 true). The errors are already inside this number.
 
-Поэтому:
+Therefore:
 
-- **нельзя** писать «97 867 скомпилировано»;
-- **нельзя** писать «98 017 − 353 − 28 = 97 636» — пропущены 150 не запущенных;
-- **верно**: `97 484 / 97 486 = 99,99795 %`.
+- **do not** write "97,867 compiled";
+- **do not** write "98,017 − 353 − 28 = 97,636" — the 150 unlaunched are missing;
+- **correct**: `97,484 / 97,486 = 99.99795 %`.
 
-Рецензент, который сложит числа, увидит `97 484 + 383 + 150 = 98 017` и
-`97 867 − 381 = 97 486`. Обе проверки должны сходиться в тексте статьи, а не
-только в json.
+A reviewer who adds the numbers will see `97,484 + 383 + 150 = 98,017` and
+`97,867 − 381 = 97,486`. Both checks must reconcile in the text of the paper,
+not only in the json.

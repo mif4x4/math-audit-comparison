@@ -1,33 +1,34 @@
-# A5. Мутационный тест «0/10»: одна формулировка
+# A5. Mutation test "0/10": one formulation
 
-## Что найдено
+## What was found
 
-Артефакт: внутренний опросник о семантической проверке формализации
-(архивная запись от 14.11.2026), дословно:
+Artifact: internal questionnaire on semantic verification of the formalization
+(archived record of 14.11.2026), verbatim:
 
-> Слой 1 (синтаксис): 99,998% компилируемости; мутационный тест 0/10
-> (компилятор ловит семантические искажения) — доказательства настоящие.
+> Layer 1 (syntax): 99.998% compilability; mutation test 0/10
+> (the compiler catches semantic distortions) — the proofs are genuine.
 
-## Как читать «0/10»
+## How to read "0/10"
 
-Речь о **10 внесённых мутациях** (намеренных искажениях формализации).
-«0/10» означает: **компилятор не пропустил ни одну** — 0 мутантов выжило.
-То есть пойманы все 10.
+This refers to **10 introduced mutations** (intentional distortions of the
+formalization). "0/10" means: **the compiler let none through** — 0 mutants
+survived. That is, all 10 were caught.
 
-Это НЕ «0 из 10 поймано». Формулировка «0/10» читается двояко, и в статье надо
-писать явно.
+This is NOT "0 out of 10 caught". The wording "0/10" is ambiguous, and the
+paper must state it explicitly.
 
-## Рекомендуемая формулировка
+## Recommended formulation
 
-> Внесено 10 намеренных искажений формализации; компилятор отклонил все 10
-> (выживших мутантов — 0). Это показывает, что проверка компиляции чувствительна
-> к семантическим искажениям в формальной части, и **не** показывает, что
-> компиляция проверяет смысл относительно естественного языка — последнее
-> измеряется отдельно (канал 2/3).
+> 10 intentional distortions of the formalization were introduced; the compiler
+> rejected all 10 (surviving mutants: 0). This shows that compilation checking is
+> sensitive to semantic distortions in the formal layer, and **does not** show
+> that compilation verifies meaning against natural language — the latter is
+> measured separately (channel 2/3).
 
-## Ограничение, которое надо сохранить
+## Limitation to preserve
 
-Мутационный тест проверяет **синтаксический слой** (компилятор), не семантический.
-Именно поэтому в отчёте компиляция названа «soundness check, not a discriminator».
-Формулировка «доказательства настоящие» из артефакта — сильнее измерения; в статье
-писать «формальная часть устойчива к искажениям, смысл проверяется отдельно».
+The mutation test checks the **syntactic layer** (the compiler), not the
+semantic one. This is exactly why compilation is called a "soundness check, not
+a discriminator" in the report. The artifact's wording "the proofs are genuine"
+is stronger than the measurement; in the paper write "the formal layer is robust
+to distortions; meaning is checked separately".

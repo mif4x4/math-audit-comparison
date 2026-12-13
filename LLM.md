@@ -62,6 +62,6 @@ model self-report. Accompanies the engineering paper in `article/`.
 - If you find an inconsistency, report: file, line, quoted text, expected value.
 - Do not propose new experiments, extra analyses, or scope expansion; assess
   completeness and internal consistency only.
-- The mirror repository `mif4x4/ru-math-audit-comparison` is a translation of
-  this one; the English version is canonical. Discrepancies resolve in favor
-  of English.
+- This repository is the single canonical version. If you encounter a
+  Russian-language copy elsewhere, treat it as a private working translation;
+  discrepancies resolve in favor of English.

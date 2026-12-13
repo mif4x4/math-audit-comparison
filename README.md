@@ -1,4 +1,4 @@
-Comparison Harness for Automatic Audits of AI-Generated Mathematics — Codity framework v1.0.0. English documentation version; Russian version: github.com/mif4x4/ru-math-audit-comparison
+Comparison Harness for Automatic Audits of AI-Generated Mathematics — Codity framework v1.0.0. English documentation, canonical version.
 
 **Frozen:** 2026-12-07 · **Framework:** Codity v1.0.0, DOI [10.5281/zenodo.23681953](https://doi.org/10.5281/zenodo.23681953)
 

@@ -230,4 +230,4 @@ Codity contributes no impossibility theorem and no new corpus. It contributes a 
 24. Shannon C.E. A Mathematical Theory of Communication. BSTJ 27 (1948) 379–423.
 25. OEIS Foundation. oeis.org.
 26. Bloom T. Erdős Problems. erdosproblems.com.
-27. Dyachkov M. Comparing Automatic Audits of AI-Generated Mathematics. github.com/mif4x4/math-audit-comparison — DOI [PENDING]. 2026.
+27. Dyachkov M. Comparing Automatic Audits of AI-Generated Mathematics. github.com/mif4x4/math-audit-comparison — DOI 10.5281/zenodo.25220776. 2026.

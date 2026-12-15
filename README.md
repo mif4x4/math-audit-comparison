@@ -2,7 +2,7 @@ Comparison Harness for Automatic Audits of AI-Generated Mathematics — Codity f
 
 **Frozen:** 2026-12-07 · **Framework:** Codity v1.0.0, DOI [10.5281/zenodo.23681953](https://doi.org/10.5281/zenodo.23681953)
 
-**Paper:** ref. 27, *Comparing Automatic Audits of AI-Generated Mathematics* — DOI **[PENDING]**
+**Paper:** ref. 27, *Comparing Automatic Audits of AI-Generated Mathematics* — DOI [10.5281/zenodo.25220776](https://doi.org/10.5281/zenodo.25220776)
 
 **License:** code Apache-2.0 (`LICENSE`); data and derived artifacts under `LICENSE-DATA` (CC BY 4.0 for our annotations; third-party source terms apply).
 
